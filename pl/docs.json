@@ -26,6 +26,7 @@
 	"pageCount_one": "{{count}} strona",
 	"pageCount_few": "{{count}} strony",
 	"pageCount_many": "{{count}} stron",
+	"pageCount_other": "{{count}} strony",
 	"cli": {
 		"fab": "Moje komendy",
 		"title": "Moje komendy",

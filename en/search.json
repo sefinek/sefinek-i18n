@@ -16,8 +16,6 @@
 		"open": "open",
 		"close": "close"
 	},
-	"count": {
-		"one": "{{count}} result",
-		"other": "{{count}} results"
-	}
+	"count_one": "{{count}} result",
+	"count_other": "{{count}} results"
 }

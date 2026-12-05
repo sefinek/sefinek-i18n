@@ -14,10 +14,8 @@
 	"label": "Photography",
 	"heading": "Gallery",
 	"all": "All",
-	"photoCount": {
-		"one": "{{count}} photo",
-		"other": "{{count}} photos"
-	},
+	"photoCount_one": "{{count}} photo",
+	"photoCount_other": "{{count}} photos",
 	"loadMore": "Show more ({{count}})",
 	"categories": {
 		"autumn": "Autumn",

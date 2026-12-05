@@ -16,10 +16,8 @@
 		"open": "otwórz",
 		"close": "zamknij"
 	},
-	"count": {
-		"one": "{{count}} wynik",
-		"few": "{{count}} wyniki",
-		"many": "{{count}} wyników",
-		"other": "{{count}} wyniku"
-	}
+	"count_one": "{{count}} wynik",
+	"count_few": "{{count}} wyniki",
+	"count_many": "{{count}} wyników",
+	"count_other": "{{count}} wyniku"
 }

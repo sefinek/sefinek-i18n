@@ -96,8 +96,10 @@
 		"missing": "`email` or `generatedBlocklist` is missing.",
 		"tooLarge": "Blocklist is too large.",
 		"empty": "Blocklist is empty.",
-		"invalidUrls": "Blocklist contains {{count}} unrecognized URL(s).",
-		"dailyLimit": "Daily limit reached ({{count}} requests). Please try again tomorrow.",
+		"invalidUrls_one": "Blocklist contains {{count}} unrecognized URL.",
+		"invalidUrls_other": "Blocklist contains {{count}} unrecognized URLs.",
+		"dailyLimit_one": "Daily limit reached ({{count}} request). Please try again tomorrow.",
+		"dailyLimit_other": "Daily limit reached ({{count}} requests). Please try again tomorrow.",
 		"captcha": "Captcha verification failed.",
 		"invalidEmail": "Invalid email address or no MX records.",
 		"send": "Failed to send blocklist."
