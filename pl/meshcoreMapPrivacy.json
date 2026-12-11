@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"Twórcą MeshCore Map i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki aplikacji oraz obsługi zgłoszeń jest **Sefinek**. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Twórcą aplikacji MeshCore Map (`com.sefinek.meshcoremap`) i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki aplikacji oraz obsługi zgłoszeń jest **Sefinek**. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"MeshCore Map to interaktywna mapa węzłów sieci mesh MeshCore. To niezależny projekt społeczności, a nie oficjalna aplikacja MeshCore.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}})."
 			]

@@ -1,0 +1,51 @@
+{
+	"meta": {
+		"title": "MeshCore Flasher - polityka prywatności aplikacji mobilnej | Sefinek",
+		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe i zgłoszenia dotyczące prywatności."
+	},
+	"label": "MeshCore Flasher · Aplikacja mobilna",
+	"heading": "Polityka prywatności",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "controller",
+			"title": "Kto odpowiada za dane",
+			"body": [
+				"Twórcą aplikacji MeshCore Flasher na Androida (`com.sefinek.meshcoreflasher`) i administratorem danych związanych z jej API oraz obsługą zgłoszeń jest **Sefinek**. Kontakt w sprawach prywatności: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Aplikacja służy do wgrywania oprogramowania i obsługi urządzeń MeshCore przez USB. Korzystasz z niej bez konta."
+			]
+		},
+		{
+			"id": "device",
+			"title": "Dane zapisane na urządzeniu",
+			"body": [
+				"Aplikacja odczytuje przez USB informacje o podłączonym urządzeniu, m.in. model płytki, wersję oprogramowania, informacje o bootloaderze, nazwę i klucz publiczny węzła oraz dane diagnostyczne dostępne w konsoli. Służą one do rozpoznania urządzenia, sprawdzenia aktualizacji i obsługi połączenia USB. Aplikacja przetwarza te odczyty lokalnie.",
+				"Ustawienia, katalog urządzeń, ustawienia radiowe, pobrane obrazy i pliki firmware mogą być zapisane na telefonie w celu pracy offline. Możesz je usunąć, czyszcząc dane aplikacji w ustawieniach Androida lub odinstalowując aplikację."
+			]
+		},
+		{
+			"id": "network",
+			"title": "Połączenia z internetem",
+			"body": [
+				"Aplikacja pobiera przez HTTPS katalog, ustawienia radiowe, informacje o wydaniach i pliki firmware z API flasher.meshcorepolska.org albo flasher.meshcoreprofiles.com. Serwer zapisuje w logach technicznych adres IP widoczny dla serwera, czas, metodę i ścieżkę żądania, nagłówek User-Agent z wersją aplikacji, kod odpowiedzi oraz czas obsługi żądania. Serwer wykorzystuje też adres IP do ograniczania liczby żądań.",
+				"Cloudflare pośredniczy w połączeniach z API i przetwarza dane sieciowe przy dostarczaniu i ochronie usługi. Zobacz [politykę prywatności Cloudflare](https://www.cloudflare.com/privacypolicy/). Część obrazów urządzeń aplikacja pobiera bezpośrednio z flasher.meshcore.io, którego operator otrzymuje adres IP, ścieżkę żądania i User-Agent."
+			]
+		},
+		{
+			"id": "purpose",
+			"title": "Cele, podstawy i okres przechowywania",
+			"body": [
+				"Dane żądań służą do dostarczania treści i plików, diagnozowania błędów serwera oraz ochrony usługi przed nadużyciami. Podstawą przetwarzania danych w logach oraz korespondencji dotyczącej aplikacji jest prawnie uzasadniony interes administratora w utrzymaniu usługi, zapewnieniu jej bezpieczeństwa i obsłudze zgłoszeń (art. 6 ust. 1 lit. f RODO).",
+				"Okres przechowywania logów zależy od czasu potrzebnego na wykrycie i zbadanie awarii lub nadużycia oraz od obowiązków prawnych związanych z danym przypadkiem. Korespondencja jest usuwana najpóźniej 5 miesięcy po zamknięciu zgłoszenia, z wyjątkami opisanymi na stronie [Usuwanie danych]({{dataDeletionUrl}})."
+			]
+		},
+		{
+			"id": "rights",
+			"title": "Usuwanie danych i Twoje prawa",
+			"body": [
+				"Aby poprosić o usunięcie danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
+				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
+			]
+		}
+	]
+}

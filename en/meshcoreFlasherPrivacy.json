@@ -1,0 +1,51 @@
+{
+	"meta": {
+		"title": "MeshCore Flasher - mobile app privacy policy | Sefinek",
+		"description": "How MeshCore Flasher handles USB device data, network requests, and privacy requests."
+	},
+	"label": "MeshCore Flasher · Mobile app",
+	"heading": "Privacy policy",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "controller",
+			"title": "Who is responsible",
+			"body": [
+				"**Sefinek** develops MeshCore Flasher for Android (`com.sefinek.meshcoreflasher`) and is the controller for data processed through its API and when handling requests. For privacy inquiries, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"The app flashes firmware and works with MeshCore devices over USB. You can use it without an account."
+			]
+		},
+		{
+			"id": "device",
+			"title": "Data stored on your device",
+			"body": [
+				"Over USB, the app reads information from the connected device, including its board model, firmware version, bootloader information, node name and public key, and diagnostic data available in the console. It uses this information to identify the device, check for updates, and manage the USB connection. The app processes these readings locally.",
+				"Settings, the device catalog, radio presets, downloaded images, and firmware files may be stored on your phone for offline use. To remove them, clear app storage in Android settings or uninstall the app."
+			]
+		},
+		{
+			"id": "network",
+			"title": "Internet connections",
+			"body": [
+				"The app uses HTTPS to retrieve the catalog, radio presets, release information, and firmware files from the API at flasher.meshcorepolska.org or flasher.meshcoreprofiles.com. The server logs the IP address visible to it, request time, method and path, User-Agent containing the app version, response status, and response time. The server also uses IP addresses to rate-limit requests.",
+				"Cloudflare handles API connections and processes network data to deliver and protect the service. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/). The app downloads some device images directly from flasher.meshcore.io, whose operator receives the IP address, request path, and User-Agent."
+			]
+		},
+		{
+			"id": "purpose",
+			"title": "Purposes, legal basis, and retention",
+			"body": [
+				"Request data is used to deliver content and files, troubleshoot server errors, and protect the service from abuse. The controller's legitimate interests in operating and securing the service and handling requests are the basis for processing log data and correspondence about the app (Article 6(1)(f) of the GDPR).",
+				"Log retention depends on the time needed to detect and investigate outages or abuse and on any legal obligations that apply to a particular case. Correspondence is deleted no later than five months after the request is closed, subject to the exceptions described on the [Data deletion]({{dataDeletionUrl}}) page."
+			]
+		},
+		{
+			"id": "rights",
+			"title": "Data deletion and your rights",
+			"body": [
+				"To request deletion of data from the API logs, email [contact@sefinek.net](mailto:contact@sefinek.net). Include the app name, the approximate request time with time zone, and what you were doing, such as downloading firmware. See the [Data deletion]({{dataDeletionUrl}}) page for instructions.",
+				"Subject to the GDPR, you have rights of access, rectification, erasure, restriction, portability, and objection. You may lodge a complaint with a supervisory authority, including the President of the Personal Data Protection Office in Poland."
+			]
+		}
+	]
+}

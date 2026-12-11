@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Who is responsible",
 			"body": [
-				"**Sefinek** develops MeshCore Map and is the controller of personal data processed for app diagnostics and handling requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** develops the MeshCore Map app (`com.sefinek.meshcoremap`) and is the controller of personal data processed for app diagnostics and handling requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"MeshCore Map is an interactive map of MeshCore mesh network nodes. It is an independent community project and not an official MeshCore app.",
 				"The app does not require an account and does not display advertising. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}})."
 			]
@@ -28,7 +28,7 @@
 			"id": "location",
 			"title": "Location",
 			"body": [
-				"If you allow it, the app uses your device location only while it is open, to centre the map on your position. The location is processed on the device. It is not sent to the developer, to error reporting or to any other recipient.",
+				"If you allow it, the app uses your device location only while it is open, to center the map on your position. The location is processed on the device. It is not sent to the developer, to error reporting or to any other recipient.",
 				"You can revoke the permission in system settings; the map then opens at its default view."
 			]
 		},

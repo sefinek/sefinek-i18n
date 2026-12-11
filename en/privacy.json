@@ -8,7 +8,7 @@
 	"heading": "Privacy policy",
 	"updated": "Last updated: {{date}}",
 	"pending": "This section is being prepared.",
-	"relatedHeading": "Other privacy policies",
+	"relatedHeading": "Privacy",
 	"links": [
 		{
 			"path": "/privacy-policy",
@@ -25,6 +25,10 @@
 		{
 			"path": "/projects/meshcore/map/mobile-app/privacy-policy",
 			"label": "MeshCore Map"
+		},
+		{
+			"path": "/projects/meshcore/flasher/mobile-app/privacy-policy",
+			"label": "MeshCore Flasher"
 		},
 		{
 			"path": "/data-deletion",

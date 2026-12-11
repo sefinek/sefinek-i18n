@@ -44,6 +44,14 @@
 			]
 		},
 		{
+			"id": "meshcore-flasher",
+			"title": "MeshCore Flasher",
+			"body": [
+				"**Data on your phone.** To remove settings, caches, and downloaded firmware files, clear app storage in Android settings or uninstall the app.",
+				"**API logs.** To request deletion of your data, email the address above and include the app name in the subject. In your message, include the approximate date and time with time zone and describe what you were doing. See the [MeshCore Flasher Privacy Policy](/projects/meshcore/flasher/mobile-app/privacy-policy)."
+			]
+		},
+		{
 			"id": "retained",
 			"title": "What may be retained",
 			"body": [

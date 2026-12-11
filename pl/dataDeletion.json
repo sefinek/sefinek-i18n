@@ -44,6 +44,14 @@
 			]
 		},
 		{
+			"id": "meshcore-flasher",
+			"title": "MeshCore Flasher",
+			"body": [
+				"**Dane na telefonie.** Aby usunąć ustawienia, pamięć podręczną i pobrane pliki firmware, wyczyść dane aplikacji w ustawieniach Androida lub ją odinstaluj.",
+				"**Logi API.** Aby poprosić o usunięcie danych, napisz na powyższy adres i podaj w temacie nazwę aplikacji. W wiadomości podaj przybliżoną datę i godzinę ze strefą czasową oraz opisz wykonywaną operację. Szczegóły opisuje [polityka prywatności MeshCore Flasher](/pl/projects/meshcore/flasher/mobile-app/privacy-policy)."
+			]
+		},
+		{
 			"id": "retained",
 			"title": "Jakie dane mogą pozostać",
 			"body": [
