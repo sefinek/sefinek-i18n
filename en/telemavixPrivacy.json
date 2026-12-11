@@ -30,9 +30,17 @@
 			"id": "maps",
 			"title": "Online maps and location disclosure",
 			"body": [
-				"Map tiles are downloaded over HTTPS from **tile.openstreetmap.org**, a service provided by OpenStreetMap Foundation (OSMF). Servers handling a request receive the tile address, the device IP address and a User-Agent header containing the app name and version.",
-				"Tile addresses identify the displayed area. When the map follows your GPS position, requests can reveal the approximate location of your device. OSMF may log IP addresses, request times and request details under its [privacy policy](https://osmfoundation.org/wiki/Privacy_Policy). The developer does not manage these logs.",
-				"Map downloads cannot be disabled in the app settings. Previously downloaded tiles remain available offline."
+				"The app downloads map tiles over HTTPS. By default it uses **tile.openstreetmap.org**, a service provided by the OpenStreetMap Foundation (OSMF). If you configure a custom tile server, requests go to that server. The provider receives the tile address, the connection's IP address, and a User-Agent header containing the app name and version.",
+				"Tile addresses identify the displayed area. When the map follows your position or displays a route from your history, requests can reveal where you are or where a recorded route took place. At high zoom levels they can reveal precise location. OSMF may log IP addresses, request times, and request details under its [privacy policy](https://osmfoundation.org/wiki/Privacy_Policy). Custom tile server logs are subject to the provider's own practices.",
+				"The app downloads tiles while the map is displayed. You can record and export routes without using the online map. The map can display available cached tiles while offline."
+			]
+		},
+		{
+			"id": "bluetooth",
+			"title": "DJI cameras and Segway scooters",
+			"body": [
+				"When DJI integration is enabled, the app sends precise position, time, altitude, speed, direction of travel, location accuracy, and satellite count to the connected camera over Bluetooth. The camera can store GPS data in the video it records. This transfer can begin before you start recording a route in the app if the phone has a current location and is connected to the camera.",
+				"When Segway integration is enabled, the app reads scooter telemetry over Bluetooth, including battery status, electrical readings, temperature, and ride mode. These readings can be saved in FIT or GPX files. The app remembers connected devices and stores information used for reconnecting or pairing locally. You can forget a device in the settings for its integration."
 			]
 		},
 		{
@@ -43,7 +51,7 @@
 				"Reporting is disabled by default. You can choose to enable it in the welcome guide or app settings. Refusing does not affect ride recording.",
 				"Reports do not include GPS tracks, ride files or music playback data. Error messages may contain information about the operation that failed.",
 				"Diagnostic data is processed with your consent (Article 6(1)(a) GDPR). You can withdraw consent at any time by disabling reporting in settings. Withdrawal does not affect the lawfulness of earlier processing.",
-				"Error reports and diagnostic data in Bugsnag are automatically deleted after 7 days."
+				"Bugsnag automatically deletes events at the end of the service plan's retention period. The Free plan retains events for 7 days."
 			]
 		},
 		{
@@ -58,7 +66,7 @@
 			"id": "recipients",
 			"title": "Recipients, security and international processing",
 			"body": [
-				"Bugsnag receives error reports. OSMF and the providers operating its map servers receive tile requests. Exported files are sent to the apps or recipients you choose. Messages sent to the developer are processed by the email provider to deliver and store correspondence.",
+				"Bugsnag receives error reports. Tile requests go to OSMF and its map infrastructure providers or to the map provider selected in settings. The connected DJI camera receives GPS data over Bluetooth. Exported files go to the apps or recipients you select. The email provider processes messages you send to the developer to deliver and store correspondence.",
 				"Map downloads and error reports use HTTPS. FIT/GPX files may contain ride location and telemetry. Check what information you are sending before sharing a file.",
 				"Bugsnag uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/). Section 7 provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision.",
 				"OSMF uses map servers around the world. Its [privacy policy](https://osmfoundation.org/wiki/Privacy_Policy) describes processing locations and data protection practices."

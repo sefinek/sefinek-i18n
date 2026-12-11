@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"Twórcą aplikacji MeshCore Map (`com.sefinek.meshcoremap`) i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki aplikacji oraz obsługi zgłoszeń jest **Sefinek**. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Twórcą aplikacji MeshCore Map (`com.sefinek.meshcoremap`) i administratorem danych przetwarzanych przy obsłudze aplikacji, diagnostyce i zgłoszeniach jest **Sefinek**. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"MeshCore Map to interaktywna mapa węzłów sieci mesh MeshCore. To niezależny projekt społeczności, a nie oficjalna aplikacja MeshCore.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}})."
 			]
@@ -20,7 +20,7 @@
 			"id": "local",
 			"title": "Dane zapisane na urządzeniu",
 			"body": [
-				"Aplikacja zapisuje Twoje ustawienia (np. wybrany zakres mapy, mapę podkładową, język i filtry), ostatnio pobraną listę węzłów na potrzeby trybu offline oraz, jeśli je podasz, Twoje własne klucze API dostawców map. Te dane pozostają na urządzeniu i nie są przesyłane na serwer prowadzony przez twórcę.",
+				"Aplikacja zapisuje na urządzeniu ustawienia, ostatni widok mapy, wybraną pozycję, pobrane dane węzłów i ustawienia radiowe oraz obszary mapy pobrane offline. Własne klucze API zapisuje lokalnie i dołącza do żądań wysyłanych do właściwych dostawców map.",
 				"Możesz je usunąć, czyszcząc dane aplikacji w ustawieniach systemu lub odinstalowując aplikację."
 			]
 		},
@@ -28,34 +28,34 @@
 			"id": "location",
 			"title": "Lokalizacja",
 			"body": [
-				"Jeśli wyrazisz zgodę, aplikacja używa lokalizacji urządzenia wyłącznie podczas działania na ekranie, aby wyśrodkować mapę na Twojej pozycji. Lokalizacja jest przetwarzana na urządzeniu. Nie jest wysyłana do twórcy, do raportowania błędów ani do żadnego innego odbiorcy.",
-				"Uprawnienie możesz cofnąć w ustawieniach systemu; mapa otworzy się wtedy w widoku domyślnym."
+				"Lokalizacja jest opcjonalna. Po udzieleniu uprawnienia aplikacja może odczytywać dokładną lub przybliżoną pozycję, gdy jest na pierwszym planie. Możesz też wskazać pozycję ręcznie lub pominąć konfigurację lokalizacji. Aplikacja zapisuje wybraną pozycję na urządzeniu. Dane o satelitach używane do wyświetlenia stanu GNSS są przetwarzane lokalnie.",
+				"Gdy aplikacja wyświetla mapę wyśrodkowaną na Twojej pozycji lub pobierasz mapę okolicy, dostawca otrzymuje zapytania o konkretne kafelki. Ich adresy mogą ujawnić obszar wokół Twojej pozycji. Możesz cofnąć uprawnienie w ustawieniach systemu i usunąć zapisaną pozycję w ustawieniach aplikacji."
 			]
 		},
 		{
 			"id": "network",
 			"title": "Dane pobierane z internetu",
 			"body": [
-				"Dane węzłów są pobierane przez HTTPS z serwera MeshCore Map (map.meshcoreprofiles.com), który przy każdym żądaniu otrzymuje adres IP urządzenia i nagłówek User-Agent. Same dane węzłów pochodzą z publicznej mapy MeshCore (map.meshcore.io) i są odświeżane na naszych serwerach.",
-				"Kafelki i style map podkładowych są pobierane od wybranego przez Ciebie dostawcy: OpenStreetMap Foundation (tile.openstreetmap.org), OpenFreeMap (tiles.openfreemap.org) oraz, po włączeniu z własnym kluczem, MapTiler lub CARTO. Narzędzia terenu i zasięgu pobierają wysokości punktów na mapie z usługi wysokościowej (API twórcy, Open-Elevation lub Open-Meteo). Te usługi otrzymują adres IP urządzenia, współrzędne kafelka lub punktu oraz User-Agent aplikacji i przetwarzają je zgodnie z własnymi politykami prywatności.",
-				"Żądania kafelków i wysokości wskazują wyświetlany obszar lub wybrane punkty, a nie lokalizację urządzenia, chyba że umieścisz punkt na własnej pozycji."
+				"MeshCore Map pobiera z map.meshcoreprofiles.com konfigurację, dane węzłów i ustawienia radiowe. Lista węzłów pochodzi z publicznej mapy MeshCore (map.meshcore.io) i jest odświeżana na naszych serwerach.",
+				"Zależnie od wybranej mapy aplikacja pobiera kafelki i style z OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, MapTiler, CARTO lub Esri. Dostawca otrzymuje adres IP, informacje o kliencie (np. User-Agent) i adresy żądanych zasobów. Jeżeli mapa wymaga klucza API, dostawca otrzymuje używany klucz. Każdy dostawca określa zasady przechowywania własnych logów.",
+				"Narzędzia terenu i zasięgu wysyłają współrzędne punktów analizy do api.sefinek.net, aby pobrać ich wysokość. Jeżeli wskażesz własną pozycję, współrzędne mogą ją ujawnić. Współrzędne z treści żądania są maskowane w logu. Wyniki wysokości są przechowywane do 30 dni w pamięci podręcznej pod kluczami zawierającymi zaokrąglone współrzędne, bez identyfikatora użytkownika w kluczu.",
+				"Logi żądań na naszych serwerach zawierają m.in. adres IP, User-Agent, ścieżkę żądania i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Czas przechowywania zależy od rotacji logów i czasu potrzebnego na zbadanie incydentu. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO)."
 			]
 		},
 		{
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raporty zawierają opis błędu, ślad stosu, wersję aplikacji, wersję systemu operacyjnego, producenta i model urządzenia oraz adres IP urządzenia w chwili wysłania raportu (adres IP widzi serwer Bugsnag przy każdym połączeniu). Raporty nie zawierają identyfikatora urządzenia ani użytkownika, a aplikacja nie wysyła do Bugsnag sesji ani śladu Twoich działań w aplikacji.",
-				"Raportowanie jest domyślnie włączone i działa tylko w wersjach produkcyjnych aplikacji. Możesz je wyłączyć w ustawieniach aplikacji, a zmiana działa od razu. Raporty nie zawierają Twojej lokalizacji ani kluczy API.",
-				"Podstawą prawną przetwarzania danych diagnostycznych jest prawnie uzasadniony interes administratora w wykrywaniu i usuwaniu usterek (art. 6 ust. 1 lit. f RODO). Możesz wnieść sprzeciw, pisząc na powyższy adres kontaktowy.",
-				"Raporty błędów i dane diagnostyczne w Bugsnag są automatycznie usuwane po 7 dniach."
+				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu, ślad stosu, wersję aplikacji, informacje o systemie i środowisku wykonawczym oraz producenta i model urządzenia. Serwer Bugsnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Raportowanie w aktualnej wersji działa tylko w kompilacjach produkcyjnych, po Twojej zgodzie (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w ustawieniach aplikacji. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
+				"Bugsnag przechowuje raporty przez 7 dni w planie bezpłatnym."
 			]
 		},
 		{
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"Bugsnag otrzymuje raporty błędów. Wymienieni wyżej dostawcy map i danych wysokościowych otrzymują żądania kafelków i wysokości. Wiadomości wysłane do twórcy przetwarza dostawca poczty e-mail w celu ich dostarczenia i przechowywania korespondencji.",
+				"Bugsnag obsługuje raporty błędów, a dostawcy map otrzymują żądania kafelków i stylów. Cloudflare obsługuje ruch do naszych API. Jeśli wyślesz do nas wiadomość, dostawca poczty przetwarza ją w celu dostarczenia i przechowywania korespondencji.",
 				"Wszystkie żądania sieciowe aplikacji używają HTTPS.",
 				"Bugsnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony."
 			]
@@ -64,7 +64,7 @@
 			"id": "rights",
 			"title": "Usuwanie danych, kontakt i Twoje prawa",
 			"body": [
-				"Aby usunąć dane zapisane przez aplikację, wyczyść jej dane lub ją odinstaluj. Twórca nie ma do nich zdalnego dostępu. Wyłączenie raportowania błędów nie usuwa wcześniejszych raportów, ale są one automatycznie kasowane po 7 dniach. Aby poprosić o wcześniejsze usunięcie, napisz na [contact@sefinek.net](mailto:contact@sefinek.net?subject=Data%20deletion%20request) i podaj przybliżoną datę i godzinę (ze strefą czasową), wersję aplikacji i model urządzenia, aby można było zidentyfikować raporty.",
+				"Dane na urządzeniu możesz usunąć, czyszcząc dane aplikacji albo ją odinstalowując. O usunięcie możliwych do zidentyfikowania raportów błędów lub wpisów w logach własnych API możesz poprosić zgodnie z [procedurą usuwania danych]({{dataDeletionUrl}}).",
 				"Na warunkach określonych w RODO przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych i sprzeciwu. Wnioski wysyłaj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca; ewentualne przedłużenie terminu i jego przyczyna zostaną podane w tym czasie.",
 				"Możesz złożyć skargę do właściwego organu nadzorczego, w tym do Prezesa Urzędu Ochrony Danych Osobowych (UODO) w Polsce. Aplikacja nie podejmuje zautomatyzowanych decyzji wywołujących skutki prawne lub w podobny sposób istotnie wpływających na Ciebie."
 			]

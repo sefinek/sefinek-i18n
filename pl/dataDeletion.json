@@ -30,17 +30,18 @@
 			"title": "Telemavix GPS",
 			"body": [
 				"**Dane na urządzeniu:** przejazdy usuniesz z historii aplikacji, a pamięć podręczną map wyczyścisz w ustawieniach. Dane odzyskiwania i ustawienia możesz usunąć, czyszcząc dane aplikacji w ustawieniach Androida. Pliki w Documents/Telemavix oraz wyeksportowane i udostępnione kopie mogą pozostać po wyczyszczeniu danych lub odinstalowaniu aplikacji. Usuń je osobno w menedżerze plików lub usłudze, w której je przechowujesz. Deweloper nie ma zdalnego dostępu do tych plików.",
-				"**Raporty błędów:** są wysyłane do Bugsnag i automatycznie usuwane po 7 dniach. Raportowanie włączasz dobrowolnie. Zgodę możesz wycofać w ustawieniach aplikacji. Nie usuwa to wcześniejszych raportów. Aby poprosić o ich wcześniejsze usunięcie, napisz na adres podany wyżej. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raporty.",
-				"**Zapytania o mapy:** logami zarządza OpenStreetMap Foundation (OSMF). Prośby dotyczące tych danych kieruj na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy)."
+				"**Urządzenia Bluetooth.** Zapamiętaną kamerę DJI lub hulajnogę Segway możesz usunąć z ustawień danej integracji. Dane GPS zapisane w filmie na kamerze usuniesz razem z plikiem filmu. Kopie filmu usuń osobno.",
+				"**Raporty błędów.** Bugsnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
+				"**Zapytania o mapy.** W sprawie logów domyślnego serwera map napisz do OpenStreetMap Foundation na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy). Jeśli używasz własnego serwera kafelków, skontaktuj się z jego dostawcą."
 			]
 		},
 		{
 			"id": "meshcore-map",
 			"title": "MeshCore Map",
 			"body": [
-				"**Dane na urządzeniu:** ustawienia, lista węzłów offline i Twoje własne klucze API dostawców map są zapisane wyłącznie na urządzeniu. Aby je usunąć, wyczyść dane aplikacji w ustawieniach Androida lub ją odinstaluj. Deweloper nie ma zdalnego dostępu do tych danych.",
-				"**Raporty błędów:** są wysyłane do Bugsnag i automatycznie usuwane po 7 dniach. Raportowanie możesz wyłączyć w ustawieniach aplikacji; nie usuwa to wcześniejszych raportów. Aby poprosić o ich wcześniejsze usunięcie, napisz na adres podany wyżej. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raporty.",
-				"**Zapytania o mapy i wysokości:** logami zarządza używany przez Ciebie dostawca (np. OpenStreetMap Foundation, OpenFreeMap, MapTiler, CARTO, Open-Elevation lub Open-Meteo). Prośby dotyczące tych danych kieruj do dostawcy i zapoznaj się z jego polityką prywatności."
+				"**Dane na urządzeniu:** ustawienia, zapisana pozycja, lista węzłów i obszary offline oraz lokalne kopie kluczy API możesz usunąć, czyszcząc dane aplikacji lub ją odinstalowując.",
+				"**Raporty błędów:** w planie bezpłatnym Bugsnag przechowuje raporty przez 7 dni. Jeśli chcesz poprosić o wcześniejsze usunięcie, napisz na podany wyżej adres i podaj przybliżony czas zdarzenia ze strefą czasową, wersję aplikacji i model urządzenia. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raport.",
+				"**Logi własnych API:** w sprawie wpisów dotyczących map.meshcoreprofiles.com lub api.sefinek.net napisz na podany wyżej adres i podaj przybliżony czas żądania ze strefą czasową oraz opisz używaną funkcję. Logami zewnętrznych usług mapowych zarządzają ich dostawcy. Więcej informacji znajdziesz w [polityce prywatności MeshCore Map](/pl/projects/meshcore/map/mobile-app/privacy-policy)."
 			]
 		},
 		{

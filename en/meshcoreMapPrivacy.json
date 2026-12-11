@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Who is responsible",
 			"body": [
-				"**Sefinek** develops the MeshCore Map app (`com.sefinek.meshcoremap`) and is the controller of personal data processed for app diagnostics and handling requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** develops MeshCore Map (`com.sefinek.meshcoremap`) and is the controller of data processed to operate the app, diagnose issues, and handle requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"MeshCore Map is an interactive map of MeshCore mesh network nodes. It is an independent community project and not an official MeshCore app.",
 				"The app does not require an account and does not display advertising. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}})."
 			]
@@ -20,7 +20,7 @@
 			"id": "local",
 			"title": "Data stored on your device",
 			"body": [
-				"The app stores your settings (such as the selected map scope, base map, language and filters), the last downloaded node list for offline use and, if you enter them, your own map provider API keys. This data stays on your device and is not uploaded to a server operated by the developer.",
+				"The app stores settings, the last map view, the selected location, downloaded node data and radio presets, and downloaded offline map areas on your device. If you enter your own API keys, the app stores them on your device and includes them in requests to the corresponding map providers.",
 				"You can clear it by clearing the app storage in system settings or by uninstalling the app."
 			]
 		},
@@ -28,34 +28,34 @@
 			"id": "location",
 			"title": "Location",
 			"body": [
-				"If you allow it, the app uses your device location only while it is open, to center the map on your position. The location is processed on the device. It is not sent to the developer, to error reporting or to any other recipient.",
-				"You can revoke the permission in system settings; the map then opens at its default view."
+				"Location is optional. If you grant permission, the app can read your precise or approximate location while it is in the foreground. You can also pick a location on the map or skip location setup. The selected location is stored on your device. Satellite data used to display GNSS status is processed on your device.",
+				"When the app displays a map centered on your position or you download a map around it, the map provider receives requests for specific tiles. Those tile addresses can reveal the area around your position. You can revoke permission in system settings and remove your saved location in the app settings."
 			]
 		},
 		{
 			"id": "network",
 			"title": "Data downloaded from the internet",
 			"body": [
-				"Node data is downloaded over HTTPS from the MeshCore Map server (map.meshcoreprofiles.com), which receives the device IP address and a User-Agent header with each request. The node data itself comes from the public MeshCore map (map.meshcore.io) and is refreshed on our servers.",
-				"Base map tiles and styles are downloaded from the provider you choose: OpenStreetMap Foundation (tile.openstreetmap.org), OpenFreeMap (tiles.openfreemap.org) and, when you enable them with your own key, MapTiler or CARTO. Terrain and coverage tools request elevation values for points on the map from an elevation service (the developer's API, Open-Elevation or Open-Meteo). These services receive the device IP address, the requested tile or point coordinates and the app User-Agent, and handle them under their own privacy policies.",
-				"Tile and elevation requests identify the displayed area or chosen points, not your device location, unless you place a point at your own position."
+				"MeshCore Map downloads app configuration, node data, and radio presets from map.meshcoreprofiles.com. The node list comes from the public MeshCore map (map.meshcore.io) and is refreshed on our servers.",
+				"Depending on the base map you choose, the app downloads tiles and styles from OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, MapTiler, CARTO, or Esri. The provider receives your IP address, client details such as the User-Agent, and the addresses of the requested resources. If the map requires an API key, the provider receives the key used for the request. Each provider sets its own log retention rules.",
+				"The terrain and coverage tools send the coordinates of the points being analyzed to api.sefinek.net to retrieve their elevations. If you choose a point at your position, the coordinates can reveal it. Coordinates from the request body are redacted in the request log. Elevation results are cached for up to 30 days using keys that contain rounded coordinates and have no user identifier.",
+				"Our server logs include the IP address, User-Agent, request path, and response status. We use logs to operate the service, diagnose problems, and prevent abuse. Retention depends on log rotation and the time needed to investigate incidents. The legal basis is the controller’s legitimate interest in keeping the service available and secure (Article 6(1)(f) GDPR)."
 			]
 		},
 		{
 			"id": "diagnostics",
 			"title": "Optional error reporting",
 			"body": [
-				"The app uses **Bugsnag (SmartBear)** to diagnose crashes and errors. Reports contain the error description, stack trace, app version, operating system version, device manufacturer and model, and the device IP address when a report is sent (the Bugsnag server sees the IP address on every connection). Reports do not include a device or user identifier, and the app sends no sessions or trail of your actions in the app to Bugsnag.",
-				"Reporting is enabled by default and only runs in production builds of the app. You can disable it in the app settings and the change applies immediately. Reports do not include your location or your API keys.",
-				"The legal basis for processing diagnostic data is the controller's legitimate interest in detecting and fixing faults (Article 6(1)(f) GDPR). You may object by writing to the contact address above.",
-				"Error reports and diagnostic data in Bugsnag are automatically deleted after 7 days."
+				"The app uses **Bugsnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description, stack trace, app version, operating system and runtime information, and device manufacturer and model. The Bugsnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
+				"In the current version, reporting runs in production builds after you opt in (Article 6(1)(a) GDPR). You can withdraw consent in the app settings. Turning reporting off prevents new reports from being created. Reports already queued may still be sent. Withdrawal does not affect the lawfulness of processing before you withdrew consent.",
+				"Bugsnag retains reports for 7 days on its free plan."
 			]
 		},
 		{
 			"id": "recipients",
 			"title": "Recipients, security and international processing",
 			"body": [
-				"Bugsnag receives error reports. The map and elevation providers listed above receive tile and elevation requests. Messages sent to the developer are processed by the email provider to deliver and store correspondence.",
+				"Bugsnag handles error reports, and map providers receive tile and style requests. Cloudflare handles traffic to our APIs. If you email us, the email provider processes the message to deliver and store the correspondence.",
 				"All network requests of the app use HTTPS.",
 				"Bugsnag uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/), which provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision."
 			]
@@ -64,7 +64,7 @@
 			"id": "rights",
 			"title": "Deletion, contact and your rights",
 			"body": [
-				"To remove data stored by the app, clear the app storage or uninstall it. The developer has no remote access to it. Disabling error reporting does not delete earlier reports, but they are removed automatically after 7 days. To request earlier deletion, email [contact@sefinek.net](mailto:contact@sefinek.net?subject=Data%20deletion%20request) with the approximate date and time (with time zone), app version and device model so the reports can be identified.",
+				"To remove data stored on your device, clear the app storage or uninstall the app. You can request deletion of identifiable error reports or entries in our API logs using the [data deletion procedure]({{dataDeletionUrl}}).",
 				"Subject to the conditions set out in the GDPR, you have rights of access, rectification, erasure, restriction, portability and objection. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month; any extension and its reason will be communicated within that period.",
 				"You may complain to the relevant supervisory authority, including the President of the Personal Data Protection Office (UODO) in Poland. The app does not make automated decisions that produce legal or similarly significant effects on you."
 			]

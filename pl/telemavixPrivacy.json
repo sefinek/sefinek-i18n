@@ -30,9 +30,17 @@
 			"id": "maps",
 			"title": "Mapy online i ujawnianie lokalizacji",
 			"body": [
-				"Kafelki map są pobierane przez HTTPS z serwera **tile.openstreetmap.org**, prowadzonego przez OpenStreetMap Foundation (OSMF). Serwery obsługujące żądanie otrzymują adres kafelka i adres IP urządzenia oraz nagłówek User-Agent z nazwą i wersją aplikacji.",
-				"Adresy kafelków wskazują wyświetlany obszar. Gdy mapa śledzi pozycję GPS, zapytania mogą ujawniać przybliżoną lokalizację urządzenia. OSMF może przechowywać adresy IP, czas i szczegóły żądań w logach zgodnie ze swoją [polityką prywatności](https://osmfoundation.org/wiki/Privacy_Policy). Deweloper nie zarządza tymi logami.",
-				"Pobierania map nie można wyłączyć w ustawieniach aplikacji. Bez internetu można korzystać z wcześniej pobranych kafelków."
+				"Aplikacja pobiera kafelki przez HTTPS. Domyślnie korzysta z **tile.openstreetmap.org**, usługi OpenStreetMap Foundation (OSMF). Jeśli ustawisz własny serwer kafelków, żądania będą wysyłane do tego serwera. Dostawca otrzymuje adres kafelka, adres IP połączenia i nagłówek User-Agent z nazwą i wersją aplikacji.",
+				"Adresy kafelków wskazują wyświetlany obszar. Gdy mapa śledzi Twoją pozycję lub pokazuje trasę z historii, zapytania mogą ujawniać, gdzie jesteś lub gdzie przebiegał zapisany ślad. Przy dużym przybliżeniu mogą wskazywać dokładną lokalizację. OSMF może zapisywać adresy IP, czas i szczegóły żądań w logach na zasadach opisanych w swojej [polityce prywatności](https://osmfoundation.org/wiki/Privacy_Policy). Logi własnego serwera podlegają zasadom jego dostawcy.",
+				"Kafelki są pobierane podczas wyświetlania mapy. Trasę możesz nagrywać i eksportować bez korzystania z mapy online. Bez internetu mapa może wyświetlać dostępne kafelki z pamięci podręcznej."
+			]
+		},
+		{
+			"id": "bluetooth",
+			"title": "Kamera DJI i hulajnoga Segway",
+			"body": [
+				"Po włączeniu integracji DJI aplikacja przesyła do połączonej kamery przez Bluetooth dokładną pozycję, czas, wysokość, prędkość, kierunek ruchu, dokładność pozycji i liczbę satelitów. Kamera może zapisać dane GPS w nagranym filmie. Przesyłanie może odbywać się także przed rozpoczęciem nagrywania trasy w aplikacji, jeśli telefon ma aktualną pozycję i jest połączony z kamerą.",
+				"Po włączeniu integracji Segway aplikacja odczytuje przez Bluetooth telemetrię hulajnogi, w tym stan baterii, parametry elektryczne, temperaturę i tryb jazdy. Te odczyty mogą trafić do plików FIT lub GPX. Aplikacja zapamiętuje lokalnie dane połączonych urządzeń oraz informacje do ponownego połączenia lub parowania. Zapamiętane urządzenie możesz usunąć w ustawieniach danej integracji."
 			]
 		},
 		{
@@ -43,7 +51,7 @@
 				"Raportowanie jest domyślnie wyłączone. Możesz je dobrowolnie włączyć w oknie powitalnym lub ustawieniach aplikacji. Odmowa nie wpływa na rejestrowanie przejazdów.",
 				"Do raportów nie są dołączane trasy GPS, pliki przejazdów ani dane odtwarzanej muzyki. Komunikat błędu może zawierać informacje o operacji, która się nie powiodła.",
 				"Podstawą przetwarzania danych diagnostycznych jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją wycofać w dowolnym momencie, wyłączając raportowanie w ustawieniach. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
-				"Raporty błędów i dane diagnostyczne w Bugsnag są automatycznie usuwane po 7 dniach."
+				"Bugsnag automatycznie usuwa zdarzenia po upływie okresu przechowywania określonego przez plan usługi. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni."
 			]
 		},
 		{
@@ -58,7 +66,7 @@
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"Bugsnag otrzymuje raporty błędów, a OSMF i dostawcy obsługujący jej serwery map otrzymują zapytania o kafelki. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do dewelopera są przetwarzane przez dostawcę poczty na potrzeby dostarczenia i przechowywania korespondencji.",
+				"Bugsnag otrzymuje raporty błędów. Zapytania o kafelki otrzymują OSMF i dostawcy obsługujący jej serwery albo dostawca serwera map wybranego w ustawieniach. Połączona kamera DJI otrzymuje dane GPS przez Bluetooth. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do dewelopera są przetwarzane przez dostawcę poczty na potrzeby dostarczenia i przechowywania korespondencji.",
 				"Pobieranie map i wysyłanie raportów odbywa się przez HTTPS. Pliki FIT/GPX mogą zawierać lokalizację i telemetrię przejazdu. Przed udostępnieniem sprawdź, jakie informacje przekazujesz odbiorcy.",
 				"Bugsnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/). Jej sekcja 7 przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"OSMF korzysta z serwerów map rozmieszczonych na świecie. Lokalizacje przetwarzania i zasady ochrony danych opisuje w swojej [polityce prywatności](https://osmfoundation.org/wiki/Privacy_Policy)."
