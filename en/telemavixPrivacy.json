@@ -48,10 +48,10 @@
 		},
 		{
 			"id": "music",
-			"title": "Music controls and audio visualisation",
+			"title": "Music controls and audio visualization",
 			"body": [
 				"Once you grant access in Android settings, the music widget reads the track title, artist, playback state and album art. It also lets you control playback in the music app.",
-				"Optional audio spectrum visualisation uses Android’s system Visualizer and requires audio recording permission. Playback audio is analysed locally. This feature does not save recordings or upload audio to the developer."
+				"Optional audio spectrum visualization uses Android’s system Visualizer and requires audio recording permission. Playback audio is analyzed locally. This feature does not save recordings or upload audio to the developer."
 			]
 		},
 		{
@@ -69,7 +69,7 @@
 			"title": "Contact and correspondence",
 			"body": [
 				"When you contact me, you provide your email address and message. I use them to reply and handle your enquiry based on my legitimate interest in handling correspondence (Article 6(1)(f) GDPR). Providing this information is voluntary, but I cannot reply without a contact address.",
-				"Requests concerning GDPR rights are handled to meet a legal obligation (Article 6(1)(c) GDPR). Correspondence is kept until the matter is closed and for up to 5 months afterwards to document how it was handled (Article 6(1)(f) GDPR). Exceptions are explained on the [Data deletion]({{dataDeletionUrl}}) page."
+				"Requests concerning GDPR rights are handled to meet a legal obligation (Article 6(1)(c) GDPR). Correspondence is kept until the matter is closed and for up to 5 months afterward to document how it was handled (Article 6(1)(f) GDPR). Exceptions are explained on the [Data deletion]({{dataDeletionUrl}}) page."
 			]
 		},
 		{

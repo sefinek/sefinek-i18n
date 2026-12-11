@@ -11,7 +11,7 @@
 		"title": "Who I am",
 		"beginning": "My computing journey started when I was about 13. At first, I tried making websites with various online builders, but their limitations soon started getting in the way. The results often felt basic, so I decided to try building something myself. I found an HTML course on YouTube, and that's where it all really began.",
 		"programming": "Later, I became interested in batch files and eventually in programming in C# and C++. At first, it was mostly curiosity and a desire to experiment. I didn't have a specific plan or a bigger goal. I simply enjoyed figuring out how things worked, changing things and finding my own solutions.",
-		"servers": "My first major step towards servers came when I needed somewhere to run my own Discord bot. That's when I bought my first VPS, probably running Ubuntu 18.04.",
+		"servers": "My first major step toward servers came when I needed somewhere to run my own Discord bot. That's when I bought my first VPS, probably running Ubuntu 18.04.",
 		"today": "Today, I mainly see programming as a tool for bringing my own ideas to life. I'm much more interested in servers, service management and extensive infrastructure. I'm also paying more attention to radio infrastructure, which gives me a whole new area to experiment with.",
 		"learning": "I learned most things on my own. Even as a kid, I rarely asked anyone for help - this was before AI tools became widely available, so I had to find answers myself, mainly in documentation, on forums and through trial and error. Over time, things I originally built just for myself began to be used by others too."
 	},

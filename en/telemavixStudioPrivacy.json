@@ -62,7 +62,7 @@
 			"title": "Recipients and international transfers",
 			"body": [
 				"Cloudflare handles requests to api.sefinek.net, SmartBear handles error reports, and the controller's email provider processes correspondence. Microsoft, GitHub, map providers and DJI receive connection data when the app or the user uses their services.",
-				"These services may process data outside the European Economic Area. BugSnag uses data centres in the United States. The [SmartBear terms](https://smartbear.com/legal/data-processing-addendum/) and [Cloudflare terms](https://www.cloudflare.com/cloudflare-customer-dpa/) provide for EU standard contractual clauses where an applicable adequacy decision does not cover the transfer. You can email the controller for details of the safeguards for a specific transfer or a copy of the clauses."
+				"These services may process data outside the European Economic Area. BugSnag uses data centers in the United States. The [SmartBear terms](https://smartbear.com/legal/data-processing-addendum/) and [Cloudflare terms](https://www.cloudflare.com/cloudflare-customer-dpa/) provide for EU standard contractual clauses where an applicable adequacy decision does not cover the transfer. You can email the controller for details of the safeguards for a specific transfer or a copy of the clauses."
 			]
 		},
 		{
@@ -70,7 +70,7 @@
 			"title": "Contact and correspondence",
 			"body": [
 				"The controller uses your email address and message to reply and handle your request. The legal basis is the controller's legitimate interest in handling correspondence (Article 6(1)(f) GDPR). Providing this information is voluntary. A contact address is needed to reply.",
-				"The controller handles GDPR rights requests to comply with a legal obligation (Article 6(1)(c) GDPR). To document how a request was handled, the controller keeps correspondence until the matter is closed and for up to five months afterwards (Article 6(1)(f) GDPR). See [Data deletion]({{dataDeletionUrl}}) for exceptions."
+				"The controller handles GDPR rights requests to comply with a legal obligation (Article 6(1)(c) GDPR). To document how a request was handled, the controller keeps correspondence until the matter is closed and for up to five months afterward (Article 6(1)(f) GDPR). See [Data deletion]({{dataDeletionUrl}}) for exceptions."
 			]
 		},
 		{
