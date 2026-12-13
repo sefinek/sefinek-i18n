@@ -37,6 +37,13 @@
 			]
 		},
 		{
+			"id": "quiet-days",
+			"title": "Quiet Days",
+			"body": [
+				"[Usuń konto Quiet Days lub wybrane dane](/pl/projects/quiet-days/delete-account). Sprawdź, co stanie się z rozmowami i jak długo przechowujemy zgłoszenia."
+			]
+		},
+		{
 			"id": "meshcore-map",
 			"title": "MeshCore Map",
 			"body": [

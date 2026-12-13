@@ -1,0 +1,42 @@
+{
+	"meta": {
+		"title": "Quiet Days - Usuwanie konta i danych | Sefinek",
+		"description": "Jak usunąć konto Quiet Days lub wybrane dane, co zniknie z rozmów i jak długo przechowywane są zgłoszenia."
+	},
+	"label": "Quiet Days - Meet New People",
+	"heading": "Usuwanie konta i danych",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "request",
+			"title": "Jak usunąć konto",
+			"body": [
+				"**Bez aplikacji** możesz wysłać wiadomość na [contact@sefinek.net](mailto:contact@sefinek.net?subject=Quiet%20Days%20-%20Delete%20account) z adresu powiązanego z kontem Quiet Days. W temacie wpisz **Quiet Days - Delete account**, a w treści potwierdź, że chcesz usunąć konto i powiązane dane. Może być konieczne potwierdzenie, że konto należy do Ciebie. Nie wysyłaj hasła ani kodu weryfikacyjnego.",
+				"**W aplikacji** otwórz ustawienia, wybierz opcję usunięcia konta i potwierdź decyzję. Nie musisz wtedy wysyłać e-maila. Samo odinstalowanie aplikacji pozostawia konto na serwerze."
+			]
+		},
+		{
+			"id": "removed",
+			"title": "Co zostanie usunięte",
+			"body": [
+				"Usunięcie konta kończy wszystkie sesje i usuwa profil, dane logowania, rejestracje powiadomień, pamiętnik, posty, komentarze, prośby o rozmowę i powiązane pliki.",
+				"**Prywatne rozmowy znikają u obu uczestników** wraz z wiadomościami, zdjęciami i załącznikami wysłanymi przez każdą ze stron. Nie dotyczy to kopii zapisanych przez inne osoby poza Quiet Days."
+			]
+		},
+		{
+			"id": "selected",
+			"title": "Jak usunąć wybrane dane i zachować konto",
+			"body": [
+				"Aby usunąć pojedynczy wpis, otwórz pamiętnik w profilu, odblokuj go w razie potrzeby, wybierz wpis i usuń go. Jeśli piszesz w tej sprawie e-mail, wskaż dane do usunięcia i zaznacz, że chcesz zachować konto. W przypadku logów lub raportów błędów podaj przybliżony czas zdarzenia, strefę czasową i wersję aplikacji, jeśli ją znasz."
+			]
+		},
+		{
+			"id": "retained",
+			"title": "Co może pozostać",
+			"body": [
+				"Aby wyjaśnić nadużycie, administrator zachowuje zaszyfrowany fragment rozmowy i zgłoszone zdjęcie do **90. dnia po zamknięciu zgłoszenia**, nawet jeśli wcześniej usuniesz konto. Fragment może obejmować do czterech wiadomości przed zgłoszoną wiadomością i do czterech po niej.",
+				"Nie wszystkie logi techniczne i dobrowolne raporty błędów można powiązać z kontem. Okresy przechowywania opisuje [polityka prywatności Quiet Days](/pl/projects/quiet-days/privacy-policy). Terminy odpowiedzi i zasady przechowywania korespondencji znajdziesz na [stronie usuwania danych]({{dataDeletionUrl}})."
+			]
+		}
+	]
+}

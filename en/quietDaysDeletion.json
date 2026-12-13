@@ -1,0 +1,42 @@
+{
+	"meta": {
+		"title": "Quiet Days - Delete your account and data | Sefinek",
+		"description": "How to delete your Quiet Days account or selected data, what happens to conversations and how long reports are kept."
+	},
+	"label": "Quiet Days - Meet New People",
+	"heading": "Delete your account and data",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "request",
+			"title": "Delete your account",
+			"body": [
+				"**Without the app**, email [contact@sefinek.net](mailto:contact@sefinek.net?subject=Quiet%20Days%20-%20Delete%20account) from the address linked to your Quiet Days account. Use the subject **Quiet Days - Delete account** and confirm that you want to delete your account and its data. You may need to verify account ownership. Never send a password or verification code.",
+				"**In the app**, open settings, choose the option to delete your account and confirm. No email is needed for this option. Uninstalling the app alone leaves your account on the server."
+			]
+		},
+		{
+			"id": "removed",
+			"title": "What gets deleted",
+			"body": [
+				"Deleting your account ends all sessions and removes your profile, sign-in details, notification registrations, diary, posts, comments, chat requests and associated files.",
+				"**Entire private conversations disappear for both participants**, including messages, photos and attachments sent by either person. This does not erase copies someone saved outside Quiet Days."
+			]
+		},
+		{
+			"id": "selected",
+			"title": "Keep your account and remove selected data",
+			"body": [
+				"To delete one diary entry, open your diary from your profile, unlock it if prompted, select the entry and delete it. To request deletion of specific data by email, identify the data and say that you want to keep your account. For technical logs or error reports, include the approximate time, time zone and app version if known."
+			]
+		},
+		{
+			"id": "retained",
+			"title": "What may remain",
+			"body": [
+				"To investigate abuse, the administrator retains the encrypted conversation excerpt and any reported photo until **90 days after the report is closed**, even if you delete your account sooner. The excerpt can include up to four messages before and four after the reported message.",
+				"Technical logs and optional error reports may not be identifiable by account. See the [Quiet Days privacy policy](/projects/quiet-days/privacy-policy) for retention details and the [data deletion procedure]({{dataDeletionUrl}}) for response times and correspondence retention."
+			]
+		}
+	]
+}

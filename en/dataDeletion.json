@@ -37,6 +37,13 @@
 			]
 		},
 		{
+			"id": "quiet-days",
+			"title": "Quiet Days",
+			"body": [
+				"[Delete your Quiet Days account or selected data](/projects/quiet-days/delete-account). Learn what happens to conversations and how long reports are kept."
+			]
+		},
+		{
 			"id": "meshcore-map",
 			"title": "MeshCore Map",
 			"body": [

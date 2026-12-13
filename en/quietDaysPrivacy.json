@@ -1,0 +1,72 @@
+{
+	"meta": {
+		"title": "Quiet Days - Privacy policy | Sefinek",
+		"description": "How Quiet Days handles your account, messages, photos, diary entries, abuse reports and optional error reports."
+	},
+	"label": "Quiet Days - Meet New People",
+	"heading": "Privacy policy",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "account",
+			"title": "Your account and profile",
+			"body": [
+				"**Sefinek** develops Quiet Days - Meet New People (`com.sefinek.quietdays`) and controls the personal data described here. For privacy or safety questions, email [contact@sefinek.net](mailto:contact@sefinek.net). The [website privacy policy]({{websitePrivacyUrl}}) covers visits to sefinek.net.",
+				"To create an account, provide an email address and password or sign in with Google or Apple. Your chosen provider supplies an account identifier and email address. Quiet Days assigns an account ID and stores password hashes. Your email and date of birth are private. The server uses your birth date to check eligibility and enforce age limits on conversations.",
+				"The country you select determines which community board you see and where new posts appear. Other users can see your nickname and any profile photo, interests or bio you add."
+			]
+		},
+		{
+			"id": "content",
+			"title": "Posts, messages and diary",
+			"body": [
+				"The server stores posts, comments and photos for the community. It also stores chat requests, participants, messages, attachments and blocks. Private conversations are available to participants. Blocking stops new messages but leaves the conversation history visible. Reporting a message gives the administrator limited access as described below.",
+				"Your diary is private by default and has a separate password. If you make it public, all signed-in users can read it. For password recovery the server stores a passkey identifier and public key. Biometric verification happens on your device."
+			]
+		},
+		{
+			"id": "moderation",
+			"title": "Safety and reports",
+			"body": [
+				"Automated filters check text and images intended for the community. Flagged content waits for human review. When you report a private message, the administrator can review that message, its reported photo and up to four messages on either side. You can see what will be included before submitting the report. Access is logged."
+			]
+		},
+		{
+			"id": "network",
+			"title": "Connections and notifications",
+			"body": [
+				"The app uses HTTPS and encrypted WebSocket connections. The server encrypts message text before storing it. API logs include IP address, request URL, client information, referrer, status and response time to diagnose failures and prevent abuse. Logs are needed while investigating technical incidents and security issues.",
+				"On Android, Google Firebase Cloud Messaging uses an installation ID and a registration token to deliver alerts about replies and messages. Signing out disconnects the registration from your account."
+			]
+		},
+		{
+			"id": "errors",
+			"title": "Optional error reports",
+			"body": [
+				"If you opt in, BugSnag receives the error and stack trace, app and build details, operating system and runtime versions, device manufacturer and model, event time, time zone, app language and server address. Reports exclude account and device IDs, messages, session tracking and navigation history. You can turn reporting off in settings at any time."
+			]
+		},
+		{
+			"id": "processing",
+			"title": "Why we process data",
+			"body": [
+				"Under the GDPR, providing the account and features you request relies on performance of the contract (Article 6(1)(b)). Preventing abuse, moderating reports, troubleshooting and responding to support requests serve legitimate interests (Article 6(1)(f)). Handling statutory requests fulfills legal obligations (Article 6(1)(c)). Optional error reporting relies on consent (Article 6(1)(a)). Withdrawal does not affect earlier lawful processing.",
+				"Providers may process data outside the European Economic Area, including in the US. See the [SmartBear data processing terms](https://smartbear.com/legal/data-processing-addendum/) and [Firebase terms](https://firebase.google.com/terms/data-processing-terms) for transfer safeguards, including standard contractual clauses. Contact the controller for a copy of applicable safeguards."
+			]
+		},
+		{
+			"id": "retention",
+			"title": "Retention and deletion",
+			"body": [
+				"Account data and content stay on the server until deleted. Copies of reported conversations and photos are removed 90 days after the report is closed. Error reports expire according to the BugSnag plan. Support correspondence is deleted within five months after the case is closed, except where needed for legal obligations or claims. See [how to delete your account or selected data](/projects/quiet-days/delete-account)."
+			]
+		},
+		{
+			"id": "rights",
+			"title": "Your rights",
+			"body": [
+				"Where the GDPR applies, you can request access, correction, erasure, restriction or portability and object to processing based on legitimate interests. Email [contact@sefinek.net](mailto:contact@sefinek.net). You may also file a complaint with a supervisory authority, including Poland’s UODO."
+			]
+		}
+	]
+}

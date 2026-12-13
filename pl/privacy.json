@@ -31,6 +31,14 @@
 			"label": "MeshCore Flasher"
 		},
 		{
+			"path": "/projects/quiet-days/privacy-policy",
+			"label": "Quiet Days"
+		},
+		{
+			"path": "/projects/quiet-days/delete-account",
+			"label": "Quiet Days - usuwanie konta"
+		},
+		{
 			"path": "/data-deletion",
 			"label": "Usuwanie danych"
 		}
