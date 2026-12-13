@@ -1,34 +1,34 @@
 {
 	"meta": {
 		"title": "Feedback and reports | Sefinek",
-		"description": "How to send feedback, report a bug or share an idea about my apps, tools and projects, including during closed testing."
+		"description": "Learn how to share feedback, report bugs, or suggest improvements to my apps, tools, and other projects, including during closed testing."
 	},
-	"heading": "Feedback and reports",
-	"intro": "Using my apps, tools or websites? Testing one of my projects before release? Your feedback, bug reports and ideas help me improve them.",
+	"heading": "Feedback and Reports",
+	"intro": "Do you use my apps, tools, or websites? Are you testing one of my projects before its release? Your feedback, bug reports, and suggestions help me improve and further develop my projects.",
 	"send": {
-		"title": "How to send feedback",
-		"text": "Get in touch using one of the options on my contact page. You will find my email address and links to my Discord server and GitHub profile there. I usually reply within 24-48 hours.",
-		"button": "Contact me"
+		"title": "How to Submit Feedback or Report an Issue",
+		"text": "Get in touch with me using one of the available contact methods. On the contact page, you'll find my email address and links to my Discord server and GitHub profile. I usually respond within 24-48 hours.",
+		"button": "Go to Contact Page"
 	},
 	"include": {
-		"title": "What to include in a bug report",
+		"title": "What to Include in a Bug Report",
 		"items": [
-			"The name of the project, app or website you are writing about.",
-			"The app version and the device and operating system you use. If you are reporting a website issue, also include your browser name and version.",
-			"Bug reproduction. A description of the problem and steps to reproduce it.",
-			"What you expected to happen instead.",
-			"A screenshot, recording or log excerpt, if possible."
+			"The name of the project, app, or website your report relates to.",
+			"The app version, device model, and the name and version of your operating system. For website-related issues, also include your browser name and version.",
+			"A detailed description of the issue and the steps needed to reproduce it.",
+			"A description of the expected and actual behavior of the app or website.",
+			"A screenshot, screen recording, or relevant log excerpt if it helps diagnose the issue."
 		]
 	},
 	"kinds": {
-		"title": "What you can share",
+		"title": "What You Can Report",
 		"items": [
-			"Bugs and crashes.",
-			"Ideas for new features and improvements.",
-			"Unclear wording, translation errors and typos.",
-			"Feedback on design, usability and performance.",
-			"Feedback from closed testing."
+			"Bugs, crashes, and other functional issues.",
+			"Ideas for new features and improvements to existing functionality.",
+			"Unclear wording, grammatical errors, typos, and translation issues.",
+			"Feedback on design, usability, accessibility, and performance.",
+			"Feedback, suggestions, and issues encountered during closed testing."
 		]
 	},
-	"note": "Before leaving a review on Google Play, I encourage you to get in touch. Tell me what you find difficult, what is missing or what you would like to change in the app. A conversation helps me understand the problem, ask for details and make useful improvements. Your suggestions help me build a better app. I use the data you send to handle your report, as described in the [privacy policy]({{privacyUrl}})."
+	"note": "If you encounter an issue with an app available on Google Play, I encourage you to contact me directly. Let me know what you're having trouble with, which features are missing, or what you think could be improved. Direct communication helps me better understand the issue, ask follow-up questions, and implement improvements more effectively. Every piece of constructive feedback helps me improve the quality of my projects. The information you provide is used to handle your report in accordance with the [Privacy Policy]({{privacyUrl}})."
 }
