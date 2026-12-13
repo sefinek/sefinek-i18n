@@ -49,7 +49,8 @@
 			"title": "MeshCore Flasher",
 			"body": [
 				"**Data on your phone.** To remove settings, caches, and downloaded firmware files, clear app storage in Android settings or uninstall the app.",
-				"**API logs.** To request deletion of your data, email the address above and include the app name in the subject. In your message, include the approximate date and time with time zone and describe what you were doing. See the [MeshCore Flasher Privacy Policy](/projects/meshcore/flasher/mobile-app/privacy-policy)."
+				"**API logs.** To request deletion of your data, email the address above and include the app name in the subject. In your message, include the approximate date and time with time zone and describe what you were doing. See the [MeshCore Flasher Privacy Policy](/projects/meshcore/flasher/mobile-app/privacy-policy).",
+				"**Error reports.** On the free plan Bugsnag retains reports for 7 days. You can withdraw consent to new reports in the app settings. To have one deleted earlier, email the address above with the approximate date and time of the error with its time zone, the app version and the device model. Whether it can be deleted depends on whether the report can be identified and is still available."
 			]
 		},
 		{

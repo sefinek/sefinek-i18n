@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Flasher - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe i zgłoszenia dotyczące prywatności."
+		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe, opcjonalne raporty błędów Bugsnag i zgłoszenia dotyczące prywatności."
 	},
 	"label": "MeshCore Flasher · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -32,6 +32,23 @@
 			]
 		},
 		{
+			"id": "diagnostics",
+			"title": "Opcjonalne raportowanie błędów",
+			"body": [
+				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i oznaczenie buildu aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer Bugsnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Gdy nie powiedzie się wgrywanie oprogramowania, raport zawiera też model płytki i jej typ, rolę i wersję oprogramowania, etap, na którym wystąpił błąd, i kod błędu. Aplikacja nie dołącza nazwy ani klucza publicznego węzła, haseł ani identyfikatorów USB.",
+				"Raportowanie działa tylko w wydanych wersjach aplikacji i jest domyślnie wyłączone. Możesz je włączyć w przewodniku lub w ustawieniach (art. 6 ust. 1 lit. a RODO) i tam wycofać zgodę. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
+				"Bugsnag przechowuje raporty przez 7 dni w planie bezpłatnym."
+			]
+		},
+		{
+			"id": "recipients",
+			"title": "Odbiorcy i przetwarzanie za granicą",
+			"body": [
+				"Bugsnag obsługuje raporty błędów wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony."
+			]
+		},
+		{
 			"id": "purpose",
 			"title": "Cele, podstawy i okres przechowywania",
 			"body": [
@@ -43,7 +60,7 @@
 			"id": "rights",
 			"title": "Usuwanie danych i Twoje prawa",
 			"body": [
-				"Aby poprosić o usunięcie danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
+				"Aby poprosić o usunięcie możliwych do zidentyfikowania raportów błędów lub danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
 				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
 			]
 		}

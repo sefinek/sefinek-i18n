@@ -46,7 +46,7 @@
 			"id": "diagnostics",
 			"title": "Optional error reporting",
 			"body": [
-				"The app uses **Bugsnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description, stack trace, app version, operating system and runtime information, and device manufacturer and model. The Bugsnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
+				"The app uses **Bugsnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description and stack trace, the app version, build number and build identification (commit hash and date), operating system and runtime versions, device manufacturer and model, the date and time of the error with its time zone, the app language and the address of the server it connects to. The Bugsnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
 				"In the current version, reporting runs in production builds after you opt in (Article 6(1)(a) GDPR). You can withdraw consent in the app settings. Turning reporting off prevents new reports from being created. Reports already queued may still be sent. Withdrawal does not affect the lawfulness of processing before you withdrew consent.",
 				"Bugsnag retains reports for 7 days on its free plan."
 			]

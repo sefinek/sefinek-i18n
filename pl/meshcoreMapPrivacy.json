@@ -46,7 +46,7 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu, ślad stosu, wersję aplikacji, informacje o systemie i środowisku wykonawczym oraz producenta i model urządzenia. Serwer Bugsnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i oznaczenie buildu aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer Bugsnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
 				"Raportowanie w aktualnej wersji działa tylko w kompilacjach produkcyjnych, po Twojej zgodzie (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w ustawieniach aplikacji. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
 				"Bugsnag przechowuje raporty przez 7 dni w planie bezpłatnym."
 			]
