@@ -1,0 +1,45 @@
+{
+	"meta": {
+		"title": "Quiet Days - Child safety standards | Sefinek",
+		"description": "How to report a child safety concern in Quiet Days and how we respond to child sexual abuse and exploitation."
+	},
+	"label": "Quiet Days",
+	"heading": "Child safety standards",
+	"shortTitle": "Child safety",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "report",
+			"title": "Report a safety concern",
+			"body": [
+				"If a child may be in immediate danger, contact local emergency services first. Do not wait for a reply from Quiet Days.",
+				"In Quiet Days, open the account, message, post, comment or public diary entry and select **Report**. You can also block the person. If the concern involves a photo, report the message or post that contains it. You can still report messages after blocking someone.",
+				"You can also contact **Sefinek**, the developer responsible for child safety at Quiet Days, at [contact@sefinek.net](mailto:contact@sefinek.net?subject=Quiet%20Days%20-%20Child%20safety). You do not need an account. Include the profile name or a link to the post, the approximate time and a brief description. **Do not download, copy, attach or forward suspected abuse material.**"
+			]
+		},
+		{
+			"id": "standards",
+			"title": "What Quiet Days prohibits",
+			"body": [
+				"Quiet Days prohibits child sexual abuse and exploitation (CSAE) in all parts of the service, including profiles, private messages and photos. These rules protect everyone under 18.",
+				"You must never groom a child for sexual purposes, solicit sexual contact or intimate images, use threats or rewards to obtain them, or facilitate anyone else’s abuse of a child.",
+				"Creating, requesting, storing, sharing or linking to child sexual abuse material (CSAM) is prohibited. This includes manipulated and computer-generated depictions."
+			]
+		},
+		{
+			"id": "response",
+			"title": "How we respond",
+			"body": [
+				"The administrator prioritizes child safety reports, restricts access to suspected material during review and removes confirmed violations. Accounts used to exploit children are blocked. Quiet Days reports confirmed CSAM to the appropriate regional or national authorities and preserves evidence as required by applicable law.",
+				"Before you submit a message report, you can see which part of the conversation the administrator will receive. The [privacy policy](/projects/quiet-days/privacy-policy#moderation) explains access and retention."
+			]
+		},
+		{
+			"id": "controls",
+			"title": "Control who can contact you",
+			"body": [
+				"You can turn off new chat requests or set a minimum or maximum sender age in safety settings. See the [rules for private chats](/projects/quiet-days/terms-of-service#messages). A profile or stated age does not prove someone’s identity."
+			]
+		}
+	]
+}

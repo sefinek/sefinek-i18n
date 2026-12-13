@@ -21,21 +21,25 @@
 			"title": "Posty, wiadomości i pamiętnik",
 			"body": [
 				"Serwer przechowuje posty, komentarze i zdjęcia udostępniane społeczności, a także prośby o rozmowę, dane uczestników, wiadomości, załączniki i blokady. Prywatne rozmowy widzą ich uczestnicy. Blokada uniemożliwia dalszą wymianę wiadomości, ale obie osoby nadal widzą historię rozmowy. Zgłoszenie wiadomości daje administratorowi ograniczony dostęp opisany poniżej.",
-				"Pamiętnik jest domyślnie prywatny i ma osobne hasło. Po upublicznieniu mogą go czytać wszyscy zalogowani użytkownicy. Do odzyskiwania dostępu serwer przechowuje identyfikator klucza dostępu i klucz publiczny. Weryfikacja biometryczna odbywa się na urządzeniu."
+				"Przy zapisie pierwszego wpisu wybierasz, czy ustawić osobne hasło do pamiętnika. W obu przypadkach pamiętnik jest prywatny. Bez dodatkowego hasła może go otworzyć każdy, kto ma dostęp do Twojego zalogowanego konta. Jeśli ustawisz hasło, serwer zapisze jego skrót oraz identyfikator i klucz publiczny do odzyskiwania dostępu. Ewentualna weryfikacja biometryczna odbywa się na urządzeniu.",
+				"Dopiero gdy osobno potwierdzisz publikację całego pamiętnika, Twoje wpisy zobaczą inni zalogowani użytkownicy z uwzględnieniem blokad.",
+				"Serwer zapisuje wybrany w ustawieniach bezpieczeństwa zakres wieku nadawców i sprawdza go przy prośbach o rozmowę i wiadomościach. Rozmówcy nie widzą Twoich ustawień ani daty urodzenia.",
+				"Jeśli włączysz licznik samotności, serwer zapisze na Twoim koncie wybraną datę początkową. Aplikacja pokazuje tylko Tobie, ile dni upłynęło od tej daty. Możesz ją zmienić lub usunąć bez usuwania konta."
 			]
 		},
 		{
 			"id": "moderation",
 			"title": "Bezpieczeństwo i zgłoszenia",
 			"body": [
-				"Filtry sprawdzają tekst i zdjęcia przeznaczone dla społeczności. Oznaczone treści czekają na ocenę administratora. Gdy zgłaszasz prywatną wiadomość, administrator może zobaczyć ją, zgłoszone zdjęcie oraz maksymalnie cztery wiadomości przed nią i cztery po niej. Przed wysłaniem zgłoszenia widzisz, co obejmie. Serwer rejestruje dostęp administratora."
+				"Filtry sprawdzają tekst i zdjęcia przeznaczone dla społeczności. Oznaczone treści czekają na ocenę administratora. Gdy zgłaszasz prywatną wiadomość, administrator może zobaczyć ją, zgłoszone zdjęcie oraz maksymalnie cztery wiadomości przed nią i cztery po niej. Przed wysłaniem zgłoszenia widzisz, co obejmie. Serwer rejestruje dostęp administratora.",
+				"Aby wykrywać szkodliwe linki, serwer sprawdza domeny odnośników udostępnianych innym osobom, także w prywatnych wiadomościach. Do API Sefinek Blocklists wysyła tylko domenę. Nie przekazuje treści wiadomości, reszty adresu URL ani danych konta."
 			]
 		},
 		{
 			"id": "network",
 			"title": "Połączenia i powiadomienia",
 			"body": [
-				"Aplikacja korzysta z HTTPS i szyfrowanych połączeń WebSocket. Serwer szyfruje treść wiadomości przed zapisem. Logi API obejmują adres IP, URL żądania, informacje o kliencie, adres odsyłający, status i czas odpowiedzi. Służą do wykrywania błędów i nadużyć przez czas potrzebny do wyjaśnienia problemów technicznych i incydentów bezpieczeństwa.",
+				"Aplikacja korzysta z HTTPS i szyfrowanych połączeń WebSocket. Serwer szyfruje treść wiadomości przed zapisem. Logi API obejmują adres IP, URL żądania, informacje o kliencie, adres odsyłający, status i czas odpowiedzi. Logi pomagają wykrywać błędy i nadużycia. Serwer rozpoczyna nowy plik pierwszego dnia każdego miesiąca oraz po przekroczeniu 10 GB. Dla każdego pliku zachowuje do pięciu ostatnich archiwów oprócz bieżących zapisów.",
 				"Na Androidzie usługa Google Firebase Cloud Messaging korzysta z identyfikatora instalacji i tokena rejestracji, aby dostarczać powiadomienia o odpowiedziach i wiadomościach. Wylogowanie usuwa powiązanie rejestracji z kontem."
 			]
 		},
@@ -43,7 +47,7 @@
 			"id": "errors",
 			"title": "Opcjonalne raporty błędów",
 			"body": [
-				"Jeśli wyrazisz zgodę, BugSnag otrzyma opis błędu i stos wywołań, dane aplikacji i kompilacji, wersje systemu i środowiska uruchomieniowego, producenta i model urządzenia, czas zdarzenia, strefę czasową, język aplikacji i adres serwera. Raporty nie zawierają identyfikatorów konta ani urządzenia, wiadomości, historii sesji ani nawigacji. Raportowanie możesz w każdej chwili wyłączyć w ustawieniach."
+				"O wysyłaniu raportów decydujesz w przewodniku przy pierwszym uruchomieniu lub później w ustawieniach. Jeśli wyrazisz zgodę, BugSnag otrzyma opis błędu i stos wywołań, dane aplikacji i kompilacji, wersje systemu i środowiska uruchomieniowego, producenta i model urządzenia, czas zdarzenia, strefę czasową, język aplikacji i adres serwera. Raporty nie zawierają identyfikatorów konta ani urządzenia, wiadomości, historii sesji ani nawigacji. Raportowanie możesz w każdej chwili wyłączyć w ustawieniach."
 			]
 		},
 		{
@@ -58,7 +62,7 @@
 			"id": "retention",
 			"title": "Przechowywanie i usuwanie danych",
 			"body": [
-				"Dane konta i treści pozostają na serwerze do czasu ich usunięcia. Kopie zgłoszonych rozmów i zdjęć są usuwane 90 dni po zamknięciu zgłoszenia. Okres dostępności raportów błędów zależy od planu BugSnag. Korespondencja znika w ciągu pięciu miesięcy od zamknięcia sprawy, z wyjątkiem danych potrzebnych do realizacji obowiązków prawnych lub ochrony roszczeń. Sprawdź, [jak usunąć konto lub wybrane dane](/pl/projects/quiet-days/delete-account)."
+				"Dane konta i treści pozostają na serwerze do czasu ich usunięcia. Kopie zgłoszonych rozmów i zdjęć są usuwane 90 dni po zamknięciu zgłoszenia. BugSnag przechowuje raporty błędów przez 7 dni w ramach [bezpłatnego planu](https://www.bugsnag.com/pricing/). Korespondencja znika w ciągu pięciu miesięcy od zamknięcia sprawy, z wyjątkiem danych potrzebnych do realizacji obowiązków prawnych lub ochrony roszczeń. Sprawdź, [jak usunąć konto lub wybrane dane](/pl/projects/quiet-days/delete-account)."
 			]
 		},
 		{

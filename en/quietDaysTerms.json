@@ -1,0 +1,59 @@
+{
+	"meta": {
+		"title": "Quiet Days - Terms of service and community guidelines | Sefinek",
+		"description": "Rules for using Quiet Days, including age limits, private messaging, posting, reporting and appeals."
+	},
+	"label": "Quiet Days",
+	"heading": "Terms of service and community guidelines",
+	"shortTitle": "Terms of service",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "service",
+			"title": "Using Quiet Days",
+			"body": [
+				"Quiet Days - Meet New People is a community app run by **Sefinek**. You can meet people through shared interests, post on a country board, exchange messages and keep a diary. Contact [contact@sefinek.net](mailto:contact@sefinek.net) with questions or complaints. The app is free to use and has no ads.",
+				"You must be at least 13 and meet any higher minimum age that applies where you live. Use your actual date of birth. Keep your sign-in details private. Do not impersonate others, evade a block or use someone else’s account. Accept these terms before posting or messaging."
+			]
+		},
+		{
+			"id": "conduct",
+			"title": "Community guidelines",
+			"body": [
+				"Respect other people’s boundaries. Do not harass, threaten, blackmail or target anyone with hateful abuse. Do not share someone else’s personal information or private messages without permission. Spam, malicious links, scams and attempts to obtain money by deception are prohibited.",
+				"Do not send or post NSFW content, including nudity, pornography or graphic violence, anywhere in Quiet Days. This rule applies even in private chats between consenting adults. Child sexual abuse and exploitation are prohibited everywhere, including private chats. See our [child safety standards](/projects/quiet-days/child-safety)."
+			]
+		},
+		{
+			"id": "messages",
+			"title": "Chat requests and age limits",
+			"body": [
+				"A private chat starts when the recipient accepts a request. Respect a refusal. Before either person can send photos, each person must send at least 6 text messages in that chat. This applies to everyone regardless of age.",
+				"In safety settings, choose the youngest and oldest people you want to hear from, or set just one limit. Both endpoints are included. Your preferences may further restrict incoming requests and messages. You can turn off new requests. Blocking someone stops messages in both directions and keeps the history available for reporting."
+			]
+		},
+		{
+			"id": "content",
+			"title": "Your content and diary",
+			"body": [
+				"You keep the rights to your content. Share only material you have the right to use. You allow Quiet Days to store, process and display it to the audience you choose and to review it under these rules.",
+				"When you save your first entry, choose whether to add a diary password. Both options keep the diary private. Publishing your diary is a separate choice that makes all entries visible to signed-in users, subject to blocks."
+			]
+		},
+		{
+			"id": "moderation",
+			"title": "Reporting and appeals",
+			"body": [
+				"Report an account or content from the app. Filters may hold public content for review. The administrator reviews reports and may reject or remove content or suspend an account depending on the severity and frequency of violations.",
+				"To appeal, email [contact@sefinek.net](mailto:contact@sefinek.net) with your account identifier, the decision and why you think it was incorrect. The administrator will review your explanation and reply by email. Never include a password."
+			]
+		},
+		{
+			"id": "deletion",
+			"title": "Leaving Quiet Days",
+			"body": [
+				"You can [delete your account](/projects/quiet-days/delete-account) at any time. This removes private conversations for both participants. The [privacy policy](/projects/quiet-days/privacy-policy#retention) explains how long copies included in reports remain available."
+			]
+		}
+	]
+}

@@ -19,7 +19,7 @@
 			"id": "removed",
 			"title": "What gets deleted",
 			"body": [
-				"Deleting your account ends all sessions and removes your profile, sign-in details, notification registrations, diary, posts, comments, chat requests and associated files.",
+				"Deleting your account ends all sessions and removes your profile, sign-in details, notification registrations, diary, loneliness counter start date, posts, comments, chat requests and associated files.",
 				"**Entire private conversations disappear for both participants**, including messages, photos and attachments sent by either person. This does not erase copies someone saved outside Quiet Days."
 			]
 		},
@@ -27,6 +27,7 @@
 			"id": "selected",
 			"title": "Keep your account and remove selected data",
 			"body": [
+				"To clear the loneliness counter, delete its saved start date. Your other account data stays intact.",
 				"To delete one diary entry, open your diary from your profile, unlock it if prompted, select the entry and delete it. To request deletion of specific data by email, identify the data and say that you want to keep your account. For technical logs or error reports, include the approximate time, time zone and app version if known."
 			]
 		},

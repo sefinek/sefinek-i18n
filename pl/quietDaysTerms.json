@@ -1,0 +1,59 @@
+{
+	"meta": {
+		"title": "Quiet Days - Regulamin i zasady społeczności | Sefinek",
+		"description": "Zasady korzystania z Quiet Days, ograniczenia wieku, prywatne rozmowy, publikowanie treści, zgłoszenia i odwołania."
+	},
+	"label": "Quiet Days",
+	"heading": "Regulamin i zasady społeczności",
+	"shortTitle": "Regulamin",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "service",
+			"title": "Korzystanie z Quiet Days",
+			"body": [
+				"Quiet Days - Meet New People to aplikacja społecznościowa, którą prowadzi **Sefinek**. Możesz poznawać osoby o podobnych zainteresowaniach, publikować wpisy na tablicy wybranego kraju, rozmawiać i prowadzić pamiętnik. Pytania i reklamacje kieruj na [contact@sefinek.net](mailto:contact@sefinek.net). Aplikacja jest bezpłatna i nie wyświetla reklam.",
+				"Aby korzystać z aplikacji, musisz mieć ukończone 13 lat lub więcej, jeśli w Twoim miejscu zamieszkania obowiązuje wyższy próg. Podaj prawdziwą datę urodzenia. Chroń dane logowania. Nie podszywaj się pod inne osoby, nie omijaj blokad i nie korzystaj z cudzego konta. Przed publikacją lub wysłaniem wiadomości zaakceptuj regulamin."
+			]
+		},
+		{
+			"id": "conduct",
+			"title": "Zasady społeczności",
+			"body": [
+				"Szanuj granice innych osób. Zabronione są nękanie, groźby, szantaż i szerzenie nienawiści. Nie udostępniaj cudzych danych osobowych ani prywatnych wiadomości bez zgody. Nie rozsyłaj spamu ani szkodliwych linków. Oszustwa i próby wyłudzenia pieniędzy są zabronione.",
+				"W Quiet Days obowiązuje całkowity zakaz wysyłania i publikowania treści NSFW, w tym nagości, pornografii i drastycznych materiałów. Zakaz dotyczy także prywatnych rozmów między dorosłymi, nawet za zgodą obu osób. Wykorzystywanie seksualne dzieci jest zabronione w całej aplikacji, także w prywatnych rozmowach. Przeczytaj [standardy bezpieczeństwa dzieci](/pl/projects/quiet-days/child-safety)."
+			]
+		},
+		{
+			"id": "messages",
+			"title": "Prośby o rozmowę i ograniczenia wieku",
+			"body": [
+				"Rozmowa zaczyna się po przyjęciu prośby przez odbiorcę. Uszanuj odmowę. Aby odblokować wysyłanie zdjęć, każda osoba musi wysłać w tej rozmowie co najmniej 6 wiadomości tekstowych. Zasada dotyczy wszystkich bez względu na wiek.",
+				"W ustawieniach bezpieczeństwa możesz podać minimalny i maksymalny wiek nadawcy lub tylko jedną granicę. Obie granice są włączne. Ustawienia mogą dodatkowo ograniczyć przychodzące prośby i wiadomości. Możesz wyłączyć nowe prośby. Blokada zatrzymuje wiadomości w obu kierunkach i pozostawia dostęp do historii na potrzeby zgłoszeń."
+			]
+		},
+		{
+			"id": "content",
+			"title": "Twoje treści i pamiętnik",
+			"body": [
+				"Zachowujesz prawa do swoich treści. Udostępniaj tylko materiały, do których masz odpowiednie prawa. Pozwalasz Quiet Days przechowywać i przetwarzać te materiały, wyświetlać je wybranym odbiorcom oraz sprawdzać zgodnie z regulaminem.",
+				"Przy zapisie pierwszego wpisu wybierasz, czy ustawić hasło do pamiętnika. W obu przypadkach pamiętnik pozostaje prywatny. Osobna decyzja o publikacji udostępnia wszystkie wpisy zalogowanym użytkownikom z uwzględnieniem blokad."
+			]
+		},
+		{
+			"id": "moderation",
+			"title": "Zgłoszenia i odwołania",
+			"body": [
+				"Konto lub treść możesz zgłosić w aplikacji. Filtry mogą wstrzymać publikację do czasu weryfikacji. Administrator sprawdza zgłoszenia i w zależności od wagi i częstotliwości naruszeń może odrzucić lub usunąć treść albo zawiesić konto.",
+				"Aby się odwołać, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj identyfikator konta, wskaż decyzję i wyjaśnij, dlaczego uważasz ją za błędną. Administrator rozpatrzy odwołanie i odpowie e-mailem. Nie podawaj hasła."
+			]
+		},
+		{
+			"id": "deletion",
+			"title": "Rezygnacja z Quiet Days",
+			"body": [
+				"W każdej chwili możesz [usunąć konto](/pl/projects/quiet-days/delete-account). Prywatne rozmowy znikną wtedy u obu uczestników. [Polityka prywatności](/pl/projects/quiet-days/privacy-policy#retention) wyjaśnia, jak długo przechowywane są kopie dołączone do zgłoszeń."
+			]
+		}
+	]
+}

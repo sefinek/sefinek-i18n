@@ -1,0 +1,45 @@
+{
+	"meta": {
+		"title": "Quiet Days - Standardy bezpieczeństwa dzieci | Sefinek",
+		"description": "Jak zgłosić zagrożenie dla dziecka w Quiet Days i jak reagujemy na wykorzystywanie seksualne dzieci."
+	},
+	"label": "Quiet Days",
+	"heading": "Standardy bezpieczeństwa dzieci",
+	"shortTitle": "Bezpieczeństwo dzieci",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "report",
+			"title": "Jak zgłosić zagrożenie",
+			"body": [
+				"Jeśli dziecku grozi bezpośrednie niebezpieczeństwo, najpierw powiadom lokalne służby ratunkowe. Nie czekaj na odpowiedź Quiet Days.",
+				"W Quiet Days otwórz profil, wiadomość, post, komentarz lub publiczny wpis w pamiętniku i wybierz **Zgłoś**. Możesz też zablokować tę osobę. Jeśli zgłoszenie dotyczy zdjęcia, zgłoś wiadomość lub post, w którym je widzisz. Wiadomości możesz zgłaszać również po zablokowaniu rozmówcy.",
+				"Możesz też napisać na [contact@sefinek.net](mailto:contact@sefinek.net?subject=Quiet%20Days%20-%20Child%20safety). Za bezpieczeństwo dzieci w Quiet Days odpowiada twórca aplikacji, **Sefinek**. Do zgłoszenia e-mailem nie potrzebujesz konta. Podaj nazwę profilu lub link do posta, przybliżony czas i krótki opis sytuacji. **Nie pobieraj, nie kopiuj, nie załączaj ani nie przesyłaj dalej podejrzanych materiałów.**"
+			]
+		},
+		{
+			"id": "standards",
+			"title": "Czego zabrania Quiet Days",
+			"body": [
+				"Quiet Days zabrania wszelkich form wykorzystywania seksualnego dzieci i niegodziwego traktowania ich w celach seksualnych (CSAE). Zasady chronią każdą osobę poniżej 18 lat i obowiązują w całej usłudze, w tym w profilach, prywatnych rozmowach i na zdjęciach.",
+				"Nie wolno nawiązywać relacji z dzieckiem w celu wykorzystania seksualnego (grooming), nakłaniać go do kontaktów seksualnych lub przesyłania intymnych zdjęć, stosować w tym celu gróźb ani obiecywać nagród. Zabronione jest również ułatwianie takich działań innym osobom.",
+				"Zabronione jest tworzenie, pozyskiwanie, przechowywanie i udostępnianie materiałów przedstawiających seksualne wykorzystywanie dzieci (CSAM) oraz publikowanie odnośników do nich. Zakaz obejmuje także materiały przerobione lub wygenerowane komputerowo."
+			]
+		},
+		{
+			"id": "response",
+			"title": "Jak reagujemy",
+			"body": [
+				"Administrator priorytetowo rozpatruje zgłoszenia dotyczące bezpieczeństwa dzieci, ogranicza dostęp do podejrzanych materiałów na czas weryfikacji i usuwa treści naruszające zasady. Konta wykorzystywane do krzywdzenia dzieci są blokowane. Quiet Days zgłasza potwierdzone przypadki CSAM właściwym organom regionalnym lub krajowym i zabezpiecza dowody zgodnie z obowiązującym prawem.",
+				"Przed zgłoszeniem wiadomości zobaczysz, jaki fragment rozmowy otrzyma administrator. Zasady dostępu i przechowywania danych opisuje [polityka prywatności](/pl/projects/quiet-days/privacy-policy#moderation)."
+			]
+		},
+		{
+			"id": "controls",
+			"title": "Kto może się z Tobą kontaktować",
+			"body": [
+				"Możesz wyłączyć nowe prośby o rozmowę lub w ustawieniach bezpieczeństwa określić minimalny albo maksymalny wiek nadawcy. Zobacz też [zasady rozmów prywatnych](/pl/projects/quiet-days/terms-of-service#messages). Profil i podany wiek nie potwierdzają tożsamości rozmówcy."
+			]
+		}
+	]
+}

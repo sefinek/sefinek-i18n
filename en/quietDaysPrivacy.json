@@ -21,21 +21,25 @@
 			"title": "Posts, messages and diary",
 			"body": [
 				"The server stores posts, comments and photos for the community. It also stores chat requests, participants, messages, attachments and blocks. Private conversations are available to participants. Blocking stops new messages but leaves the conversation history visible. Reporting a message gives the administrator limited access as described below.",
-				"Your diary is private by default and has a separate password. If you make it public, all signed-in users can read it. For password recovery the server stores a passkey identifier and public key. Biometric verification happens on your device."
+				"When you save your first entry, you can add a separate diary password. Your diary is private either way. Without that password, anyone with access to your signed-in account can open it. If you set a password, the server stores its hash and the passkey identifier and public key for recovery. Any biometric verification happens on your device.",
+				"Only if you separately confirm publication of the entire diary can other signed-in users read your entries. Blocks still apply.",
+				"The server stores the sender age range you choose in safety settings and checks it for chat requests and messages. Other users cannot see your settings or date of birth.",
+				"If you use the optional loneliness counter, the server stores the start date you choose with your account. Only you can see how many days have passed since that date. You can change or delete the date without deleting your account."
 			]
 		},
 		{
 			"id": "moderation",
 			"title": "Safety and reports",
 			"body": [
-				"Automated filters check text and images intended for the community. Flagged content waits for human review. When you report a private message, the administrator can review that message, its reported photo and up to four messages on either side. You can see what will be included before submitting the report. Access is logged."
+				"Automated filters check text and images intended for the community. Flagged content waits for human review. When you report a private message, the administrator can review that message, its reported photo and up to four messages on either side. You can see what will be included before submitting the report. Access is logged.",
+				"To detect malicious links, the server checks domains in links you share with others, including in private messages. It sends only the domain to the Sefinek Blocklists API. It does not send the message, the rest of the URL or your account details."
 			]
 		},
 		{
 			"id": "network",
 			"title": "Connections and notifications",
 			"body": [
-				"The app uses HTTPS and encrypted WebSocket connections. The server encrypts message text before storing it. API logs include IP address, request URL, client information, referrer, status and response time to diagnose failures and prevent abuse. Logs are needed while investigating technical incidents and security issues.",
+				"The app uses HTTPS and encrypted WebSocket connections. The server encrypts message text before storing it. API logs include IP address, request URL, client information, referrer, status and response time to diagnose failures and prevent abuse. The server starts a new log file on the first day of each month and when a file exceeds 10 GB. It keeps up to five archives per log in addition to the current file.",
 				"On Android, Google Firebase Cloud Messaging uses an installation ID and a registration token to deliver alerts about replies and messages. Signing out disconnects the registration from your account."
 			]
 		},
@@ -43,7 +47,7 @@
 			"id": "errors",
 			"title": "Optional error reports",
 			"body": [
-				"If you opt in, BugSnag receives the error and stack trace, app and build details, operating system and runtime versions, device manufacturer and model, event time, time zone, app language and server address. Reports exclude account and device IDs, messages, session tracking and navigation history. You can turn reporting off in settings at any time."
+				"You can choose whether to send reports during initial setup or later in settings. If you opt in, BugSnag receives the error and stack trace, app and build details, operating system and runtime versions, device manufacturer and model, event time, time zone, app language and server address. Reports exclude account and device IDs, messages, session tracking and navigation history. You can turn reporting off in settings at any time."
 			]
 		},
 		{
@@ -58,7 +62,7 @@
 			"id": "retention",
 			"title": "Retention and deletion",
 			"body": [
-				"Account data and content stay on the server until deleted. Copies of reported conversations and photos are removed 90 days after the report is closed. Error reports expire according to the BugSnag plan. Support correspondence is deleted within five months after the case is closed, except where needed for legal obligations or claims. See [how to delete your account or selected data](/projects/quiet-days/delete-account)."
+				"Account data and content stay on the server until deleted. Copies of reported conversations and photos are removed 90 days after the report is closed. BugSnag keeps error reports for 7 days on its [free plan](https://www.bugsnag.com/pricing/). Support correspondence is deleted within five months after the case is closed, except where needed for legal obligations or claims. See [how to delete your account or selected data](/projects/quiet-days/delete-account)."
 			]
 		},
 		{

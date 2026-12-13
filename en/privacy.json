@@ -9,40 +9,11 @@
 	"updated": "Last updated: {{date}}",
 	"pending": "This section is being prepared.",
 	"relatedHeading": "Privacy",
-	"links": [
-		{
-			"path": "/privacy-policy",
-			"label": "Website sefinek.net"
-		},
-		{
-			"path": "/projects/telemavix/privacy-policy",
-			"label": "Telemavix Studio"
-		},
-		{
-			"path": "/projects/telemavix/mobile-app/privacy-policy",
-			"label": "Telemavix GPS"
-		},
-		{
-			"path": "/projects/meshcore/map/mobile-app/privacy-policy",
-			"label": "MeshCore Map"
-		},
-		{
-			"path": "/projects/meshcore/flasher/mobile-app/privacy-policy",
-			"label": "MeshCore Flasher"
-		},
-		{
-			"path": "/projects/quiet-days/privacy-policy",
-			"label": "Quiet Days"
-		},
-		{
-			"path": "/projects/quiet-days/delete-account",
-			"label": "Quiet Days - account deletion"
-		},
-		{
-			"path": "/data-deletion",
-			"label": "Data deletion"
-		}
-	],
+	"links": {
+		"website": "Website sefinek.net",
+		"appData": "App data",
+		"quietDaysAccount": "Quiet Days account"
+	},
 	"sections": [
 		{
 			"id": "controller",

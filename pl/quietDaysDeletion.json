@@ -19,7 +19,7 @@
 			"id": "removed",
 			"title": "Co zostanie usunięte",
 			"body": [
-				"Usunięcie konta kończy wszystkie sesje i usuwa profil, dane logowania, rejestracje powiadomień, pamiętnik, posty, komentarze, prośby o rozmowę i powiązane pliki.",
+				"Usunięcie konta kończy wszystkie sesje i usuwa profil, dane logowania, rejestracje powiadomień, pamiętnik, datę początkową licznika samotności, posty, komentarze, prośby o rozmowę i powiązane pliki.",
 				"**Prywatne rozmowy znikają u obu uczestników** wraz z wiadomościami, zdjęciami i załącznikami wysłanymi przez każdą ze stron. Nie dotyczy to kopii zapisanych przez inne osoby poza Quiet Days."
 			]
 		},
@@ -27,6 +27,7 @@
 			"id": "selected",
 			"title": "Jak usunąć wybrane dane i zachować konto",
 			"body": [
+				"Aby wyzerować licznik samotności, usuń zapisaną w nim datę początkową. Pozostałe dane konta zostaną zachowane.",
 				"Aby usunąć pojedynczy wpis, otwórz pamiętnik w profilu, odblokuj go w razie potrzeby, wybierz wpis i usuń go. Jeśli piszesz w tej sprawie e-mail, wskaż dane do usunięcia i zaznacz, że chcesz zachować konto. W przypadku logów lub raportów błędów podaj przybliżony czas zdarzenia, strefę czasową i wersję aplikacji, jeśli ją znasz."
 			]
 		},
