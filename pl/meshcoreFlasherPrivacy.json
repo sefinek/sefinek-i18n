@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Flasher - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe, opcjonalne raporty błędów Bugsnag i zgłoszenia dotyczące prywatności."
+		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe, opcjonalne raporty błędów BugSnag i zgłoszenia dotyczące prywatności."
 	},
 	"label": "MeshCore Flasher · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -11,8 +11,9 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"Twórcą aplikacji MeshCore Flasher na Androida (`com.sefinek.meshcoreflasher`) i administratorem danych związanych z jej API oraz obsługą zgłoszeń jest **Sefinek**. Kontakt w sprawach prywatności: [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"Aplikacja służy do wgrywania oprogramowania i obsługi urządzeń MeshCore przez USB. Korzystasz z niej bez konta."
+				"Twórcą aplikacji MeshCore Flasher na Androida (`com.sefinek.meshcoreflasher`) i administratorem danych związanych z jej API, diagnostyką, obsługą zgłoszeń i organizacją testów jest **Sefinek**. Kontakt w sprawach prywatności: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Aplikacja służy do wgrywania oprogramowania i obsługi urządzeń MeshCore przez USB. Korzystasz z niej bez konta.",
+				"Serwery administratora i lokalne kopie zapasowe znajdują się w Polsce. Dostęp administracyjny do serwerów ma wyłącznie administrator danych."
 			]
 		},
 		{
@@ -27,7 +28,7 @@
 			"id": "network",
 			"title": "Połączenia z internetem",
 			"body": [
-				"Aplikacja pobiera przez HTTPS katalog, ustawienia radiowe, informacje o wydaniach i pliki firmware z API flasher.meshcorepolska.org albo flasher.meshcoreprofiles.com. Serwer zapisuje w logach technicznych adres IP widoczny dla serwera, czas, metodę i ścieżkę żądania, nagłówek User-Agent z wersją aplikacji, kod odpowiedzi oraz czas obsługi żądania. Serwer wykorzystuje też adres IP do ograniczania liczby żądań.",
+				"Aplikacja pobiera przez HTTPS katalog, ustawienia radiowe, informacje o wydaniach i pliki firmware z API flasher.meshcorepolska.org albo flasher.meshcoreprofiles.com. Serwer zapisuje w logach technicznych adres IP widoczny dla serwera, czas, metodę i wzorzec ścieżki żądania, nagłówek User-Agent z wersją aplikacji, kod odpowiedzi oraz czas obsługi żądania. Serwer wykorzystuje też adres IP do ograniczania liczby żądań.",
 				"Cloudflare pośredniczy w połączeniach z API i przetwarza dane sieciowe przy dostarczaniu i ochronie usługi. Zobacz [politykę prywatności Cloudflare](https://www.cloudflare.com/privacypolicy/). Część obrazów urządzeń aplikacja pobiera bezpośrednio z flasher.meshcore.io, którego operator otrzymuje adres IP, ścieżkę żądania i User-Agent."
 			]
 		},
@@ -35,17 +36,18 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i oznaczenie buildu aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer Bugsnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
-				"Gdy nie powiedzie się wgrywanie oprogramowania, raport zawiera też model płytki i jej typ, rolę i wersję oprogramowania, etap, na którym wystąpił błąd, i kod błędu. Aplikacja nie dołącza nazwy ani klucza publicznego węzła, haseł ani identyfikatorów USB.",
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i identyfikator kompilacji aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Przy błędzie wgrywania raport może zawierać model i typ płytki, rolę i wersję firmware, informację o wybraniu kasowania pamięci, etap operacji i kod błędu. Aplikacja nie dodaje osobnych pól z nazwą ani kluczem publicznym węzła, hasłami czy identyfikatorami USB. Treść komunikatu zależy od błędu.",
 				"Raportowanie działa tylko w wydanych wersjach aplikacji i jest domyślnie wyłączone. Możesz je włączyć w przewodniku lub w ustawieniach (art. 6 ust. 1 lit. a RODO) i tam wycofać zgodę. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
-				"Bugsnag przechowuje raporty przez 7 dni w planie bezpłatnym."
+				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
 			]
 		},
 		{
 			"id": "recipients",
 			"title": "Odbiorcy i przetwarzanie za granicą",
 			"body": [
-				"Bugsnag obsługuje raporty błędów wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony."
+				"BugSnag obsługuje raporty błędów wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
+				"Ruch do serwerów administratora przechodzi przez Cloudflare. Przetwarzanie poza EOG może się odbywać na warunkach opisanych w [umowie Cloudflare](https://www.cloudflare.com/cloudflare-customer-dpa/), w tym z zastosowaniem standardowych klauzul umownych UE. O informacje o zabezpieczeniach i ich kopię możesz poprosić mailowo."
 			]
 		},
 		{
@@ -53,7 +55,24 @@
 			"title": "Cele, podstawy i okres przechowywania",
 			"body": [
 				"Dane żądań służą do dostarczania treści i plików, diagnozowania błędów serwera oraz ochrony usługi przed nadużyciami. Podstawą przetwarzania danych w logach oraz korespondencji dotyczącej aplikacji jest prawnie uzasadniony interes administratora w utrzymaniu usługi, zapewnieniu jej bezpieczeństwa i obsłudze zgłoszeń (art. 6 ust. 1 lit. f RODO).",
-				"Okres przechowywania logów zależy od czasu potrzebnego na wykrycie i zbadanie awarii lub nadużycia oraz od obowiązków prawnych związanych z danym przypadkiem. Korespondencja jest usuwana najpóźniej 5 miesięcy po zamknięciu zgłoszenia, z wyjątkami opisanymi na stronie [Usuwanie danych]({{dataDeletionUrl}})."
+				"PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu pozostaje bieżący plik i do 5 archiwów. Przy kolejnej rotacji najstarsze archiwum ponad ten limit jest usuwane."
+			]
+		},
+		{
+			"id": "contact",
+			"title": "Kontakt i zgłoszenia",
+			"body": [
+				"Pocztę obsługuje OVHcloud. Adres e-mail, treść wiadomości i załączniki służą do obsługi zgłoszenia i udokumentowania jego przebiegu (prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO). Podanie adresu jest dobrowolne, ale bez niego nie można udzielić odpowiedzi. Obsługa wniosków dotyczących praw z RODO wynika z obowiązku prawnego (art. 6 ust. 1 lit. c RODO).",
+				"Wiadomości i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy. Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń."
+			]
+		},
+		{
+			"id": "testing",
+			"title": "Zamknięte testy w Google Play",
+			"body": [
+				"Udział w testach jest dobrowolny. Za Twoją zgodą (art. 6 ust. 1 lit. a RODO) administrator zapisuje adres e-mail konta Google, język i datę zgody, żeby wysłać zaproszenie i kontaktować się w sprawie testów. Dodanie do listy w Play Console wymaga przekazania adresu firmie Google. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania. System może też zapisać czas wysłania zaproszenia i identyfikator wątku. Formularz korzysta z Cloudflare Turnstile, kontroli domeny pocztowej i list blokad adresów i domen w celu zapobiegania nadużyciom (art. 6 ust. 1 lit. f RODO).",
+				"Google przetwarza dane testerów jako odrębny administrator zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Obsługa testów może wiązać się z przetwarzaniem danych poza EOG.",
+				"Po zakończeniu testów adresy są usuwane z bazy, list testerów w Google Play i plików eksportu. Aby zrezygnować wcześniej, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W ciągu 24 godzin od otrzymania wiadomości administrator usuwa Twój adres z bazy i list testerów oraz kasuje korespondencję dotyczącą testów. Usuwa też adres z własnych eksportów."
 			]
 		},
 		{
@@ -61,7 +80,8 @@
 			"title": "Usuwanie danych i Twoje prawa",
 			"body": [
 				"Aby poprosić o usunięcie możliwych do zidentyfikowania raportów błędów lub danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
-				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
+				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
+				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
 			]
 		}
 	]

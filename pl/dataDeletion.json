@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Usuwanie danych | Sefinek",
-		"description": "Jak poprosić o usunięcie danych przetwarzanych przez moje aplikacje: plików na urządzeniu, raportów błędów i danych diagnostycznych."
+		"description": "Jak usunąć pliki aplikacji z urządzenia i poprosić o usunięcie raportów błędów, danych z logów i adresu z listy testerów."
 	},
 	"label": "Aplikacje",
 	"heading": "Usuwanie danych",
@@ -11,7 +11,7 @@
 			"id": "request",
 			"title": "Jak poprosić o usunięcie danych",
 			"body": [
-				"Napisz na [contact@sefinek.net](mailto:contact@sefinek.net?subject=Prosba%20o%20usuniecie%20danych). W temacie podaj **Usunięcie danych - nazwa aplikacji**.",
+				"Napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W temacie możesz wpisać **Usunięcie danych - nazwa aplikacji**.",
 				"Opisz dane, które chcesz usunąć. W przypadku raportu błędu podaj przybliżoną datę i godzinę ze strefą czasową oraz, jeśli je znasz, wersję aplikacji i model urządzenia.",
 				"Jeśli do odnalezienia danych będą potrzebne dodatkowe informacje lub nie uda się zidentyfikować raportu, otrzymasz informację w odpowiedzi."
 			]
@@ -21,8 +21,9 @@
 			"title": "Telemavix Studio",
 			"body": [
 				"**Dane na komputerze.** Zamknij program i usuń jego folder danych, aby skasować ustawienia, klucze API, pamięć podręczną oraz logi. W Windows zwykle jest to `%LOCALAPPDATA%\\Telemavix`. Odinstalowanie wersji z Microsoft Store usuwa dane zapisane w folderze pakietu. Projekty, filmy i pozostałe pliki zapisane w innych miejscach usuń osobno.",
-				"**Raporty o błędach.** W Ustawieniach > Prywatność możesz zatrzymać wysyłanie nowych raportów. BugSnag przechowuje dane raportów przez 7 dni w planie bezpłatnym. Jeśli chcesz wcześniej usunąć raport, napisz na podany wyżej adres i podaj informacje, które pomogą mi go odnaleźć.",
-				"**Zapytania do usług zewnętrznych.** Prośby dotyczące logów map lub odszyfrowywania logów lotu kieruj do swojego dostawcy map albo DJI."
+				"**Raporty o błędach.** W Ustawieniach > Prywatność możesz zatrzymać wysyłanie nowych raportów. BugSnag przechowuje dane raportów przez 7 dni w planie bezpłatnym. Jeśli chcesz wcześniej usunąć raport, napisz na podany wyżej adres i podaj informacje, które pomogą go odnaleźć.",
+				"**Zapytania do usług zewnętrznych.** Prośby dotyczące logów map lub odszyfrowywania logów lotu kieruj do swojego dostawcy map albo DJI.",
+				"**Logi API.** Aby ułatwić odnalezienie żądania sprawdzenia wersji w api.sefinek.net, podaj przybliżony czas uruchomienia i strefę czasową oraz wersję programu, jeśli ją znasz."
 			]
 		},
 		{
@@ -31,7 +32,7 @@
 			"body": [
 				"**Dane na urządzeniu:** przejazdy usuniesz z historii aplikacji, a pamięć podręczną map wyczyścisz w ustawieniach. Dane odzyskiwania i ustawienia możesz usunąć, czyszcząc dane aplikacji w ustawieniach Androida. Pliki w Documents/Telemavix oraz wyeksportowane i udostępnione kopie mogą pozostać po wyczyszczeniu danych lub odinstalowaniu aplikacji. Usuń je osobno w menedżerze plików lub usłudze, w której je przechowujesz. Deweloper nie ma zdalnego dostępu do tych plików.",
 				"**Urządzenia Bluetooth.** Zapamiętaną kamerę DJI lub hulajnogę Segway możesz usunąć z ustawień danej integracji. Dane GPS zapisane w filmie na kamerze usuniesz razem z plikiem filmu. Kopie filmu usuń osobno.",
-				"**Raporty błędów.** Bugsnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
+				"**Raporty błędów.** BugSnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
 				"**Zapytania o mapy.** W sprawie logów domyślnego serwera map napisz do OpenStreetMap Foundation na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy). Jeśli używasz własnego serwera kafelków, skontaktuj się z jego dostawcą."
 			]
 		},
@@ -40,8 +41,9 @@
 			"title": "MeshCore Map",
 			"body": [
 				"**Dane na urządzeniu:** ustawienia, zapisana pozycja, lista węzłów i obszary offline oraz lokalne kopie kluczy API możesz usunąć, czyszcząc dane aplikacji lub ją odinstalowując.",
-				"**Raporty błędów:** w planie bezpłatnym Bugsnag przechowuje raporty przez 7 dni. Jeśli chcesz poprosić o wcześniejsze usunięcie, napisz na podany wyżej adres i podaj przybliżony czas zdarzenia ze strefą czasową, wersję aplikacji i model urządzenia. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raport.",
-				"**Logi własnych API:** w sprawie wpisów dotyczących map.meshcoreprofiles.com lub api.sefinek.net napisz na podany wyżej adres i podaj przybliżony czas żądania ze strefą czasową oraz opisz używaną funkcję. Logami zewnętrznych usług mapowych zarządzają ich dostawcy. Więcej informacji znajdziesz w [polityce prywatności MeshCore Map](/pl/projects/meshcore/map/mobile-app/privacy-policy)."
+				"**Raporty błędów:** w planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Jeśli chcesz poprosić o wcześniejsze usunięcie, napisz na podany wyżej adres i podaj przybliżony czas zdarzenia ze strefą czasową, wersję aplikacji i model urządzenia. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raport.",
+				"**Logi własnych API:** w sprawie wpisów dotyczących mapa.meshcorepolska.org, map.meshcoreprofiles.com lub api.sefinek.net napisz na podany wyżej adres i podaj przybliżony czas żądania ze strefą czasową oraz opisz używaną funkcję. Logami zewnętrznych usług mapowych zarządzają ich dostawcy. Więcej informacji znajdziesz w [polityce prywatności MeshCore Map](/pl/projects/meshcore/map/mobile-app/privacy-policy).",
+				"**Węzeł na mapie.** Opcja usunięcia węzła przygotowuje w aplikacji pocztowej wiadomość z kluczem publicznym do operatora map.meshcore.io. Sprawdź ją i wyślij. Trwałe usunięcie wymaga zmiany u źródła, bo mapa aplikacji odświeża listę z tego serwisu. W sprawie danych przetwarzanych przez administratora aplikacji możesz zawsze napisać na [contact@sefinek.net](mailto:contact@sefinek.net)."
 			]
 		},
 		{
@@ -50,14 +52,21 @@
 			"body": [
 				"**Dane na telefonie.** Aby usunąć ustawienia, pamięć podręczną i pobrane pliki firmware, wyczyść dane aplikacji w ustawieniach Androida lub ją odinstaluj.",
 				"**Logi API.** Aby poprosić o usunięcie danych, napisz na powyższy adres i podaj w temacie nazwę aplikacji. W wiadomości podaj przybliżoną datę i godzinę ze strefą czasową oraz opisz wykonywaną operację. Szczegóły opisuje [polityka prywatności MeshCore Flasher](/pl/projects/meshcore/flasher/mobile-app/privacy-policy).",
-				"**Raporty błędów.** W planie bezpłatnym Bugsnag przechowuje raporty przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na powyższy adres i podaj przybliżoną datę i godzinę błędu ze strefą czasową, wersję aplikacji i model urządzenia. Możliwość usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny."
+				"**Raporty błędów.** W planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na powyższy adres i podaj przybliżoną datę i godzinę błędu ze strefą czasową, wersję aplikacji i model urządzenia. Możliwość usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny."
+			]
+		},
+		{
+			"id": "testing",
+			"title": "Testy Telemavix GPS i MeshCore Flashera",
+			"body": [
+				"Po zakończeniu testów adresy są usuwane z bazy, list testerów w Google Play i plików eksportu. Aby zrezygnować wcześniej, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W ciągu 24 godzin od otrzymania wiadomości administrator usuwa Twój adres z bazy i list testerów oraz kasuje korespondencję dotyczącą testów. Usuwa też adres z własnych eksportów."
 			]
 		},
 		{
 			"id": "retained",
 			"title": "Jakie dane mogą pozostać",
 			"body": [
-				"Korespondencja jest usuwana najpóźniej 5 miesięcy po zamknięciu zgłoszenia.",
+				"Pozostała korespondencja i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy.",
 				"Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń. W takim przypadku otrzymasz informację o przyczynie i okresie ich przechowywania."
 			]
 		},

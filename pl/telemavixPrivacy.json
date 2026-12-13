@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Telemavix GPS - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Polityka prywatności aplikacji mobilnej Telemavix GPS: lokalne trasy GPS, mapy OpenStreetMap, opcjonalne raporty błędów Bugsnag i usuwanie danych."
+		"description": "Polityka prywatności aplikacji mobilnej Telemavix GPS: lokalne trasy GPS, mapy OpenStreetMap, opcjonalne raporty błędów BugSnag i usuwanie danych."
 	},
 	"label": "Telemavix GPS · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"**Sefinek** jest twórcą Telemavix GPS i administratorem danych osobowych przetwarzanych w celu diagnozowania błędów i obsługi zgłoszeń. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** jest twórcą Telemavix GPS i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki, obsługi zgłoszeń i organizacji testów. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Telemavix GPS wyświetla prędkość, dystans i trasę oraz zapisuje dane GPS i odczyty czujników telefonu w plikach FIT i GPX. Zapisane dane można wykorzystać w [Telemavix Studio](https://github.com/sefinek/telemavix-studio) do nałożenia prędkości, trasy i innych wskazań na film.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}})."
 			]
@@ -47,11 +47,11 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **Bugsnag (SmartBear)** do diagnozowania błędów. Raporty zawierają opis błędu, stos wywołań, wersję aplikacji, wersje systemu i środowiska wykonawczego oraz producenta i model urządzenia. Podczas wysyłania raportu Bugsnag otrzymuje również adres IP urządzenia.",
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania błędów. Raporty zawierają opis błędu, stos wywołań, wersję aplikacji, wersje systemu i środowiska wykonawczego oraz producenta i model urządzenia. Podczas wysyłania raportu BugSnag otrzymuje również adres IP urządzenia. Numer wersji może zawierać skrócony identyfikator zmiany w kodzie.",
 				"Raportowanie jest domyślnie wyłączone. Możesz je dobrowolnie włączyć w oknie powitalnym lub ustawieniach aplikacji. Odmowa nie wpływa na rejestrowanie przejazdów.",
 				"Do raportów nie są dołączane trasy GPS, pliki przejazdów ani dane odtwarzanej muzyki. Komunikat błędu może zawierać informacje o operacji, która się nie powiodła.",
 				"Podstawą przetwarzania danych diagnostycznych jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją wycofać w dowolnym momencie, wyłączając raportowanie w ustawieniach. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
-				"Bugsnag automatycznie usuwa zdarzenia po upływie okresu przechowywania określonego przez plan usługi. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni."
+				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
 			]
 		},
 		{
@@ -66,9 +66,9 @@
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"Bugsnag otrzymuje raporty błędów. Zapytania o kafelki otrzymują OSMF i dostawcy obsługujący jej serwery albo dostawca serwera map wybranego w ustawieniach. Połączona kamera DJI otrzymuje dane GPS przez Bluetooth. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do dewelopera są przetwarzane przez dostawcę poczty na potrzeby dostarczenia i przechowywania korespondencji.",
+				"BugSnag otrzymuje raporty błędów. Zapytania o kafelki otrzymują OSMF i dostawcy obsługujący jej serwery albo dostawca serwera map wybranego w ustawieniach. Połączona kamera DJI otrzymuje dane GPS przez Bluetooth. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do dewelopera są przetwarzane przez OVHcloud na potrzeby dostarczenia i przechowywania korespondencji.",
 				"Pobieranie map i wysyłanie raportów odbywa się przez HTTPS. Pliki FIT/GPX mogą zawierać lokalizację i telemetrię przejazdu. Przed udostępnieniem sprawdź, jakie informacje przekazujesz odbiorcy.",
-				"Bugsnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/). Jej sekcja 7 przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
+				"BugSnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/). Jej sekcja 7 przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"OSMF korzysta z serwerów map rozmieszczonych na świecie. Lokalizacje przetwarzania i zasady ochrony danych opisuje w swojej [polityce prywatności](https://osmfoundation.org/wiki/Privacy_Policy)."
 			]
 		},
@@ -76,8 +76,17 @@
 			"id": "contact",
 			"title": "Kontakt i korespondencja",
 			"body": [
-				"Kontaktując się ze mną, przekazujesz adres e-mail i treść wiadomości. Używam ich do odpowiedzi i obsługi zgłoszenia na podstawie uzasadnionego interesu w prowadzeniu korespondencji (art. 6 ust. 1 lit. f RODO). Podanie tych danych jest dobrowolne, ale bez adresu kontaktowego nie mogę odpowiedzieć.",
-				"Żądania dotyczące praw z RODO obsługuję w ramach obowiązku prawnego (art. 6 ust. 1 lit. c RODO). Korespondencję przechowuję do zamknięcia sprawy i maksymalnie przez 5 miesięcy później, aby udokumentować jej obsługę (art. 6 ust. 1 lit. f RODO). Wyjątki opisuje strona [Usuwanie danych]({{dataDeletionUrl}})."
+				"Pocztę obsługuje OVHcloud. Adres e-mail, treść wiadomości i załączniki służą do obsługi zgłoszenia i udokumentowania jego przebiegu (prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO). Podanie adresu jest dobrowolne, ale bez niego nie można udzielić odpowiedzi. Obsługa wniosków dotyczących praw z RODO wynika z obowiązku prawnego (art. 6 ust. 1 lit. c RODO).",
+				"Wiadomości i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy. Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń."
+			]
+		},
+		{
+			"id": "testing",
+			"title": "Zamknięte testy w Google Play",
+			"body": [
+				"Udział w testach jest dobrowolny. Za Twoją zgodą (art. 6 ust. 1 lit. a RODO) administrator zapisuje adres e-mail konta Google, język i datę zgody, żeby wysłać zaproszenie i kontaktować się w sprawie testów. Dodanie do listy w Play Console wymaga przekazania adresu firmie Google. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
+				"Google przetwarza dane testerów jako odrębny administrator zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Obsługa testów może wiązać się z przetwarzaniem danych poza EOG.",
+				"Po zakończeniu testów adresy są usuwane z bazy, list testerów w Google Play i plików eksportu. Aby zrezygnować wcześniej, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W ciągu 24 godzin od otrzymania wiadomości administrator usuwa Twój adres z bazy i list testerów oraz kasuje korespondencję dotyczącą testów. Usuwa też adres z własnych eksportów."
 			]
 		},
 		{
@@ -85,7 +94,8 @@
 			"title": "Usuwanie danych, kontakt i Twoje prawa",
 			"body": [
 				"Instrukcję usuwania plików z urządzenia i zgłaszania próśb o usunięcie raportów znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}). Wyłączenie raportowania nie usuwa wcześniejszych raportów.",
-				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu. Żądania kieruj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca. Jeśli termin zostanie przedłużony, w tym czasie otrzymasz informację o przyczynie i nowym terminie odpowiedzi.",
+				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Żądania kieruj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca. Jeśli termin zostanie przedłużony, w tym czasie otrzymasz informację o przyczynie i nowym terminie odpowiedzi.",
+				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
 				"Możesz złożyć skargę do właściwego organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych (UODO). Aplikacja nie podejmuje zautomatyzowanych decyzji wywołujących wobec Ciebie skutki prawne lub podobnie istotne skutki."
 			]
 		}

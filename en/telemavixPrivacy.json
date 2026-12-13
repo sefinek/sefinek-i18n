@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Telemavix GPS - mobile app privacy policy | Sefinek",
-		"description": "Privacy policy for the Telemavix GPS mobile app: local GPS recordings, OpenStreetMap maps, optional Bugsnag error reports and data deletion."
+		"description": "Privacy policy for the Telemavix GPS mobile app: local GPS recordings, OpenStreetMap maps, optional BugSnag error reports and data deletion."
 	},
 	"label": "Telemavix GPS · Mobile app",
 	"heading": "Privacy policy",
@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Who is responsible",
 			"body": [
-				"**Sefinek** develops Telemavix GPS and is the controller of personal data processed for app diagnostics and handling requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** develops Telemavix GPS and is the controller of personal data processed for diagnostics, support, and closed testing. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Telemavix GPS displays speed, distance and your route, and records GPS data and phone sensor readings in FIT and GPX files. The recorded data can be used in [Telemavix Studio](https://github.com/sefinek/telemavix-studio) to overlay speed, the route and other readings on a video.",
 				"The app does not require an account or display advertising. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}})."
 			]
@@ -47,11 +47,11 @@
 			"id": "diagnostics",
 			"title": "Optional error reporting",
 			"body": [
-				"The app uses **Bugsnag (SmartBear)** to diagnose errors. Reports contain the error description, stack trace, app version, operating system and runtime versions, and device manufacturer and model. Bugsnag also receives the device IP address when a report is sent.",
+				"The app uses **BugSnag (SmartBear)** to diagnose errors. Reports contain the error description, stack trace, app version, operating system and runtime versions, and device manufacturer and model. BugSnag also receives the device IP address when a report is sent. The app version may include a short commit ID.",
 				"Reporting is disabled by default. You can choose to enable it in the welcome guide or app settings. Refusing does not affect ride recording.",
 				"Reports do not include GPS tracks, ride files or music playback data. Error messages may contain information about the operation that failed.",
 				"Diagnostic data is processed with your consent (Article 6(1)(a) GDPR). You can withdraw consent at any time by disabling reporting in settings. Withdrawal does not affect the lawfulness of earlier processing.",
-				"Bugsnag automatically deletes events at the end of the service plan's retention period. The Free plan retains events for 7 days."
+				"The project uses the free BugSnag plan, which retains reports for 7 days. Only the controller can access the reports through the project account. The controller does not keep additional copies."
 			]
 		},
 		{
@@ -66,9 +66,9 @@
 			"id": "recipients",
 			"title": "Recipients, security and international processing",
 			"body": [
-				"Bugsnag receives error reports. Tile requests go to OSMF and its map infrastructure providers or to the map provider selected in settings. The connected DJI camera receives GPS data over Bluetooth. Exported files go to the apps or recipients you select. The email provider processes messages you send to the developer to deliver and store correspondence.",
+				"BugSnag receives error reports. Tile requests go to OSMF and its map infrastructure providers or to the map provider selected in settings. The connected DJI camera receives GPS data over Bluetooth. Exported files go to the apps or recipients you select. OVHcloud processes messages you send to the developer to deliver and store correspondence.",
 				"Map downloads and error reports use HTTPS. FIT/GPX files may contain ride location and telemetry. Check what information you are sending before sharing a file.",
-				"Bugsnag uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/). Section 7 provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision.",
+				"BugSnag uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/). Section 7 provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision.",
 				"OSMF uses map servers around the world. Its [privacy policy](https://osmfoundation.org/wiki/Privacy_Policy) describes processing locations and data protection practices."
 			]
 		},
@@ -76,8 +76,17 @@
 			"id": "contact",
 			"title": "Contact and correspondence",
 			"body": [
-				"When you contact me, you provide your email address and message. I use them to reply and handle your enquiry based on my legitimate interest in handling correspondence (Article 6(1)(f) GDPR). Providing this information is voluntary, but I cannot reply without a contact address.",
-				"Requests concerning GDPR rights are handled to meet a legal obligation (Article 6(1)(c) GDPR). Correspondence is kept until the matter is closed and for up to 5 months afterward to document how it was handled (Article 6(1)(f) GDPR). Exceptions are explained on the [Data deletion]({{dataDeletionUrl}}) page."
+				"OVHcloud handles email. The controller uses your email address, message, and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your address is optional, but a reply requires a contact address. The controller handles requests to exercise GDPR rights to comply with a legal obligation (Article 6(1)(c) GDPR).",
+				"Messages and attachments are deleted within 5 months after the case is closed. Longer retention is limited to information required by law or needed to establish, exercise, or defend legal claims."
+			]
+		},
+		{
+			"id": "testing",
+			"title": "Closed testing on Google Play",
+			"body": [
+				"Testing is optional. With your consent (Article 6(1)(a) GDPR), the controller records your Google Account email address, language, and consent date to invite you and contact you about testing. Adding you to the Play Console tester list requires sharing the address with Google. Withdrawal does not affect the lawfulness of earlier processing.",
+				"Google processes tester data as a separate controller under the [Google Privacy Policy](https://policies.google.com/privacy). Testing may involve processing outside the EEA.",
+				"When testing ends, email addresses are removed from the database, Google Play tester lists, and exported files. To leave early, email [contact@sefinek.net](mailto:contact@sefinek.net). Within 24 hours of receiving the request, the controller removes your address from the database and tester lists and deletes the related correspondence. Your address is also removed from the controller’s exports."
 			]
 		},
 		{
@@ -85,7 +94,8 @@
 			"title": "Deletion, contact and your rights",
 			"body": [
 				"See [Data deletion]({{dataDeletionUrl}}) for instructions on removing files from your device and requesting deletion of reports. Disabling reporting does not delete earlier reports.",
-				"Subject to the conditions set out in the GDPR, you have rights of access, rectification, erasure, restriction, portability and objection. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month. If more time is needed, you will be told the reason and the new response deadline within that period.",
+				"Subject to the conditions set out in the GDPR, you have rights of access, rectification, erasure, restriction, and portability. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month. If more time is needed, you will be told the reason and the new response deadline within that period.",
+				"**You can object** to processing based on the controller’s legitimate interests on grounds relating to your particular situation (Article 21 GDPR).",
 				"You may complain to the relevant supervisory authority, including the President of the Personal Data Protection Office (UODO) in Poland. The app does not make automated decisions that produce legal or similarly significant effects on you."
 			]
 		}

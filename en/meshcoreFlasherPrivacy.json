@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Flasher - mobile app privacy policy | Sefinek",
-		"description": "How MeshCore Flasher handles USB device data, network requests, optional Bugsnag error reports and privacy requests."
+		"description": "How MeshCore Flasher handles USB device data, network requests, optional BugSnag error reports and privacy requests."
 	},
 	"label": "MeshCore Flasher · Mobile app",
 	"heading": "Privacy policy",
@@ -11,8 +11,9 @@
 			"id": "controller",
 			"title": "Who is responsible",
 			"body": [
-				"**Sefinek** develops MeshCore Flasher for Android (`com.sefinek.meshcoreflasher`) and is the controller for data processed through its API and when handling requests. For privacy inquiries, email [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"The app flashes firmware and works with MeshCore devices over USB. You can use it without an account."
+				"**Sefinek** develops MeshCore Flasher for Android (`com.sefinek.meshcoreflasher`) and is the controller for data processed through its API and for diagnostics, support, and closed testing. For privacy inquiries, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"The app flashes firmware and works with MeshCore devices over USB. You can use it without an account.",
+				"The controller’s servers and local backups are in Poland. Only the controller has administrative access to these servers."
 			]
 		},
 		{
@@ -27,7 +28,7 @@
 			"id": "network",
 			"title": "Internet connections",
 			"body": [
-				"The app uses HTTPS to retrieve the catalog, radio presets, release information, and firmware files from the API at flasher.meshcorepolska.org or flasher.meshcoreprofiles.com. The server logs the IP address visible to it, request time, method and path, User-Agent containing the app version, response status, and response time. The server also uses IP addresses to rate-limit requests.",
+				"The app uses HTTPS to retrieve the catalog, radio presets, release information, and firmware files from the API at flasher.meshcorepolska.org or flasher.meshcoreprofiles.com. The server logs the IP address visible to it, request time, method, route pattern, User-Agent containing the app version, response status, and response time. The server also uses IP addresses to rate-limit requests.",
 				"Cloudflare handles API connections and processes network data to deliver and protect the service. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/). The app downloads some device images directly from flasher.meshcore.io, whose operator receives the IP address, request path, and User-Agent."
 			]
 		},
@@ -35,17 +36,18 @@
 			"id": "diagnostics",
 			"title": "Optional error reporting",
 			"body": [
-				"The app uses **Bugsnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description and stack trace, the app version, build number and build identification (commit hash and date), operating system and runtime versions, device manufacturer and model, the date and time of the error with its time zone, the app language and the address of the server it connects to. The Bugsnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
-				"When flashing fails, the report also contains the board model and type, the firmware role and version, the stage at which it failed and the error code. The app does not attach the node name or public key, passwords or USB identifiers.",
+				"The app uses **BugSnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description and stack trace, the app version, build number and build identification (commit hash and date), operating system and runtime versions, device manufacturer and model, the date and time of the error with its time zone, the app language and the address of the server it connects to. The BugSnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
+				"If flashing fails, the report may include the board model and type, firmware role and version, whether you selected the erase option, the operation stage, and the error code. The app does not add separate fields for the node name, public key, passwords, or USB identifiers. Message content depends on the error.",
 				"Reporting runs only in released versions of the app and is off by default. You can turn it on in the setup guide or in the settings (Article 6(1)(a) GDPR) and withdraw your consent there. Turning reporting off prevents new reports from being created. Reports already queued may still be sent. Withdrawal does not affect the lawfulness of processing before you withdrew consent.",
-				"Bugsnag retains reports for 7 days on its free plan."
+				"The project uses the free BugSnag plan, which retains reports for 7 days. Only the controller can access the reports through the project account. The controller does not keep additional copies."
 			]
 		},
 		{
 			"id": "recipients",
 			"title": "Recipients and processing abroad",
 			"body": [
-				"Bugsnag handles the error reports you have allowed. It uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/), which provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision."
+				"BugSnag handles the error reports you have allowed. It uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/), which provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision.",
+				"Traffic to the controller’s servers passes through Cloudflare. Processing outside the EEA may be subject to the safeguards in the [Cloudflare agreement](https://www.cloudflare.com/cloudflare-customer-dpa/), including EU standard contractual clauses. You can email the controller for information about the safeguards and a copy."
 			]
 		},
 		{
@@ -53,7 +55,24 @@
 			"title": "Purposes, legal basis, and retention",
 			"body": [
 				"Request data is used to deliver content and files, troubleshoot server errors, and protect the service from abuse. The controller's legitimate interests in operating and securing the service and handling requests are the basis for processing log data and correspondence about the app (Article 6(1)(f) of the GDPR).",
-				"Log retention depends on the time needed to detect and investigate outages or abuse and on any legal obligations that apply to a particular case. Correspondence is deleted no later than five months after the request is closed, subject to the exceptions described on the [Data deletion]({{dataDeletionUrl}}) page."
+				"PM2 rotates logs on the first day of each month and when a log reaches 10 GiB. PM2 keeps the current file and up to 5 archives per log, removing the oldest archives as needed."
+			]
+		},
+		{
+			"id": "contact",
+			"title": "Contact and support",
+			"body": [
+				"OVHcloud handles email. The controller uses your email address, message, and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your address is optional, but a reply requires a contact address. The controller handles requests to exercise GDPR rights to comply with a legal obligation (Article 6(1)(c) GDPR).",
+				"Messages and attachments are deleted within 5 months after the case is closed. Longer retention is limited to information required by law or needed to establish, exercise, or defend legal claims."
+			]
+		},
+		{
+			"id": "testing",
+			"title": "Closed testing on Google Play",
+			"body": [
+				"Testing is optional. With your consent (Article 6(1)(a) GDPR), the controller records your Google Account email address, language, and consent date to invite you and contact you about testing. Adding you to the Play Console tester list requires sharing the address with Google. Withdrawal does not affect the lawfulness of earlier processing. The system may also record the invitation time and email thread ID. The form uses Cloudflare Turnstile, mail domain checks, and address and domain blocklists to prevent abuse (Article 6(1)(f) GDPR).",
+				"Google processes tester data as a separate controller under the [Google Privacy Policy](https://policies.google.com/privacy). Testing may involve processing outside the EEA.",
+				"When testing ends, email addresses are removed from the database, Google Play tester lists, and exported files. To leave early, email [contact@sefinek.net](mailto:contact@sefinek.net). Within 24 hours of receiving the request, the controller removes your address from the database and tester lists and deletes the related correspondence. Your address is also removed from the controller’s exports."
 			]
 		},
 		{
@@ -61,7 +80,8 @@
 			"title": "Data deletion and your rights",
 			"body": [
 				"To request deletion of identifiable error reports or data from the API logs, email [contact@sefinek.net](mailto:contact@sefinek.net). Include the app name, the approximate request time with time zone, and what you were doing, such as downloading firmware. See the [Data deletion]({{dataDeletionUrl}}) page for instructions.",
-				"Subject to the GDPR, you have rights of access, rectification, erasure, restriction, portability, and objection. You may lodge a complaint with a supervisory authority, including the President of the Personal Data Protection Office in Poland."
+				"**You can object** to processing based on the controller’s legitimate interests on grounds relating to your particular situation (Article 21 GDPR).",
+				"Subject to the GDPR, you have rights of access, rectification, erasure, restriction, and portability. You may lodge a complaint with a supervisory authority, including the President of the Personal Data Protection Office in Poland."
 			]
 		}
 	]
