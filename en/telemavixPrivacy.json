@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Who is responsible",
 			"body": [
-				"**Sefinek** develops Telemavix GPS and is the controller of personal data processed for diagnostics, support, and closed testing. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** develops Telemavix GPS and is the controller of personal data processed for diagnostics and support. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Telemavix GPS displays speed, distance and your route, and records GPS data and phone sensor readings in FIT and GPX files. The recorded data can be used in [Telemavix Studio](https://github.com/sefinek/telemavix-studio) to overlay speed, the route and other readings on a video.",
 				"The app does not require an account or display advertising. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}})."
 			]
@@ -78,15 +78,6 @@
 			"body": [
 				"OVHcloud handles email. The controller uses your email address, message, and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your address is optional, but a reply requires a contact address. The controller handles requests to exercise GDPR rights to comply with a legal obligation (Article 6(1)(c) GDPR).",
 				"Messages and attachments are deleted within 5 months after the case is closed. Longer retention is limited to information required by law or needed to establish, exercise, or defend legal claims."
-			]
-		},
-		{
-			"id": "testing",
-			"title": "Closed testing on Google Play",
-			"body": [
-				"Testing is optional. With your consent (Article 6(1)(a) GDPR), the controller records your Google Account email address, language, and consent date to invite you and contact you about testing. Adding you to the Play Console tester list requires sharing the address with Google. Withdrawal does not affect the lawfulness of earlier processing.",
-				"Google processes tester data as a separate controller under the [Google Privacy Policy](https://policies.google.com/privacy). Testing may involve processing outside the EEA.",
-				"When testing ends, email addresses are removed from the database, Google Play tester lists, and exported files. To leave early, email [contact@sefinek.net](mailto:contact@sefinek.net). Within 24 hours of receiving the request, the controller removes your address from the database and tester lists and deletes the related correspondence. Your address is also removed from the controller’s exports."
 			]
 		},
 		{

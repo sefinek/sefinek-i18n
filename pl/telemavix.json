@@ -10,10 +10,10 @@
 	"pageHeading": "Telemavix - nakładki telemetryczne do filmów",
 	"intro": "Twoje nagrania mogą pokazać więcej! W Telemavix Studio masz do wyboru ponad 40 widżetów, od mapy i prędkościomierza po tętno i parametry lotu. Dane do nakładki wczytasz z oryginalnego MP4 obsługiwanej kamery lub drona, śladu FIT lub GPX albo dziennika lotu DJI. Trasę i odczyty z czujników telefonu zapiszesz w Telemavix GPS. Z kamerą Osmo Action 4, 5 Pro lub 6 aplikacja może zastąpić pilot DJI Osmo Action GPS Bluetooth Remote Controller (ok. 360 zł). Jednym przyciskiem uruchomisz zapis trasy i nagrywanie filmu, a kamera umieści pozycję GPS w swoim pliku MP4.",
 	"cta": {
-		"alpha": "Dołącz do zamkniętych testów",
 		"download": "Pobierz Telemavix Studio",
 		"guide": "Przewodnik",
-		"source": "Kod źródłowy Studio"
+		"source": "Kod źródłowy Studio",
+		"play": "Telemavix GPS w Google Play"
 	},
 	"videos": {
 		"title": "Przykładowe filmy z nakładkami telemetrycznymi",
@@ -57,10 +57,9 @@
 	"apps": {
 		"title": "Od trasy GPS do filmu z telemetrią",
 		"mobile": {
-			"badge": "Zamknięte testy alpha",
+			"badge": "Aplikacja mobilna",
 			"title": "Telemavix GPS na Androida",
 			"text": "Zapisuj trasę i odczyty z czujników telefonu podczas aktywności, także przy wygaszonym ekranie.",
-			"alpha": "Dołącz do zamkniętych testów",
 			"privacy": "Polityka prywatności",
 			"highlights": [
 				{
@@ -75,7 +74,8 @@
 			"screens": {
 				"dashboard": "Panel Telemavix GPS z prędkościomierzem, dystansem, czasem i nachyleniem.",
 				"camera": "Ekran „Nagrywanie z kamerą” w Telemavix GPS pokazuje przesyłanie pozycji do kamery DJI i powiązanie nagrywania z zapisem trasy."
-			}
+			},
+			"play": "Pobierz z Google Play"
 		},
 		"desktop": {
 			"title": "Telemavix Studio",

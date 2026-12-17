@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"**Sefinek** jest twórcą Telemavix GPS i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki, obsługi zgłoszeń i organizacji testów. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"**Sefinek** jest twórcą Telemavix GPS i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki i obsługi zgłoszeń. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Telemavix GPS wyświetla prędkość, dystans i trasę oraz zapisuje dane GPS i odczyty czujników telefonu w plikach FIT i GPX. Zapisane dane można wykorzystać w [Telemavix Studio](https://github.com/sefinek/telemavix-studio) do nałożenia prędkości, trasy i innych wskazań na film.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}})."
 			]
@@ -78,15 +78,6 @@
 			"body": [
 				"Pocztę obsługuje OVHcloud. Adres e-mail, treść wiadomości i załączniki służą do obsługi zgłoszenia i udokumentowania jego przebiegu (prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO). Podanie adresu jest dobrowolne, ale bez niego nie można udzielić odpowiedzi. Obsługa wniosków dotyczących praw z RODO wynika z obowiązku prawnego (art. 6 ust. 1 lit. c RODO).",
 				"Wiadomości i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy. Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń."
-			]
-		},
-		{
-			"id": "testing",
-			"title": "Zamknięte testy w Google Play",
-			"body": [
-				"Udział w testach jest dobrowolny. Za Twoją zgodą (art. 6 ust. 1 lit. a RODO) administrator zapisuje adres e-mail konta Google, język i datę zgody, żeby wysłać zaproszenie i kontaktować się w sprawie testów. Dodanie do listy w Play Console wymaga przekazania adresu firmie Google. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
-				"Google przetwarza dane testerów jako odrębny administrator zgodnie z [polityką prywatności Google](https://policies.google.com/privacy). Obsługa testów może wiązać się z przetwarzaniem danych poza EOG.",
-				"Po zakończeniu testów adresy są usuwane z bazy, list testerów w Google Play i plików eksportu. Aby zrezygnować wcześniej, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W ciągu 24 godzin od otrzymania wiadomości administrator usuwa Twój adres z bazy i list testerów oraz kasuje korespondencję dotyczącą testów. Usuwa też adres z własnych eksportów."
 			]
 		},
 		{

@@ -64,7 +64,7 @@
 		},
 		{
 			"id": "testing",
-			"title": "Testy Telemavix GPS i MeshCore Flashera",
+			"title": "Testy MeshCore Flashera",
 			"body": [
 				"Po zakończeniu testów adresy są usuwane z bazy, list testerów w Google Play i plików eksportu. Aby zrezygnować wcześniej, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W ciągu 24 godzin od otrzymania wiadomości administrator usuwa Twój adres z bazy i list testerów oraz kasuje korespondencję dotyczącą testów. Usuwa też adres z własnych eksportów."
 			]

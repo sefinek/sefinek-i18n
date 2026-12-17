@@ -64,7 +64,7 @@
 		},
 		{
 			"id": "testing",
-			"title": "Telemavix GPS and MeshCore Flasher testing",
+			"title": "MeshCore Flasher testing",
 			"body": [
 				"When testing ends, email addresses are removed from the database, Google Play tester lists, and exported files. To leave early, email [contact@sefinek.net](mailto:contact@sefinek.net). Within 24 hours of receiving the request, the controller removes your address from the database and tester lists and deletes the related correspondence. Your address is also removed from the controller’s exports."
 			]

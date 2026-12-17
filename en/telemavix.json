@@ -10,10 +10,10 @@
 	"pageHeading": "Telemavix - telemetry overlays for videos",
 	"intro": "Your footage can show more. Choose from over 40 widgets in Telemavix Studio, from maps and speedometers to heart rate and flight data. Use data from the original MP4 of a supported camera or drone, a FIT or GPX track, or a DJI flight log. Use Telemavix GPS to record your route and phone sensor readings. With an Osmo Action 4, 5 Pro or 6, the app can replace the DJI Osmo Action GPS Bluetooth Remote Controller. One button starts logging and filming, and the camera saves GPS positions in its MP4 file.",
 	"cta": {
-		"alpha": "Join the closed alpha",
 		"download": "Download Telemavix Studio",
 		"guide": "Guide",
-		"source": "Studio source code"
+		"source": "Studio source code",
+		"play": "Telemavix GPS on Google Play"
 	},
 	"videos": {
 		"title": "Example videos with telemetry overlays",
@@ -57,10 +57,9 @@
 	"apps": {
 		"title": "From GPS track to video overlay",
 		"mobile": {
-			"badge": "Closed alpha",
+			"badge": "Mobile app",
 			"title": "Telemavix GPS for Android",
 			"text": "Record your route and phone sensor readings during an activity, even with the screen off.",
-			"alpha": "Join the closed alpha",
 			"privacy": "Privacy policy",
 			"highlights": [
 				{
@@ -75,7 +74,8 @@
 			"screens": {
 				"dashboard": "Telemavix GPS dashboard showing speed, distance, elapsed time and grade.",
 				"camera": "Camera recording settings in Telemavix GPS showing GPS forwarding to a DJI camera and linked recording."
-			}
+			},
+			"play": "Get it on Google Play"
 		},
 		"desktop": {
 			"title": "Telemavix Studio",
