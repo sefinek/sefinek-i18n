@@ -23,9 +23,12 @@
 		"core": "Podstawowe",
 		"security": "Bezpieczeństwo",
 		"content": "Treści",
-		"other": "Inne",
 		"social": "Media społecznościowe",
-		"apps": "Aplikacje i gry"
+		"apps": "Aplikacje i gry",
+		"paranoid": "Paranoiczne"
+	},
+	"notes": {
+		"paranoid": "Te listy mogą psuć aplikacje i strony."
 	},
 	"all": "Wszystkie",
 	"none": "Żadne",
@@ -46,7 +49,8 @@
 		"crypto": "Strony crypto",
 		"ai": "Usługi AI",
 		"remoteAccess": "Zdalny dostęp",
-		"anime": "Strony anime"
+		"anime": "Strony anime",
+		"extraTelemetry": "Dodatkowa telemetria"
 	},
 	"sponsored": "Sponsorowane przez",
 	"format": {
