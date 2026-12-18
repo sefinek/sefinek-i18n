@@ -56,7 +56,7 @@
 	"format": {
 		"title": "Format wyjściowy",
 		"nullExample": "0.0.0.0 domena",
-		"localhost": "Przekierowanie localhost",
+		"localhost": "Localhost",
 		"localhostExample": "127.0.0.1 domena",
 		"plain": "Zwykła lista domen",
 		"domainOnly": "tylko domena"
@@ -67,6 +67,7 @@
 	"preview": "Podgląd wygenerowanej listy",
 	"download": "Pobierz jako .txt",
 	"copy": "Kopiuj wszystko",
+	"reset": "Przywróć domyślne",
 	"email": {
 		"title": "Wyślij na e-mail",
 		"description": "Otrzymaj maila z listami. Maks. 3 wysyłki dziennie.",

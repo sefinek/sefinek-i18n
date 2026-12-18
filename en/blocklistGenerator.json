@@ -56,7 +56,7 @@
 	"format": {
 		"title": "Output format",
 		"nullExample": "0.0.0.0 domain",
-		"localhost": "Localhost redirect",
+		"localhost": "Localhost",
 		"localhostExample": "127.0.0.1 domain",
 		"plain": "Plain domain list",
 		"domainOnly": "domain only"
@@ -67,6 +67,7 @@
 	"preview": "Preview generated list",
 	"download": "Download as .txt",
 	"copy": "Copy all",
+	"reset": "Restore defaults",
 	"email": {
 		"title": "Send by email",
 		"description": "Receive an email with the lists. Up to 3 emails per day.",
