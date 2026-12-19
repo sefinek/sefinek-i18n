@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Map - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Polityka prywatności aplikacji mobilnej MeshCore Map: brak kont i reklam, lokalne ustawienia i pamięć podręczna, opcjonalne raporty błędów BugSnag, dostawcy map i usuwanie danych."
+		"description": "Polityka prywatności aplikacji mobilnej MeshCore Map: brak kont i reklam, lokalne ustawienia i pamięć podręczna, opcjonalne raporty o błędach wysyłane do BugSnag, dostawcy map i usuwanie danych."
 	},
 	"label": "MeshCore Map · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -11,8 +11,8 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"Twórcą aplikacji MeshCore Map (`com.sefinek.meshcoremap`) i administratorem danych przetwarzanych przy obsłudze aplikacji, diagnostyce i zgłoszeniach jest **Sefinek**. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"MeshCore Map to interaktywna mapa węzłów sieci mesh MeshCore. To niezależny projekt społeczności, a nie oficjalna aplikacja MeshCore.",
+				"Twórcą tej aplikacji i administratorem danych przetwarzanych w związku z jej działaniem, diagnostyką i obsługą zgłoszeń jest **Sefinek**. W sprawach prywatności napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"MeshCore Map (`com.sefinek.meshcoremap`) to interaktywna mapa węzłów sieci mesh MeshCore. To niezależny projekt społeczności, a nie oficjalna aplikacja MeshCore.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}}).",
 				"Serwery administratora i lokalne kopie zapasowe znajdują się w Polsce. Dostęp administracyjny do serwerów ma wyłącznie administrator danych."
 			]
@@ -29,7 +29,7 @@
 			"id": "location",
 			"title": "Lokalizacja",
 			"body": [
-				"Lokalizacja jest opcjonalna. Po udzieleniu uprawnienia aplikacja może odczytywać dokładną lub przybliżoną pozycję, gdy jest na pierwszym planie. Możesz też wskazać pozycję ręcznie lub pominąć konfigurację lokalizacji. Aplikacja zapisuje wybraną pozycję na urządzeniu. Dane o satelitach używane do wyświetlenia stanu GNSS są przetwarzane lokalnie.",
+				"Lokalizacja jest opcjonalna. Po przyznaniu uprawnienia aplikacja może odczytywać dokładną lub przybliżoną pozycję, gdy jest na pierwszym planie. Możesz też wskazać pozycję ręcznie lub pominąć konfigurację lokalizacji. Aplikacja zapisuje wybraną pozycję na urządzeniu. Dane o satelitach używane do wyświetlenia stanu GNSS są przetwarzane lokalnie.",
 				"Gdy aplikacja wyświetla mapę wyśrodkowaną na Twojej pozycji lub pobierasz mapę okolicy, dostawca otrzymuje zapytania o konkretne kafelki. Ich adresy mogą ujawnić obszar wokół Twojej pozycji. Możesz cofnąć uprawnienie w ustawieniach systemu i usunąć zapisaną pozycję w ustawieniach aplikacji."
 			]
 		},
@@ -41,7 +41,7 @@
 				"Zależnie od wybranej mapy aplikacja pobiera kafelki i style z OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, MapTiler, CARTO lub Esri. Dostawca otrzymuje adres IP, informacje o kliencie (np. User-Agent) i adresy żądanych zasobów. Jeżeli mapa wymaga klucza API, dostawca otrzymuje używany klucz. Każdy dostawca określa zasady przechowywania własnych logów. Nagłówek Referer może wskazywać domenę regionu. CARTO może otrzymać identyfikator aplikacji i odcisk jej certyfikatu. OpenFreeMap dostarcza też czcionki dla map rastrowych.",
 				"Narzędzia terenu i zasięgu wysyłają współrzędne punktów analizy do api.sefinek.net, aby pobrać ich wysokość. Jeżeli wskażesz własną pozycję, współrzędne mogą ją ujawnić. Współrzędne z treści żądania są maskowane w logu. Wyniki wysokości są przechowywane do 30 dni w pamięci podręcznej pod kluczami zawierającymi zaokrąglone współrzędne, bez identyfikatora użytkownika w kluczu.",
 				"Gdy kopiujesz link do pomiaru lub analizy zasięgu, do schowka trafia adres ze współrzędnymi punktów. Każdy, komu udostępnisz link, może je odczytać. Po otwarciu linku w przeglądarce adres wraz ze współrzędnymi może trafić do logów serwera mapy.",
-				"Logi żądań na serwerach administratora zawierają m.in. adres IP, User-Agent, wzorzec ścieżki żądania i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO). PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu pozostaje bieżący plik i do 5 archiwów. Przy kolejnej rotacji najstarsze archiwum ponad ten limit jest usuwane."
+				"Logi żądań na serwerach administratora zawierają m.in. adres IP, User-Agent, wzorzec ścieżki żądania i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO). PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu PM2 przechowuje bieżący plik i maksymalnie 5 archiwów. Gdy liczba archiwów przekroczy ten limit, PM2 usuwa najstarsze z nich."
 			]
 		},
 		{
@@ -57,7 +57,7 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i identyfikator kompilacji aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i stos wywołań, wersję, numer kompilacji i identyfikator kompilacji aplikacji (skrót commita i datę), wersję systemu i środowiska uruchomieniowego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
 				"Raportowanie w aktualnej wersji działa tylko w kompilacjach produkcyjnych, po Twojej zgodzie (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w ustawieniach aplikacji. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
 				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
 			]
@@ -66,7 +66,7 @@
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"BugSnag obsługuje raporty błędów, a dostawcy map otrzymują żądania dotyczące kafelków, stylów i czcionek.",
+				"BugSnag obsługuje raporty o błędach, a dostawcy map otrzymują żądania dotyczące kafelków, stylów i czcionek.",
 				"Wszystkie żądania sieciowe aplikacji używają HTTPS.",
 				"BugSnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"Ruch do serwerów administratora przechodzi przez Cloudflare. Przetwarzanie poza EOG może się odbywać na warunkach opisanych w [umowie Cloudflare](https://www.cloudflare.com/cloudflare-customer-dpa/), w tym z zastosowaniem standardowych klauzul umownych UE. O informacje o zabezpieczeniach i ich kopię możesz poprosić mailowo."
@@ -84,7 +84,7 @@
 			"id": "rights",
 			"title": "Usuwanie danych, kontakt i Twoje prawa",
 			"body": [
-				"Dane na urządzeniu możesz usunąć, czyszcząc dane aplikacji albo ją odinstalowując. O usunięcie możliwych do zidentyfikowania raportów błędów lub wpisów w logach własnych API możesz poprosić zgodnie z [procedurą usuwania danych]({{dataDeletionUrl}}).",
+				"Dane na urządzeniu możesz usunąć, czyszcząc dane aplikacji albo ją odinstalowując. O usunięcie możliwych do zidentyfikowania raportów o błędach lub wpisów w logach własnych API możesz poprosić zgodnie z [procedurą usuwania danych]({{dataDeletionUrl}}).",
 				"Na warunkach określonych w RODO przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Wnioski wysyłaj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca; ewentualne przedłużenie terminu i jego przyczyna zostaną podane w tym czasie.",
 				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
 				"Możesz złożyć skargę do właściwego organu nadzorczego, w tym do Prezesa Urzędu Ochrony Danych Osobowych (UODO) w Polsce. Aplikacja nie podejmuje zautomatyzowanych decyzji wywołujących skutki prawne lub w podobny sposób istotnie wpływających na Ciebie."

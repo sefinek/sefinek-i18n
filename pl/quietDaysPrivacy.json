@@ -1,18 +1,24 @@
 {
 	"meta": {
 		"title": "Quiet Days - Polityka prywatności | Sefinek",
-		"description": "Jak Quiet Days przetwarza dane konta, wiadomości, zdjęcia, wpisy w pamiętniku, zgłoszenia i raporty błędów."
+		"description": "Jak Quiet Days przetwarza dane konta, wiadomości, zdjęcia, wpisy w pamiętniku, zgłoszenia i raporty o błędach."
 	},
 	"label": "Quiet Days - Meet New People",
 	"heading": "Polityka prywatności",
 	"updated": "Ostatnia aktualizacja: {{date}}",
 	"sections": [
 		{
+			"id": "controller",
+			"title": "Kto odpowiada za dane",
+			"body": [
+				"Twórcą tej aplikacji i administratorem danych osobowych opisanych w tej polityce jest **Sefinek**. W sprawach prywatności i bezpieczeństwa napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Korzystanie z sefinek.net opisuje [polityka prywatności strony]({{websitePrivacyUrl}})."
+			]
+		},
+		{
 			"id": "account",
 			"title": "Konto i profil",
 			"body": [
-				"**Sefinek** jest twórcą Quiet Days - Meet New People (`com.sefinek.quietdays`) i administratorem opisanych tutaj danych osobowych. W sprawach prywatności i bezpieczeństwa napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Korzystanie z sefinek.net opisuje [polityka prywatności strony]({{websitePrivacyUrl}}).",
-				"Aby założyć konto, podaj adres e-mail i hasło lub zaloguj się przez Google albo Apple. Wybrany dostawca przekazuje identyfikator konta i adres e-mail. Quiet Days nadaje kontu identyfikator i przechowuje skróty haseł. Adres e-mail i data urodzenia są prywatne. Serwer sprawdza na podstawie daty urodzenia, czy możesz założyć konto i z kim możesz rozmawiać.",
+				"Aby założyć konto w aplikacji Quiet Days - Meet New People (`com.sefinek.quietdays`), podaj adres e-mail i hasło lub zaloguj się przez Google albo Apple. Wybrany dostawca przekazuje identyfikator konta i adres e-mail. Quiet Days nadaje kontu identyfikator i przechowuje skróty haseł. Adres e-mail i data urodzenia są prywatne. Serwer sprawdza na podstawie daty urodzenia, czy możesz założyć konto i z kim możesz rozmawiać.",
 				"Wybrany kraj określa, którą tablicę widzisz i gdzie trafiają Twoje nowe posty. Inni użytkownicy widzą Twój pseudonim oraz zdjęcie profilowe, zainteresowania i opis, jeśli je dodasz."
 			]
 		},
@@ -45,7 +51,7 @@
 		},
 		{
 			"id": "errors",
-			"title": "Opcjonalne raporty błędów",
+			"title": "Opcjonalne raportowanie błędów",
 			"body": [
 				"O wysyłaniu raportów decydujesz w przewodniku przy pierwszym uruchomieniu lub później w ustawieniach. Jeśli wyrazisz zgodę, BugSnag otrzyma opis błędu i stos wywołań, dane aplikacji i kompilacji, wersje systemu i środowiska uruchomieniowego, producenta i model urządzenia, czas zdarzenia, strefę czasową, język aplikacji i adres serwera. Raporty nie zawierają identyfikatorów konta ani urządzenia, wiadomości, historii sesji ani nawigacji. Raportowanie możesz w każdej chwili wyłączyć w ustawieniach."
 			]
@@ -62,14 +68,14 @@
 			"id": "retention",
 			"title": "Przechowywanie i usuwanie danych",
 			"body": [
-				"Dane konta i treści pozostają na serwerze do czasu ich usunięcia. Kopie zgłoszonych rozmów i zdjęć są usuwane 90 dni po zamknięciu zgłoszenia. BugSnag przechowuje raporty błędów przez 7 dni w ramach [bezpłatnego planu](https://www.bugsnag.com/pricing/). Korespondencja znika w ciągu pięciu miesięcy od zamknięcia sprawy, z wyjątkiem danych potrzebnych do realizacji obowiązków prawnych lub ochrony roszczeń. Sprawdź, [jak usunąć konto lub wybrane dane](/pl/projects/quiet-days/delete-account)."
+				"Dane konta i treści pozostają na serwerze do czasu ich usunięcia. Kopie zgłoszonych rozmów i zdjęć są usuwane 90 dni po zamknięciu zgłoszenia. BugSnag przechowuje raporty o błędach przez 7 dni w ramach [bezpłatnego planu](https://www.bugsnag.com/pricing/). Korespondencja jest usuwana w ciągu 5 miesięcy od zamknięcia sprawy, z wyjątkiem danych potrzebnych do realizacji obowiązków prawnych lub ochrony roszczeń. Sprawdź, [jak usunąć konto lub wybrane dane](/pl/projects/quiet-days/delete-account)."
 			]
 		},
 		{
 			"id": "rights",
 			"title": "Twoje prawa",
 			"body": [
-				"Na zasadach określonych w RODO możesz żądać dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia. Możesz też wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. Napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Możesz również złożyć skargę do organu nadzorczego, w tym Prezesa UODO."
+				"Na zasadach określonych w RODO możesz żądać dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania lub przeniesienia. Możesz też wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. Napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Możesz również złożyć skargę do organu nadzorczego, w tym do Prezesa UODO."
 			]
 		}
 	]

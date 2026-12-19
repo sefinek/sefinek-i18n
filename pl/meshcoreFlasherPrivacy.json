@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Flasher - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe, opcjonalne raporty błędów BugSnag i zgłoszenia dotyczące prywatności."
+		"description": "Jak MeshCore Flasher przetwarza dane urządzeń USB, żądania sieciowe, opcjonalne raporty o błędach wysyłane do BugSnag i zgłoszenia dotyczące prywatności."
 	},
 	"label": "MeshCore Flasher · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -11,8 +11,8 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"Twórcą aplikacji MeshCore Flasher na Androida (`com.sefinek.meshcoreflasher`) i administratorem danych związanych z jej API, diagnostyką, obsługą zgłoszeń i organizacją testów jest **Sefinek**. Kontakt w sprawach prywatności: [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"Aplikacja służy do wgrywania oprogramowania i obsługi urządzeń MeshCore przez USB. Korzystasz z niej bez konta.",
+				"Twórcą tej aplikacji i administratorem danych osobowych opisanych w tej polityce jest **Sefinek**. Dane te są przetwarzane na potrzeby działania API, diagnostyki, obsługi zgłoszeń i organizacji testów. W sprawach prywatności napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"MeshCore Flasher na Androida (`com.sefinek.meshcoreflasher`) służy do wgrywania oprogramowania i obsługi urządzeń MeshCore przez USB. Aplikacja nie wymaga konta.",
 				"Serwery administratora i lokalne kopie zapasowe znajdują się w Polsce. Dostęp administracyjny do serwerów ma wyłącznie administrator danych."
 			]
 		},
@@ -36,7 +36,7 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i ślad stosu, wersję, numer kompilacji i identyfikator kompilacji aplikacji (skrót commita i datę), wersję systemu i środowiska wykonawczego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i stos wywołań, wersję, numer kompilacji i identyfikator kompilacji aplikacji (skrót commita i datę), wersję systemu i środowiska uruchomieniowego, producenta i model urządzenia, datę i godzinę błędu ze strefą czasową, język aplikacji oraz adres serwera, z którym się łączy. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń i wyłącza wysyłanie sesji.",
 				"Przy błędzie wgrywania, przełączania w tryb DFU, dostępu do portu USB lub sumy kontrolnej pobranego pliku raport może zawierać model i typ płytki, rolę i wersję firmware, informację o wybraniu kasowania pamięci, etap i krok operacji, postęp, numer próby, kod błędu, wersję bootloadera, wykryty układ ESP32, identyfikatory producenta i produktu USB (VID i PID, wspólne dla urządzeń tego samego typu), nazwę sterownika USB oraz zachowanie płytki po przełączeniu w tryb DFU. Aplikacja nie dodaje do raportu numeru seryjnego ani nazwy produktu USB, adresu MAC płytki, nazwy ani klucza publicznego węzła czy haseł. Treść komunikatu zależy od błędu.",
 				"Raportowanie działa tylko w wydanych wersjach aplikacji i jest domyślnie wyłączone. Możesz je włączyć w przewodniku lub w ustawieniach (art. 6 ust. 1 lit. a RODO) i tam wycofać zgodę. Wyłączenie zatrzymuje tworzenie nowych raportów. Raporty oczekujące w kolejce mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
 				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
@@ -46,7 +46,7 @@
 			"id": "recipients",
 			"title": "Odbiorcy i przetwarzanie za granicą",
 			"body": [
-				"BugSnag obsługuje raporty błędów wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
+				"BugSnag obsługuje raporty o błędach wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"Ruch do serwerów administratora przechodzi przez Cloudflare. Przetwarzanie poza EOG może się odbywać na warunkach opisanych w [umowie Cloudflare](https://www.cloudflare.com/cloudflare-customer-dpa/), w tym z zastosowaniem standardowych klauzul umownych UE. O informacje o zabezpieczeniach i ich kopię możesz poprosić mailowo."
 			]
 		},
@@ -55,7 +55,7 @@
 			"title": "Cele, podstawy i okres przechowywania",
 			"body": [
 				"Dane żądań służą do dostarczania treści i plików, diagnozowania błędów serwera oraz ochrony usługi przed nadużyciami. Podstawą przetwarzania danych w logach oraz korespondencji dotyczącej aplikacji jest prawnie uzasadniony interes administratora w utrzymaniu usługi, zapewnieniu jej bezpieczeństwa i obsłudze zgłoszeń (art. 6 ust. 1 lit. f RODO).",
-				"PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu pozostaje bieżący plik i do 5 archiwów. Przy kolejnej rotacji najstarsze archiwum ponad ten limit jest usuwane."
+				"PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu PM2 przechowuje bieżący plik i maksymalnie 5 archiwów. Gdy liczba archiwów przekroczy ten limit, PM2 usuwa najstarsze z nich."
 			]
 		},
 		{
@@ -79,7 +79,7 @@
 			"id": "rights",
 			"title": "Usuwanie danych i Twoje prawa",
 			"body": [
-				"Aby poprosić o usunięcie możliwych do zidentyfikowania raportów błędów lub danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
+				"Aby poprosić o usunięcie możliwych do zidentyfikowania raportów o błędach lub danych z logów API, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj nazwę aplikacji, przybliżony czas żądania ze strefą czasową i rodzaj operacji, np. pobranie firmware. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}).",
 				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
 				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
 			]

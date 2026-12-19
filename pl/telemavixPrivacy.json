@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Telemavix GPS - polityka prywatności aplikacji mobilnej | Sefinek",
-		"description": "Polityka prywatności aplikacji mobilnej Telemavix GPS: lokalne trasy GPS, mapy OpenStreetMap, opcjonalne raporty błędów BugSnag i usuwanie danych."
+		"description": "Polityka prywatności aplikacji mobilnej Telemavix GPS: lokalne trasy GPS, mapy OpenStreetMap, opcjonalne raporty o błędach wysyłane do BugSnag i usuwanie danych."
 	},
 	"label": "Telemavix GPS · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
@@ -11,7 +11,7 @@
 			"id": "controller",
 			"title": "Kto odpowiada za dane",
 			"body": [
-				"**Sefinek** jest twórcą Telemavix GPS i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki i obsługi zgłoszeń. Kontakt: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Twórcą tej aplikacji i administratorem danych osobowych przetwarzanych na potrzeby diagnostyki i obsługi zgłoszeń jest **Sefinek**. W sprawach prywatności napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Telemavix GPS wyświetla prędkość, dystans i trasę oraz zapisuje dane GPS i odczyty czujników telefonu w plikach FIT i GPX. Zapisane dane można wykorzystać w [Telemavix Studio](https://github.com/sefinek/telemavix-studio) do nałożenia prędkości, trasy i innych wskazań na film.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Korzystanie z sefinek.net opisuje osobna [polityka prywatności strony]({{websitePrivacyUrl}})."
 			]
@@ -22,7 +22,7 @@
 			"body": [
 				"Aplikacja odczytuje pozycję GPS, wysokość, prędkość, kierunek ruchu, czas pomiaru, dokładność lokalizacji i liczbę satelitów. Na tej podstawie wyświetla trasę i statystyki, w tym dystans, czas ruchu i sumę podjazdów. Podczas nagrywania lokalizacja może być odczytywana w tle lub przy wyłączonym ekranie.",
 				"Zależnie od urządzenia dostępne są również odczyty barometru, akcelerometru, żyroskopu i czujnika światła, poziom i temperatura baterii, stan ładowania oraz siła sygnału sieci komórkowej. Dane te służą do wyświetlania bieżących wskazań i zapisu w plikach FIT/GPX. Zapis odczytów akcelerometru, żyroskopu i czujnika światła można wyłączyć w ustawieniach.",
-				"Przejazdy, dane odzyskiwania, ustawienia i pamięć podręczna map są zapisywane lokalnie. Aplikacja nie przesyła archiwum przejazdów na serwer dewelopera. Jeśli wyeksportujesz lub udostępnisz plik, wybrana aplikacja lub odbiorca otrzyma go wraz z zawartą w nim lokalizacją i telemetrią.",
+				"Przejazdy, dane odzyskiwania, ustawienia i pamięć podręczna map są zapisywane lokalnie. Aplikacja nie przesyła archiwum przejazdów na serwer administratora. Jeśli wyeksportujesz lub udostępnisz plik, wybrana aplikacja lub odbiorca otrzyma go wraz z zawartą w nim lokalizacją i telemetrią.",
 				"Przejazdy są przechowywane na urządzeniu, dopóki ich nie usuniesz. Pliki FIT/GPX trafiają do folderu Documents/Telemavix we współdzielonej pamięci i zostają w nim po odinstalowaniu aplikacji. Na Androidzie 9 i starszym mogą je odczytać inne aplikacje z dostępem do pamięci. Uprawnienia aplikacji możesz cofnąć w ustawieniach systemu."
 			]
 		},
@@ -47,7 +47,7 @@
 			"id": "diagnostics",
 			"title": "Opcjonalne raportowanie błędów",
 			"body": [
-				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania błędów. Raporty zawierają opis błędu, stos wywołań, wersję aplikacji, wersje systemu i środowiska wykonawczego oraz producenta i model urządzenia. Podczas wysyłania raportu BugSnag otrzymuje również adres IP urządzenia. Numer wersji może zawierać skrócony identyfikator zmiany w kodzie.",
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania błędów. Raporty zawierają opis błędu, stos wywołań, wersję aplikacji, wersje systemu i środowiska uruchomieniowego oraz producenta i model urządzenia. Podczas wysyłania raportu BugSnag otrzymuje również adres IP urządzenia. Numer wersji może zawierać skrócony identyfikator zmiany w kodzie.",
 				"Raportowanie jest domyślnie wyłączone. Możesz je dobrowolnie włączyć w oknie powitalnym lub ustawieniach aplikacji. Odmowa nie wpływa na rejestrowanie przejazdów.",
 				"Do raportów nie są dołączane trasy GPS, pliki przejazdów ani dane odtwarzanej muzyki. Komunikat błędu może zawierać informacje o operacji, która się nie powiodła.",
 				"Podstawą przetwarzania danych diagnostycznych jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Możesz ją wycofać w dowolnym momencie, wyłączając raportowanie w ustawieniach. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
@@ -59,14 +59,14 @@
 			"title": "Sterowanie muzyką i wizualizacja dźwięku",
 			"body": [
 				"Po przyznaniu dostępu w ustawieniach Androida widżet muzyczny odczytuje tytuł utworu, wykonawcę, stan odtwarzania i okładkę. Pozwala też sterować odtwarzaniem w aplikacji muzycznej.",
-				"Opcjonalna wizualizacja widma dźwięku korzysta z systemowego Visualizera Androida i wymaga uprawnienia do nagrywania dźwięku. Odtwarzany dźwięk jest analizowany lokalnie. Funkcja nie zapisuje nagrań ani nie przesyła dźwięku do dewelopera."
+				"Opcjonalna wizualizacja widma dźwięku korzysta z systemowego Visualizera Androida i wymaga uprawnienia do nagrywania dźwięku. Odtwarzany dźwięk jest analizowany lokalnie. Funkcja nie zapisuje nagrań ani nie przesyła dźwięku do administratora."
 			]
 		},
 		{
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"BugSnag otrzymuje raporty błędów. Zapytania o kafelki otrzymują OSMF i dostawcy obsługujący jej serwery albo dostawca serwera map wybranego w ustawieniach. Połączona kamera DJI otrzymuje dane GPS przez Bluetooth. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do dewelopera są przetwarzane przez OVHcloud na potrzeby dostarczenia i przechowywania korespondencji.",
+				"BugSnag otrzymuje raporty o błędach. Zapytania o kafelki otrzymują OSMF i dostawcy obsługujący jej serwery albo dostawca serwera map wybranego w ustawieniach. Połączona kamera DJI otrzymuje dane GPS przez Bluetooth. Eksportowane pliki trafiają do wybranych przez Ciebie aplikacji lub odbiorców. Wiadomości wysłane do administratora są przetwarzane przez OVHcloud na potrzeby dostarczenia i przechowywania korespondencji.",
 				"Pobieranie map i wysyłanie raportów odbywa się przez HTTPS. Pliki FIT/GPX mogą zawierać lokalizację i telemetrię przejazdu. Przed udostępnieniem sprawdź, jakie informacje przekazujesz odbiorcy.",
 				"BugSnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/). Jej sekcja 7 przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"OSMF korzysta z serwerów map rozmieszczonych na świecie. Lokalizacje przetwarzania i zasady ochrony danych opisuje w swojej [polityce prywatności](https://osmfoundation.org/wiki/Privacy_Policy)."
@@ -74,7 +74,7 @@
 		},
 		{
 			"id": "contact",
-			"title": "Kontakt i korespondencja",
+			"title": "Kontakt i zgłoszenia",
 			"body": [
 				"Pocztę obsługuje OVHcloud. Adres e-mail, treść wiadomości i załączniki służą do obsługi zgłoszenia i udokumentowania jego przebiegu (prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO). Podanie adresu jest dobrowolne, ale bez niego nie można udzielić odpowiedzi. Obsługa wniosków dotyczących praw z RODO wynika z obowiązku prawnego (art. 6 ust. 1 lit. c RODO).",
 				"Wiadomości i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy. Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń."

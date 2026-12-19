@@ -28,7 +28,7 @@
 			"title": "Jak usunąć wybrane dane i zachować konto",
 			"body": [
 				"Aby wyzerować licznik samotności, usuń zapisaną w nim datę początkową. Pozostałe dane konta zostaną zachowane.",
-				"Aby usunąć pojedynczy wpis, otwórz pamiętnik w profilu, odblokuj go w razie potrzeby, wybierz wpis i usuń go. Jeśli piszesz w tej sprawie e-mail, wskaż dane do usunięcia i zaznacz, że chcesz zachować konto. W przypadku logów lub raportów błędów podaj przybliżony czas zdarzenia, strefę czasową i wersję aplikacji, jeśli ją znasz."
+				"Aby usunąć pojedynczy wpis, otwórz pamiętnik w profilu, odblokuj go w razie potrzeby, wybierz wpis i usuń go. Jeśli piszesz w tej sprawie e-mail, wskaż dane do usunięcia i zaznacz, że chcesz zachować konto. W przypadku logów lub raportów o błędach podaj przybliżony czas zdarzenia, strefę czasową i wersję aplikacji, jeśli ją znasz."
 			]
 		},
 		{
@@ -36,7 +36,7 @@
 			"title": "Co może pozostać",
 			"body": [
 				"Aby wyjaśnić nadużycie, administrator zachowuje zaszyfrowany fragment rozmowy i zgłoszone zdjęcie do **90. dnia po zamknięciu zgłoszenia**, nawet jeśli wcześniej usuniesz konto. Fragment może obejmować do czterech wiadomości przed zgłoszoną wiadomością i do czterech po niej.",
-				"Nie wszystkie logi techniczne i dobrowolne raporty błędów można powiązać z kontem. Okresy przechowywania opisuje [polityka prywatności Quiet Days](/pl/projects/quiet-days/privacy-policy). Terminy odpowiedzi i zasady przechowywania korespondencji znajdziesz na [stronie usuwania danych]({{dataDeletionUrl}})."
+				"Nie wszystkie logi techniczne i dobrowolne raporty o błędach można powiązać z kontem. Okresy przechowywania opisuje [polityka prywatności Quiet Days](/pl/projects/quiet-days/privacy-policy). Terminy odpowiedzi i zasady przechowywania korespondencji znajdziesz na [stronie usuwania danych]({{dataDeletionUrl}})."
 			]
 		}
 	]

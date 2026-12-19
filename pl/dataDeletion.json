@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "Usuwanie danych | Sefinek",
-		"description": "Jak usunąć pliki aplikacji z urządzenia i poprosić o usunięcie raportów błędów, danych z logów i adresu z listy testerów."
+		"description": "Jak usunąć pliki aplikacji z urządzenia i poprosić o usunięcie raportów o błędach, danych z logów i adresu z listy testerów."
 	},
 	"label": "Aplikacje",
 	"heading": "Usuwanie danych",
@@ -12,7 +12,7 @@
 			"title": "Jak poprosić o usunięcie danych",
 			"body": [
 				"Napisz na [contact@sefinek.net](mailto:contact@sefinek.net). W temacie możesz wpisać **Usunięcie danych - nazwa aplikacji**.",
-				"Opisz dane, które chcesz usunąć. W przypadku raportu błędu podaj przybliżoną datę i godzinę ze strefą czasową oraz, jeśli je znasz, wersję aplikacji i model urządzenia.",
+				"Opisz dane, które chcesz usunąć. Jeśli chcesz usunąć raport o błędzie, podaj przybliżoną datę i godzinę wystąpienia błędu wraz ze strefą czasową oraz wersję aplikacji, jeśli ją znasz. Sprawdź poniżej, jakie dodatkowe informacje mogą pomóc w odnalezieniu raportu.",
 				"Jeśli do odnalezienia danych będą potrzebne dodatkowe informacje lub nie uda się zidentyfikować raportu, otrzymasz informację w odpowiedzi."
 			]
 		},
@@ -30,9 +30,9 @@
 			"id": "telemavix-gps",
 			"title": "Telemavix GPS",
 			"body": [
-				"**Dane na urządzeniu:** przejazdy usuniesz z historii aplikacji, a pamięć podręczną map wyczyścisz w ustawieniach. Dane odzyskiwania i ustawienia możesz usunąć, czyszcząc dane aplikacji w ustawieniach Androida. Pliki w Documents/Telemavix oraz wyeksportowane i udostępnione kopie mogą pozostać po wyczyszczeniu danych lub odinstalowaniu aplikacji. Usuń je osobno w menedżerze plików lub usłudze, w której je przechowujesz. Deweloper nie ma zdalnego dostępu do tych plików.",
+				"**Dane na urządzeniu:** przejazdy usuniesz z historii aplikacji, a pamięć podręczną map wyczyścisz w ustawieniach. Dane odzyskiwania i ustawienia możesz usunąć, czyszcząc dane aplikacji w ustawieniach Androida. Pliki w Documents/Telemavix oraz wyeksportowane i udostępnione kopie mogą pozostać po wyczyszczeniu danych lub odinstalowaniu aplikacji. Usuń je osobno w menedżerze plików lub usłudze, w której je przechowujesz. Administrator nie ma zdalnego dostępu do tych plików.",
 				"**Urządzenia Bluetooth.** Zapamiętaną kamerę DJI lub hulajnogę Segway możesz usunąć z ustawień danej integracji. Dane GPS zapisane w filmie na kamerze usuniesz razem z plikiem filmu. Kopie filmu usuń osobno.",
-				"**Raporty błędów.** BugSnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
+				"**Raporty o błędach.** BugSnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
 				"**Zapytania o mapy.** W sprawie logów domyślnego serwera map napisz do OpenStreetMap Foundation na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy). Jeśli używasz własnego serwera kafelków, skontaktuj się z jego dostawcą."
 			]
 		},
@@ -48,7 +48,7 @@
 			"title": "MeshCore Map",
 			"body": [
 				"**Dane na urządzeniu:** ustawienia, zapisana pozycja, lista węzłów i obszary offline oraz lokalne kopie kluczy API możesz usunąć, czyszcząc dane aplikacji lub ją odinstalowując.",
-				"**Raporty błędów:** w planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Jeśli chcesz poprosić o wcześniejsze usunięcie, napisz na podany wyżej adres i podaj przybliżony czas zdarzenia ze strefą czasową, wersję aplikacji i model urządzenia. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raport.",
+				"**Raporty o błędach:** w planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Jeśli chcesz poprosić o wcześniejsze usunięcie, napisz na podany wyżej adres i podaj przybliżony czas zdarzenia ze strefą czasową, wersję aplikacji i model urządzenia. Prośba może zostać zrealizowana, jeśli uda się zidentyfikować raport.",
 				"**Logi własnych API:** w sprawie wpisów dotyczących mapa.meshcorepolska.org, map.meshcoreprofiles.com lub api.sefinek.net napisz na podany wyżej adres i podaj przybliżony czas żądania ze strefą czasową oraz opisz używaną funkcję. Logami zewnętrznych usług mapowych zarządzają ich dostawcy. Więcej informacji znajdziesz w [polityce prywatności MeshCore Map](/pl/projects/meshcore/map/mobile-app/privacy-policy).",
 				"**Węzeł na mapie.** Opcja usunięcia węzła przygotowuje w aplikacji pocztowej wiadomość z kluczem publicznym do operatora map.meshcore.io. Sprawdź ją i wyślij. Trwałe usunięcie wymaga zmiany u źródła, bo mapa aplikacji odświeża listę z tego serwisu. W sprawie danych przetwarzanych przez administratora aplikacji możesz zawsze napisać na [contact@sefinek.net](mailto:contact@sefinek.net)."
 			]
@@ -59,7 +59,7 @@
 			"body": [
 				"**Dane na telefonie.** Aby usunąć ustawienia, pamięć podręczną i pobrane pliki firmware, wyczyść dane aplikacji w ustawieniach Androida lub ją odinstaluj.",
 				"**Logi API.** Aby poprosić o usunięcie danych, napisz na powyższy adres i podaj w temacie nazwę aplikacji. W wiadomości podaj przybliżoną datę i godzinę ze strefą czasową oraz opisz wykonywaną operację. Szczegóły opisuje [polityka prywatności MeshCore Flasher](/pl/projects/meshcore/flasher/mobile-app/privacy-policy).",
-				"**Raporty błędów.** W planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na powyższy adres i podaj przybliżoną datę i godzinę błędu ze strefą czasową, wersję aplikacji i model urządzenia. Możliwość usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny."
+				"**Raporty o błędach.** W planie bezpłatnym BugSnag przechowuje raporty przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na powyższy adres i podaj przybliżoną datę i godzinę błędu ze strefą czasową, wersję aplikacji i model urządzenia. Możliwość usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny."
 			]
 		},
 		{
@@ -67,7 +67,7 @@
 			"title": "ATS Mini Connect",
 			"body": [
 				"**Dane na urządzeniu.** Wyczyść pamięć aplikacji w ustawieniach Androida lub odinstaluj aplikację. W Windows zamknij aplikację i usuń folder `%LOCALAPPDATA%\\AtsMiniConnect`. Wyeksportowane pliki są przechowywane osobno, więc usuń je samodzielnie.",
-				"**Raporty o błędach.** Wysyłanie nowych raportów wyłączysz w ustawieniach aplikacji. BugSnag w darmowym planie przechowuje je przez 7 dni. O wcześniejsze usunięcie poproś pod adresem podanym wyżej, podając przybliżony czas ze strefą czasową, wersję aplikacji i model urządzenia. Da się to zrobić, jeśli raport można zidentyfikować. Zobacz [politykę prywatności ATS Mini Connect](/projects/ats-mini-connect/privacy-policy)."
+				"**Raporty o błędach.** Wysyłanie nowych raportów wyłączysz w ustawieniach aplikacji. BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. Aby poprosić o wcześniejsze usunięcie raportu, napisz na podany wyżej adres. Podaj przybliżoną datę i godzinę wystąpienia błędu wraz ze strefą czasową oraz wersję aplikacji, jeśli ją znasz. Administrator może usunąć raport, jeśli uda się go odnaleźć. Zobacz [politykę prywatności ATS Mini Connect](/pl/projects/ats-mini-connect/privacy-policy)."
 			]
 		},
 		{
