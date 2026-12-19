@@ -63,6 +63,14 @@
 			]
 		},
 		{
+			"id": "ats-mini-connect",
+			"title": "ATS Mini Connect",
+			"body": [
+				"**Dane na urządzeniu.** Wyczyść pamięć aplikacji w ustawieniach Androida lub odinstaluj aplikację. W Windows zamknij aplikację i usuń folder `%LOCALAPPDATA%\\AtsMiniConnect`. Wyeksportowane pliki są przechowywane osobno, więc usuń je samodzielnie.",
+				"**Raporty o błędach.** Wysyłanie nowych raportów wyłączysz w ustawieniach aplikacji. BugSnag w darmowym planie przechowuje je przez 7 dni. O wcześniejsze usunięcie poproś pod adresem podanym wyżej, podając przybliżony czas ze strefą czasową, wersję aplikacji i model urządzenia. Da się to zrobić, jeśli raport można zidentyfikować. Zobacz [politykę prywatności ATS Mini Connect](/projects/ats-mini-connect/privacy-policy)."
+			]
+		},
+		{
 			"id": "testing",
 			"title": "Testy MeshCore Flashera",
 			"body": [

@@ -63,6 +63,14 @@
 			]
 		},
 		{
+			"id": "ats-mini-connect",
+			"title": "ATS Mini Connect",
+			"body": [
+				"**Data on your device.** Clear app storage in Android settings or uninstall the app. On Windows, close the app and delete `%LOCALAPPDATA%\\AtsMiniConnect`. Files you exported are kept separately, so delete them yourself.",
+				"**Error reports.** You can stop new reports in the app settings. BugSnag retains reports for 7 days on its free plan. To ask for earlier deletion, use the email address above and include the approximate time with time zone, the app version and the device model. The request can be fulfilled if the report can be identified. See the [ATS Mini Connect privacy policy](/projects/ats-mini-connect/privacy-policy)."
+			]
+		},
+		{
 			"id": "testing",
 			"title": "MeshCore Flasher testing",
 			"body": [

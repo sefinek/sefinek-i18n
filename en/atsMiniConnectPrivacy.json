@@ -1,0 +1,69 @@
+{
+	"meta": {
+		"title": "ATS Mini Connect - mobile and desktop app privacy policy | Sefinek",
+		"description": "What ATS Mini Connect stores on your device, how it talks to your receiver, optional BugSnag error reports and privacy requests."
+	},
+	"label": "ATS Mini Connect · Android and Windows app",
+	"heading": "Privacy policy",
+	"updated": "Last updated: {{date}}",
+	"sections": [
+		{
+			"id": "controller",
+			"title": "Who is responsible",
+			"body": [
+				"**Sefinek** develops ATS Mini Connect for Android (`com.sefinek.atsminiconnect`) and Windows and is the controller for data processed for diagnostics and support. For privacy inquiries, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"The app controls a compatible ATS Mini receiver. It requires no account, shows no ads and uses no analytics. Audio stays on the receiver.",
+				"The controller’s servers and local backups are in Poland. Only the controller has administrative access to these servers."
+			]
+		},
+		{
+			"id": "device",
+			"title": "Data stored on your device",
+			"body": [
+				"The app stores your settings, including the last connection (network address and port, serial port or Bluetooth device identifier), copies of the receiver memory made before it is overwritten (the 20 newest) and a local event log of limited size. Network and Bluetooth addresses are masked in the log.",
+				"This data does not leave your device unless you export a file yourself. To remove it, clear app storage in Android settings or uninstall the app. On Windows, close the app and delete the `%LOCALAPPDATA%\\AtsMiniConnect` folder."
+			]
+		},
+		{
+			"id": "network",
+			"title": "Connections and permissions",
+			"body": [
+				"The app communicates with your receiver over Bluetooth, your local network or USB. These connections do not go through the controller’s servers. The only internet connection the app makes on its own is sending the optional error reports described below.",
+				"On Android, the Bluetooth permissions are used to find and control the receiver (not to determine your location), the network permissions to reach it over Wi-Fi, and vibration for feedback. When you open a link, such as this policy, your browser makes the connection."
+			]
+		},
+		{
+			"id": "diagnostics",
+			"title": "Optional error reporting",
+			"body": [
+				"Error reporting to **BugSnag (SmartBear)** is off by default. It is available only in released builds. A report contains the error description and stack trace, the app version, and the operating system and runtime versions. BugSnag also receives your IP address when a connection is made. The app masks network addresses and your profile folder path in the report, removes device identifiers and other device details, and does not record sessions or activity history.",
+				"You can turn reporting on in the settings (Article 6(1)(a) GDPR) and withdraw your consent there at any time. Turning it off stops new reports. Withdrawal does not affect the lawfulness of earlier processing.",
+				"The project uses the free BugSnag plan, which retains reports for 7 days. Only the controller can access the reports through the project account. The controller does not keep additional copies."
+			]
+		},
+		{
+			"id": "recipients",
+			"title": "Recipients and processing abroad",
+			"body": [
+				"BugSnag handles the error reports you have allowed. It uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/), which provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision."
+			]
+		},
+		{
+			"id": "contact",
+			"title": "Contact and support",
+			"body": [
+				"OVHcloud handles email. The controller uses your email address, message and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your address is optional, but a reply requires one. Requests to exercise GDPR rights are handled to comply with a legal obligation (Article 6(1)(c) GDPR).",
+				"Messages and attachments are deleted within 5 months after the case is closed. Longer retention is limited to information required by law or needed to establish, exercise or defend legal claims."
+			]
+		},
+		{
+			"id": "rights",
+			"title": "Data deletion and your rights",
+			"body": [
+				"See the [Data deletion]({{dataDeletionUrl}}#ats-mini-connect) page for instructions.",
+				"**You can object** to processing based on the controller’s legitimate interests on grounds relating to your particular situation (Article 21 GDPR).",
+				"Subject to the GDPR, you have rights of access, rectification, erasure, restriction and portability. You may lodge a complaint with a supervisory authority, including the President of the Personal Data Protection Office in Poland."
+			]
+		}
+	]
+}

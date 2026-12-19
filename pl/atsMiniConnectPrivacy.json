@@ -1,0 +1,73 @@
+{
+	"meta": {
+		"title": "ATS Mini Connect - polityka prywatności aplikacji | Sefinek",
+		"description": "Jak ATS Mini Connect zapisuje dane na urządzeniu, łączy się z odbiornikiem i wysyła opcjonalne raporty błędów do BugSnag."
+	},
+	"label": "ATS Mini Connect · Aplikacja na Androida i Windows",
+	"heading": "Polityka prywatności",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "controller",
+			"title": "Kto odpowiada za dane",
+			"body": [
+				"Twórcą aplikacji ATS Mini Connect na Androida (`com.sefinek.atsminiconnect`) i Windows oraz administratorem danych przetwarzanych na potrzeby diagnostyki i obsługi zgłoszeń jest **Sefinek**. Kontakt w sprawach prywatności: [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Aplikacja służy do sterowania kompatybilnym odbiornikiem ATS Mini. Nie wymaga konta, nie wyświetla reklam i nie korzysta z narzędzi analitycznych. Dźwięk pozostaje w odbiorniku.",
+				"Serwery administratora i lokalne kopie zapasowe znajdują się w Polsce. Dostęp administracyjny do serwerów ma wyłącznie administrator danych."
+			]
+		},
+		{
+			"id": "device",
+			"title": "Dane zapisane na urządzeniu",
+			"body": [
+				"Aplikacja zapisuje ustawienia, w tym dane ostatniego połączenia z odbiornikiem. W zależności od rodzaju połączenia są to adres sieciowy i port, port szeregowy lub identyfikator urządzenia Bluetooth.",
+				"Przed nadpisaniem pamięci odbiornika aplikacja tworzy jej kopię. Przechowuje 20 najnowszych kopii. Prowadzi też lokalny dziennik zdarzeń o ograniczonym rozmiarze, w którym maskuje adresy sieciowe i adresy Bluetooth.",
+				"Te dane pozostają na urządzeniu, chyba że samodzielnie wyeksportujesz je do pliku.",
+				"Aby usunąć dane na Androidzie, wyczyść pamięć aplikacji w ustawieniach systemu lub odinstaluj aplikację. W systemie Windows zamknij aplikację i usuń folder `%LOCALAPPDATA%\\AtsMiniConnect`."
+			]
+		},
+		{
+			"id": "network",
+			"title": "Połączenia i uprawnienia",
+			"body": [
+				"Aplikacja łączy się z odbiornikiem przez Bluetooth, sieć lokalną lub USB. Połączenia te nie przechodzą przez serwery administratora.",
+				"Na Androidzie aplikacja korzysta z uprawnień Bluetooth, aby znaleźć odbiornik i nim sterować. Nie używa ich do ustalania Twojej lokalizacji. Uprawnienia sieciowe umożliwiają połączenie przez Wi-Fi, a wibracje potwierdzają wykonanie działań.",
+				"Aplikacja samodzielnie łączy się z internetem tylko po to, by wysłać raport o błędzie, jeśli włączysz tę funkcję. Gdy otwierasz link, np. do tej polityki, połączenie nawiązuje przeglądarka."
+			]
+		},
+		{
+			"id": "diagnostics",
+			"title": "Opcjonalne raportowanie błędów",
+			"body": [
+				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania błędów. Raport zawiera opis błędu i ślad stosu, wersję aplikacji oraz wersje systemu i środowiska wykonawczego. Serwer BugSnag otrzymuje adres IP przy połączeniu.",
+				"Aplikacja maskuje w raporcie adresy sieciowe i ścieżkę do folderu profilu użytkownika. Usuwa z niego identyfikatory i pozostałe informacje o urządzeniu. Nie rejestruje sesji ani historii działań.",
+				"Raportowanie działa tylko w wydanych wersjach aplikacji i jest domyślnie wyłączone. Możesz je włączyć w ustawieniach (art. 6 ust. 1 lit. a RODO) i tam w każdej chwili wycofać zgodę. Wyłączenie zatrzymuje tworzenie nowych raportów. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
+				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
+			]
+		},
+		{
+			"id": "recipients",
+			"title": "Odbiorcy i przetwarzanie za granicą",
+			"body": [
+				"BugSnag obsługuje raporty błędów wysyłane za Twoją zgodą. Korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony."
+			]
+		},
+		{
+			"id": "contact",
+			"title": "Kontakt i zgłoszenia",
+			"body": [
+				"Pocztę obsługuje OVHcloud. Adres e-mail, treść wiadomości i załączniki służą do obsługi zgłoszenia i udokumentowania jego przebiegu (prawnie uzasadniony interes administratora, art. 6 ust. 1 lit. f RODO). Podanie adresu jest dobrowolne, ale bez niego nie można udzielić odpowiedzi. Obsługa wniosków dotyczących praw z RODO wynika z obowiązku prawnego (art. 6 ust. 1 lit. c RODO).",
+				"Wiadomości i załączniki są usuwane najpóźniej 5 miesięcy po zamknięciu sprawy. Dłużej mogą pozostać tylko dane wymagane prawem lub niezbędne do ustalenia, dochodzenia lub obrony roszczeń."
+			]
+		},
+		{
+			"id": "rights",
+			"title": "Usuwanie danych i Twoje prawa",
+			"body": [
+				"Aby poprosić o wcześniejsze usunięcie możliwego do zidentyfikowania raportu błędu, napisz na [contact@sefinek.net](mailto:contact@sefinek.net). Podaj przybliżony czas wystąpienia błędu ze strefą czasową, wersję aplikacji i model urządzenia. Instrukcje znajdziesz na stronie [Usuwanie danych]({{dataDeletionUrl}}#ats-mini-connect).",
+				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
+				"Na zasadach określonych w RODO przysługuje Ci prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Możesz złożyć skargę do organu nadzorczego, w Polsce do Prezesa Urzędu Ochrony Danych Osobowych."
+			]
+		}
+	]
+}
