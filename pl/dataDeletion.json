@@ -31,9 +31,9 @@
 			"title": "Telemavix GPS",
 			"body": [
 				"**Dane na urządzeniu:** przejazdy usuniesz z historii aplikacji, a pamięć podręczną map wyczyścisz w ustawieniach. Dane odzyskiwania i ustawienia możesz usunąć, czyszcząc dane aplikacji w ustawieniach Androida. Pliki w Documents/Telemavix oraz wyeksportowane i udostępnione kopie mogą pozostać po wyczyszczeniu danych lub odinstalowaniu aplikacji. Usuń je osobno w menedżerze plików lub usłudze, w której je przechowujesz. Administrator nie ma zdalnego dostępu do tych plików.",
-				"**Urządzenia Bluetooth.** Zapamiętaną kamerę DJI lub hulajnogę Segway możesz usunąć z ustawień danej integracji. Dane GPS zapisane w filmie na kamerze usuniesz razem z plikiem filmu. Kopie filmu usuń osobno.",
+				"**Urządzenia Bluetooth.** Zapamiętaną kamerę DJI, hulajnogę Segway, termometr lub lampkę możesz usunąć w ustawieniach danej integracji. Dane GPS zapisane w filmie na kamerze usuniesz razem z plikiem filmu. Kopie filmu usuń osobno.",
 				"**Raporty o błędach.** BugSnag automatycznie usuwa zdarzenia zgodnie z okresem przechowywania danego planu. W planie bezpłatnym zdarzenia są przechowywane przez 7 dni. Zgodę na wysyłanie nowych raportów możesz wycofać w ustawieniach aplikacji. W sprawie wcześniejszego usunięcia napisz na podany wyżej adres. Możliwość wcześniejszego usunięcia zależy od tego, czy uda się zidentyfikować raport i czy jest on nadal dostępny.",
-				"**Zapytania o mapy.** W sprawie logów domyślnego serwera map napisz do OpenStreetMap Foundation na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy). Jeśli używasz własnego serwera kafelków, skontaktuj się z jego dostawcą."
+				"**Zapytania o mapy.** W sprawie logów zapytań o mapy skontaktuj się z dostawcą wybranym w aplikacji (domyślnie OpenFreeMap). W przypadku OpenStreetMap napisz do OpenStreetMap Foundation na [privacy@osmfoundation.org](mailto:privacy@osmfoundation.org). Szczegóły opisuje [polityka prywatności OSMF](https://osmfoundation.org/wiki/Privacy_Policy)."
 			]
 		},
 		{
