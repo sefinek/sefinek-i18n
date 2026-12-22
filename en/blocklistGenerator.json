@@ -55,7 +55,7 @@
 		"doh": "Encrypted DNS only",
 		"dnsBypass": "Encrypted DNS, VPN, Tor and proxy",
 		"fileSharing": "Piracy (HaGeZi)",
-		"socialNetworks": "All social networks",
+		"socialNetworks": "Social networks (HaGeZi)",
 		"urlShorteners": "URL shorteners",
 		"ipLookup": "IP lookup websites",
 		"ipLookupApi": "IP lookup APIs"
