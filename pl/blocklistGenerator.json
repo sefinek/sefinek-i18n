@@ -28,7 +28,7 @@
 		"paranoid": "Paranoiczne"
 	},
 	"notes": {
-		"optional": "Blokują całe kategorie zwykłych stron i usług. Zaznacz tylko te, z których nie korzystasz.",
+		"optional": "Blokują całe kategorie stron i usług. Zaznacz tylko te, z których nie korzystasz.",
 		"paranoid": "Bardzo restrykcyjne listy. Niektóre aplikacje i strony mogą przestać działać."
 	},
 	"all": "Wszystkie",
@@ -52,9 +52,9 @@
 		"remoteAccess": "Zdalny dostęp",
 		"anime": "Strony anime",
 		"extraTelemetry": "Dodatkowa telemetria",
-		"doh": "Szyfrowany DNS (DoH)",
-		"dnsBypass": "DoH, VPN i proxy",
-		"fileSharing": "Piractwo i hosting plików",
+		"doh": "Tylko szyfrowany DNS",
+		"dnsBypass": "Szyfrowany DNS, VPN, Tor i proxy",
+		"fileSharing": "Piractwo (HaGeZi)",
 		"socialNetworks": "Wszystkie social media",
 		"urlShorteners": "Skracacze linków",
 		"ipLookup": "Strony sprawdzające IP",

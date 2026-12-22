@@ -28,7 +28,7 @@
 		"paranoid": "Paranoid"
 	},
 	"notes": {
-		"optional": "Blocks entire categories of legitimate websites and services. Select only the ones you don't use.",
+		"optional": "These block entire categories of websites and services. Select only the ones you don't use.",
 		"paranoid": "Very strict lists. Some apps and websites may stop working."
 	},
 	"all": "All",
@@ -52,9 +52,9 @@
 		"remoteAccess": "Remote access",
 		"anime": "Anime sites",
 		"extraTelemetry": "Extra telemetry",
-		"doh": "Encrypted DNS (DoH)",
-		"dnsBypass": "DoH, VPN and proxy",
-		"fileSharing": "Piracy and file sharing",
+		"doh": "Encrypted DNS only",
+		"dnsBypass": "Encrypted DNS, VPN, Tor and proxy",
+		"fileSharing": "Piracy (HaGeZi)",
 		"socialNetworks": "All social networks",
 		"urlShorteners": "URL shorteners",
 		"ipLookup": "IP lookup websites",
