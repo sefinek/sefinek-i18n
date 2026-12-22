@@ -13,7 +13,7 @@
 	"cards": {
 		"blocklist": {
 			"title": "Generator blocklist",
-			"description": "Twórz własne blocklisty dla AdGuard, Pi-hole, Unbound, Dnsmasq i innych. Wybierz kategorie, aby otrzymać gotowe adresy list."
+			"description": "Twórz własne blocklisty dla Technitium DNS Server, AdGuard Home, Unbound, Dnsmasq i innych. Wybierz kategorie, aby otrzymać gotowe adresy list."
 		},
 		"ip": {
 			"title": "Sprawdzanie adresu IP",

@@ -1,15 +1,14 @@
 {
 	"meta": {
 		"title": "Generator blocklist | Sefinek",
-		"description": "Twórz własne blocklisty DNS dla AdGuard, Pi-hole, Unbound, Dnsmasq i innych. Wybierz kategorie i otrzymaj gotowe URL-e.",
-		"keywords": "blocklist generator, dns blocklist, adguard home, pi-hole, unbound, dnsmasq, rpz, domain list, sefinek"
+		"description": "Twórz własne blocklisty DNS dla Technitium DNS Server, AdGuard Home, Unbound, Dnsmasq i innych. Wybierz kategorie i otrzymaj gotowe URL-e.",
+		"keywords": "blocklist generator, dns blocklist, technitium dns server, adguard home, pi-hole, unbound, dnsmasq, rpz, domain list, sefinek"
 	},
-	"softwareDescription": "Twórz własne blocklisty DNS dla AdGuard, Pi-hole, Unbound, Dnsmasq i innych narzędzi do filtrowania.",
+	"softwareDescription": "Twórz własne blocklisty DNS dla Technitium DNS Server, AdGuard Home, Unbound, Dnsmasq i innych narzędzi do filtrowania.",
 	"modalAria": "Wygenerowana blocklista",
-	"label": "Filtrowanie DNS",
 	"heading": "Generator blocklist",
 	"intro": {
-		"start": "Wybierz kategorie, format DNS i otrzymaj gotowe URL-e. Listy są hostowane na",
+		"start": "Wybierz serwer DNS i kategorie, aby otrzymać gotowe adresy list. Listy są dostępne na",
 		"end": "i aktualizowane dwa razy dziennie."
 	},
 	"notice": {
@@ -25,10 +24,12 @@
 		"content": "Treści",
 		"social": "Media społecznościowe",
 		"apps": "Aplikacje i gry",
+		"optional": "Opcjonalne",
 		"paranoid": "Paranoiczne"
 	},
 	"notes": {
-		"paranoid": "Te listy mogą psuć aplikacje i strony."
+		"optional": "Blokują całe kategorie zwykłych stron i usług. Zaznacz tylko te, z których nie korzystasz.",
+		"paranoid": "Bardzo restrykcyjne listy. Niektóre aplikacje i strony mogą przestać działać."
 	},
 	"all": "Wszystkie",
 	"none": "Żadne",
@@ -50,22 +51,35 @@
 		"ai": "Usługi AI",
 		"remoteAccess": "Zdalny dostęp",
 		"anime": "Strony anime",
-		"extraTelemetry": "Dodatkowa telemetria"
+		"extraTelemetry": "Dodatkowa telemetria",
+		"doh": "Szyfrowany DNS (DoH)",
+		"dnsBypass": "DoH, VPN i proxy",
+		"fileSharing": "Piractwo i hosting plików",
+		"socialNetworks": "Wszystkie social media",
+		"urlShorteners": "Skracacze linków",
+		"ipLookup": "Strony sprawdzające IP",
+		"ipLookupApi": "API sprawdzające IP"
 	},
 	"sponsored": "Sponsorowane przez",
 	"format": {
-		"title": "Format wyjściowy",
+		"title": "Serwer DNS lub format pliku",
 		"nullExample": "0.0.0.0 domena",
-		"localhost": "Localhost",
 		"localhostExample": "127.0.0.1 domena",
-		"plain": "Zwykła lista domen",
-		"domainOnly": "tylko domena"
+		"recommendation": "Polecam Technitium DNS Server i format „Tylko domeny”. Pi-hole nadal jest obsługiwany, ale już go nie polecam.",
+		"domainOnly": "Tylko domeny"
 	},
-	"selectedUrls": "URL-i",
-	"selected": "wybrano",
-	"selectedCategories": "kategorii",
+	"presets": {
+		"title": "Zestaw kategorii",
+		"standard": "Standardowy",
+		"security": "Tylko bezpieczeństwo",
+		"custom": "Własny wybór",
+		"empty": "Wyczyść"
+	},
+	"result": "Adresy list",
+	"selectedUrls": "Adresy URL",
+	"selectedCategories": "Kategorie",
 	"preview": "Podgląd wygenerowanej listy",
-	"download": "Pobierz jako .txt",
+	"download": "Zapisz jako plik TXT",
 	"copy": "Kopiuj wszystko",
 	"reset": "Przywróć domyślne",
 	"email": {
@@ -83,6 +97,7 @@
 	"close": "Zamknij",
 	"js": {
 		"copied": "Skopiowano!",
+		"copyError": "Nie udało się skopiować do schowka.",
 		"emailTitle": "Wyślij na e-mail",
 		"emailRequired": "Wpisz adres e-mail.",
 		"categoryRequired": "Najpierw wybierz co najmniej jedną kategorię.",
@@ -94,7 +109,13 @@
 		"checking": "Sprawdzanie...",
 		"protected": "Korzystasz z aktywnej ochrony",
 		"partialProtection": "Częściowa ochrona - sprawdź konfigurację",
-		"unprotected": "Nie korzystasz z tych list"
+		"unprotected": "Nie korzystasz z tych list",
+		"presets": {
+			"standard": "Obejmuje wszystkie kategorie podstawowe i bezpieczeństwa oraz wybrane filtry treści, mediów społecznościowych, aplikacji i gier.",
+			"security": "Włącza tylko kategorie z sekcji Bezpieczeństwo.",
+			"empty": "Zaznacz co najmniej jedną kategorię, aby uzyskać adresy list.",
+			"custom": "Możesz przełączyć się na inny zestaw i wrócić do własnego wyboru, dopóki ta strona jest otwarta."
+		}
 	},
 	"errors": {
 		"missing": "Brakuje pola `email` lub `generatedBlocklist`.",
