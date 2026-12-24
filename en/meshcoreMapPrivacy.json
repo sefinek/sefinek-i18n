@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Map - mobile app privacy policy | Sefinek",
-		"description": "Privacy policy for the MeshCore Map mobile app: no accounts or ads, local settings and cache, optional BugSnag error reports, map providers and data deletion."
+		"description": "Privacy policy for the MeshCore Map mobile app: no accounts or ads, local settings and cache, optional BugSnag error reports, map providers, and data deletion."
 	},
 	"label": "MeshCore Map · Mobile app",
 	"heading": "Privacy policy",
@@ -10,11 +10,11 @@
 	"sections": [
 		{
 			"id": "controller",
-			"title": "Who is responsible",
+			"title": "Who is responsible for your data",
 			"body": [
-				"**Sefinek** develops MeshCore Map (`com.sefinek.meshcoremap`) and is the controller of data processed to operate the app, diagnose issues, and handle requests. Contact: [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"MeshCore Map is an interactive map of MeshCore mesh network nodes. It is an independent community project and not an official MeshCore app.",
-				"The app does not require an account and does not display advertising. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}}).",
+				"**Sefinek** develops MeshCore Map (`com.sefinek.meshcoremap`) and is the controller of data processed to operate the app, diagnose issues, and handle requests. For privacy matters, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"MeshCore Map is an interactive map of nodes on the MeshCore network. It is an independent community project and not an official MeshCore app.",
+				"The app does not require an account and does not show ads. Use of sefinek.net is covered by the separate [website privacy policy]({{websitePrivacyUrl}}).",
 				"The controller’s servers and local backups are in Poland. Only the controller has administrative access to these servers."
 			]
 		},
@@ -22,8 +22,8 @@
 			"id": "local",
 			"title": "Data stored on your device",
 			"body": [
-				"The app stores settings, the last map view, the selected location, downloaded node data and radio presets, and downloaded offline map areas on your device. If you enter your own API keys, the app stores them on your device and includes them in requests to the corresponding map providers.",
-				"You can clear it by clearing the app storage in system settings or by uninstalling the app."
+				"The app stores settings, the last map view, the selected location, downloaded node data and radio presets, and map areas you download for offline use on your device. If you enter your own API keys, the app stores them on your device and includes them in requests to the corresponding map providers.",
+				"To remove all this data, clear the app’s storage in your device settings or uninstall the app."
 			]
 		},
 		{
@@ -31,21 +31,22 @@
 			"title": "Location",
 			"body": [
 				"Location is optional. If you grant permission, the app can read your precise or approximate location while it is in the foreground. You can also pick a location on the map or skip location setup. The selected location is stored on your device. Satellite data used to display GNSS status is processed on your device.",
-				"When the app displays a map centered on your position or you download a map around it, the map provider receives requests for specific tiles. Those tile addresses can reveal the area around your position. You can revoke permission in system settings and remove your saved location in the app settings."
+				"When you center the map on your location or download a map of the surrounding area, the map provider receives requests for specific tiles. The tile URLs can reveal your general location. You can revoke permission in system settings and remove your saved location in the app settings."
 			]
 		},
 		{
 			"id": "network",
-			"title": "Data downloaded from the internet",
+			"title": "Connections to servers and map providers",
 			"body": [
 				"Depending on the region, the app downloads configuration, node data, and radio presets from mapa.meshcorepolska.org (Poland) or map.meshcoreprofiles.com (worldwide).",
-				"Depending on the base map you choose, the app downloads tiles and styles from OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, VersaTiles, MapTiler, CARTO, or Esri. The provider receives your IP address, client details such as the User-Agent, the time of the request, and the addresses of the requested resources. If the map requires an API key, the provider receives the key used for the request. Each provider sets its own log retention rules. Esri and MapTiler also receive a Referer header with the domain of the regional site. CARTO may receive the app ID and its signing certificate fingerprint. OpenFreeMap also provides fonts for the other maps.",
+				"The app downloads tiles and styles for your chosen base map from OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, VersaTiles, MapTiler, CARTO, or Esri. OpenFreeMap also provides fonts for the other maps.",
+				"The provider receives your IP address, client details such as the User-Agent, the time of the request, and the addresses of the requested resources. If the map requires an API key, the provider receives the key used for the request. Each provider sets its own log retention rules. Esri and MapTiler also receive a Referer header with the domain of the regional site. CARTO may receive the app ID and its signing certificate fingerprint.",
 				"**CARTO** processes this data on behalf of the controller under a [data processing agreement](https://carto.com/legal/pdpa). It truncates the IP address before storing it and keeps logs in the USA for 30 days.",
 				"Esri, MapTiler, CARTO, and VersaTiles maps work online only, and the app does not store their tiles on your device. The legal basis for sharing data with map providers is the controller’s legitimate interest in displaying the map you choose (Article 6(1)(f) GDPR).",
-				"Cloudflare uses the IP address to determine the country and, in some cases, the region. The server uses this information only to find out which maps their providers do not make available there. The app receives only the names of those maps.",
-				"The terrain and coverage tools send the coordinates of the points being analyzed to api.sefinek.net to retrieve their elevations. If you choose a point at your position, the coordinates can reveal it. Coordinates from the request body are redacted in the request log. Elevation results are cached for up to 30 days using keys that contain rounded coordinates and have no user identifier.",
+				"Cloudflare uses your IP address to determine your country and, in some cases, your region. The server uses this information only to check which maps are unavailable there due to provider restrictions. The app receives only the names of those maps.",
+				"The terrain and coverage tools send the coordinates of the selected points to api.sefinek.net to get their elevations. If one of those points is your current location, the request can reveal where you are. Coordinates from the request body are redacted in the request log. The server caches the results for up to 30 days. Cache keys include rounded coordinates and contain no user identifier.",
 				"When you copy a measurement or coverage link, the URL on your clipboard includes coordinates. Anyone you share it with can read them. Opening the link in a browser may cause the map server to log the URL, including those coordinates.",
-				"Server logs include the IP address, User-Agent, route pattern, and response status. The service uses logs to operate the service, diagnose problems, and prevent abuse. The legal basis is the controller’s legitimate interest in keeping the service available and secure (Article 6(1)(f) GDPR). PM2 rotates logs on the first day of each month and when a log reaches 10 GiB. PM2 keeps the current file and up to 5 archives per log, removing the oldest archives as needed."
+				"Server logs include the IP address, User-Agent, route pattern, and response status. The controller uses these logs to keep the service running, diagnose problems, and prevent abuse. The legal basis is the controller’s legitimate interest in keeping the service available and secure (Article 6(1)(f) GDPR). PM2 rotates logs on the first day of each month and when a log reaches 10 GiB. PM2 keeps the current file and up to 5 archives per log, removing the oldest archives as needed."
 			]
 		},
 		{
@@ -53,7 +54,7 @@
 			"title": "Public node data",
 			"body": [
 				"The map uses the public node list from map.meshcore.io. It includes node names, public keys, coordinates, radio settings, and update dates. Map users can see these details, which may identify an operator. Each refresh replaces the previous list on the server. A downloaded copy may remain on a device until updated or deleted.",
-				"Permanent removal requires a change at the source. The app can draft an email to the operator of map.meshcore.io with the public key and map domain. You decide whether to send it. For requests about the copy on the app server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"For a node to disappear from the map permanently, it must first be removed from the source list at map.meshcore.io. The app can draft an email to the site operator that includes the node’s public key and the map’s domain. You decide whether to send it. For requests about the copy on the app server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"The legal basis for processing personal data to display nodes and calculate elevations is the controller’s legitimate interest in showing network coverage and providing the analyses you request (Article 6(1)(f) GDPR)."
 			]
 		},
@@ -61,37 +62,37 @@
 			"id": "diagnostics",
 			"title": "Optional error reporting",
 			"body": [
-				"The app uses **BugSnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description and stack trace, the app version, build number and build identification (commit hash and date), operating system and runtime versions, device manufacturer and model, the date and time of the error with its time zone, the app language and the address of the server it connects to. The BugSnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
-				"In the current version, reporting runs in production builds after you opt in (Article 6(1)(a) GDPR). You can withdraw consent in the app settings. Turning reporting off prevents new reports from being created. Reports already queued may still be sent. Withdrawal does not affect the lawfulness of processing before you withdrew consent.",
+				"The app uses **BugSnag (SmartBear)** to diagnose crashes and errors. A report can contain an error description and stack trace, the date and time of the error (including the time zone), and the address of the server the app connects to. It can also include the app version and language, build number and build ID (commit hash and date), operating system and runtime versions, and device manufacturer and model. The BugSnag server receives your IP address when a connection is made. The app removes user and device identifiers and activity history from reports and disables session reporting.",
+				"In the current version, error reporting is available only in production builds and requires your consent (Article 6(1)(a) GDPR). You can withdraw consent in the app settings. Turning reporting off prevents new reports from being created. Reports already queued may still be sent. Withdrawing consent does not affect the lawfulness of earlier processing.",
 				"The project uses the free BugSnag plan, which retains reports for 7 days. Only the controller can access the reports through the project account. The controller does not keep additional copies."
 			]
 		},
 		{
 			"id": "recipients",
-			"title": "Recipients, security and international processing",
+			"title": "Recipients, security, and international data processing",
 			"body": [
-				"BugSnag handles error reports. Map providers receive requests for tiles, styles, and fonts. Provider policies: [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), [VersaTiles](https://versatiles.org/privacy/), [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), and [CARTO](https://carto.com/privacy). The [MeshCore Map terms of service](/projects/meshcore/map/terms-of-service) cover the use of the maps.",
-				"All network requests of the app use HTTPS.",
+				"BugSnag handles error reports. Map providers receive requests for tiles, styles, and fonts. See the providers’ privacy policies ([OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), [VersaTiles](https://versatiles.org/privacy/), [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), and [CARTO](https://carto.com/privacy)). The [MeshCore Map terms of service](/projects/meshcore/map/terms-of-service) cover the use of the maps.",
+				"The app uses HTTPS for all network requests.",
 				"BugSnag uses [data centers in the USA](https://docs.bugsnag.com/security/overview/). Transfers outside the European Economic Area are governed by the [SmartBear Data Processing Addendum (DPA)](https://smartbear.com/legal/data-processing-addendum/), which provides for European Commission Standard Contractual Clauses for transfers not covered by an adequacy decision.",
-				"Traffic to the controller’s servers passes through Cloudflare. Processing outside the EEA may be subject to the safeguards in the [Cloudflare agreement](https://www.cloudflare.com/cloudflare-customer-dpa/), including EU standard contractual clauses. You can email the controller for information about the safeguards and a copy."
+				"Traffic to the controller’s servers passes through Cloudflare. Processing outside the EEA may be subject to the safeguards in the [Cloudflare agreement](https://www.cloudflare.com/cloudflare-customer-dpa/), including EU standard contractual clauses. You can email the controller to ask about these safeguards and request a copy of them."
 			]
 		},
 		{
 			"id": "contact",
 			"title": "Contact and support",
 			"body": [
-				"OVHcloud handles email. The controller uses your email address, message, and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your address is optional, but a reply requires a contact address. The controller handles requests to exercise GDPR rights to comply with a legal obligation (Article 6(1)(c) GDPR).",
+				"OVHcloud handles email. The controller uses your email address, message, and attachments to respond and document the outcome (legitimate interest, Article 6(1)(f) GDPR). Providing your email address is optional, but the controller needs it to reply. The controller handles requests to exercise GDPR rights to comply with a legal obligation (Article 6(1)(c) GDPR).",
 				"Messages and attachments are deleted within 5 months after the case is closed. Longer retention is limited to information required by law or needed to establish, exercise, or defend legal claims."
 			]
 		},
 		{
 			"id": "rights",
-			"title": "Deletion, contact and your rights",
+			"title": "Data deletion, contact, and your rights",
 			"body": [
 				"To remove data stored on your device, clear the app storage or uninstall the app. You can request deletion of identifiable error reports or entries in the app’s API logs using the [data deletion procedure]({{dataDeletionUrl}}).",
-				"Subject to the conditions set out in the GDPR, you have rights of access, rectification, erasure, restriction, and portability. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month; any extension and its reason will be communicated within that period.",
+				"Under the conditions set out in the GDPR, you have the right to access your personal data and request corrections, deletion, or restrictions on processing. You also have the right to data portability. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month. If the controller needs more time, you will be notified of the extension and the reason for it within that month.",
 				"**You can object** to processing based on the controller’s legitimate interests on grounds relating to your particular situation (Article 21 GDPR).",
-				"You may complain to the relevant supervisory authority, including the President of the Personal Data Protection Office (UODO) in Poland. The app does not make automated decisions that produce legal or similarly significant effects on you."
+				"You may file a complaint with the relevant supervisory authority, including the President of the Personal Data Protection Office (UODO) in Poland. The app does not make automated decisions that produce legal or similarly significant effects on you."
 			]
 		}
 	]

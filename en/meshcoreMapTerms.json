@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Map - terms of service | Sefinek",
-		"description": "Rules for using the MeshCore Map website and app, and the terms of the map providers, including Esri and MapTiler."
+		"description": "Rules for using the MeshCore Map website and mobile app, including terms from map providers such as Esri and MapTiler."
 	},
 	"label": "MeshCore Map",
 	"heading": "Terms of service",
@@ -12,7 +12,8 @@
 			"id": "service",
 			"title": "What these terms cover",
 			"body": [
-				"These terms cover map.meshcoreprofiles.com, mapa.meshcorepolska.org, maps embedded from these sites, and the MeshCore Map mobile app. They are run by **Sefinek**, contact: [contact@sefinek.net](mailto:contact@sefinek.net). By using them, you accept these terms.",
+				"These terms cover map.meshcoreprofiles.com, mapa.meshcorepolska.org, maps embedded from these sites, and the MeshCore Map mobile app. By using any of these services, you agree to these terms.",
+				"**Sefinek** runs the project. If you have any questions, email [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"MeshCore Map is a free, independent community project without advertising. It is not an official MeshCore product.",
 				"The source code is covered by separate [licenses](https://github.com/meshcore-profiles/map#licenses). They grant no rights to the maps, styles, or data of third-party providers."
 			]
@@ -21,11 +22,11 @@
 			"id": "maps",
 			"title": "Map rules",
 			"body": [
-				"The maps come from third-party providers. By using a map, you agree to follow the terms of its provider.",
-				"**Tiles:** you may not download them in bulk or automatically, for example with a script. You also may not extract, store, or share them outside the normal operation of the website and app.",
-				"**Provider credits and logos:** you may not remove or cover them, including in screenshots.",
-				"**Keys and restrictions:** you may not use the API keys of the website or app elsewhere, or bypass limits or country restrictions.",
-				"For offline use, download areas only with the feature provided in the app.",
+				"The maps come from third-party providers. By using a map, you agree to follow its provider’s terms.",
+				"Do not download **map tiles** in bulk or automatically, for example by running a script. Do not extract, store, or share tiles outside the standard features of the website and app.",
+				"You may download map areas **for offline use** only through the app’s built-in download feature.",
+				"Do not remove or obscure **provider credits or logos**, including in screenshots.",
+				"Do not use **built-in API keys** outside the MeshCore Map website and app. Do not bypass usage limits or geographic restrictions.",
 				"The map is intended for browsing the MeshCore network and planning radio links. Do not use it for real-time navigation or to control vehicles or aircraft."
 			]
 		},
@@ -33,10 +34,10 @@
 			"id": "providers",
 			"title": "Provider terms",
 			"body": [
-				"**Esri:** you are bound by the [ArcGIS Location Platform agreement](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Esri maps may not be used in the countries and regions excluded by that agreement. Do not pass on copies of the app; share a link to the official release instead.",
-				"**MapTiler:** you are bound by the [MapTiler Cloud terms](https://www.maptiler.com/terms/cloud/) and the [general terms](https://www.maptiler.com/terms/). The built-in key is for noncommercial use only. If you use the map at work or for business, choose another map or enter your own key with a suitable plan.",
-				"**CARTO:** the [CARTO basemap terms](https://carto.com/legal/basemap-terms/) apply. The map may not be used in violation of sanctions.",
-				"**Other maps:** [OpenFreeMap](https://openfreemap.org/tos/), [OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [CyclOSM and Humanitarian OSM](https://www.openstreetmap.fr/usage/), [OpenTopoMap](https://opentopomap.org/about), and [VersaTiles](https://versatiles.org/terms/)."
+				"When you use **Esri** maps, you are bound by the [ArcGIS Location Platform agreement](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Esri maps may not be used in the countries and regions excluded by that agreement. Do not distribute copies of the app. You can share a link to the official release.",
+				"When you use **MapTiler** maps, you are bound by the [MapTiler Cloud terms](https://www.maptiler.com/terms/cloud/) and the [general terms](https://www.maptiler.com/terms/). The built-in key is for noncommercial use only. If you use the map at work or for business, choose another map or enter your own key for a plan that allows that use.",
+				"The [basemap terms](https://carto.com/legal/basemap-terms/) apply to **CARTO** maps. Do not use these maps in a way that violates applicable sanctions.",
+				"See the terms for **other maps** ([OpenFreeMap](https://openfreemap.org/tos/), [OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [CyclOSM and Humanitarian OSM](https://www.openstreetmap.fr/usage/), [OpenTopoMap](https://opentopomap.org/about), and [VersaTiles](https://versatiles.org/terms/))."
 			]
 		},
 		{
@@ -44,23 +45,23 @@
 			"title": "Your own API keys",
 			"body": [
 				"You can enter your own Esri, MapTiler, or CARTO key. Use only a key that belongs to you and follow your agreement with the provider. An Esri key must come from ArcGIS Location Platform, not ArcGIS Online.",
-				"You are responsible for the limits and costs of your own key."
+				"You are responsible for staying within your key’s usage limits and paying any charges you incur."
 			]
 		},
 		{
 			"id": "data",
 			"title": "Availability and accuracy",
 			"body": [
-				"The website, app, and maps are provided without a guarantee of uninterrupted operation. A provider may limit or withdraw its map at any time.",
-				"Node positions are provided by their operators, and coverage and terrain profiles are approximate calculations. Do not rely on them for decisions that affect people’s safety.",
-				"These terms do not limit rights you have under mandatory law, including consumer rights."
+				"Continuous access to the website, app, and maps is not guaranteed. A provider may limit or withdraw its map at any time.",
+				"Operators report the locations of their nodes. Coverage estimates and terrain profiles are approximate. Do not rely on this information for decisions that affect people’s safety.",
+				"These terms do not limit your rights under mandatory provisions of applicable law, including consumer protections."
 			]
 		},
 		{
 			"id": "changes",
 			"title": "Changes and privacy",
 			"body": [
-				"These terms may change, for example when the maps or their providers’ terms change. This page always shows the current version and its date.",
+				"Changes to the available maps or their providers’ terms may require updates to these terms of service. This page shows the current version and its effective date.",
 				"The privacy policies of the [website](/projects/meshcore/map/privacy-policy) and the [app](/projects/meshcore/map/mobile-app/privacy-policy) explain how data is processed."
 			]
 		}

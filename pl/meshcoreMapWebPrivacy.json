@@ -13,7 +13,7 @@
 			"title": "Kto odpowiada za dane",
 			"body": [
 				"Administratorem danych jest **Sefinek**. W sprawach prywatności napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"Polityka dotyczy stron mapa.meshcorepolska.org i map.meshcoreprofiles.com oraz map z tych stron osadzonych w innych serwisach. Aplikację mobilną opisuje [osobna polityka](/pl/projects/meshcore/map/mobile-app/privacy-policy).",
+				"Polityka dotyczy stron mapa.meshcorepolska.org i map.meshcoreprofiles.com oraz map z tych stron osadzonych w innych serwisach. Aplikacja mobilna ma [osobną politykę prywatności](/pl/projects/meshcore/map/mobile-app/privacy-policy).",
 				"Strona nie wymaga konta, nie wyświetla reklam i nie korzysta z narzędzi analitycznych do śledzenia odwiedzających."
 			]
 		},
@@ -21,29 +21,29 @@
 			"id": "local",
 			"title": "Dane zapisane w przeglądarce",
 			"body": [
-				"Przeglądarka przechowuje ustawienia, filtry, wybraną mapę, ostatni widok i dane narzędzi. Jeśli podasz własne klucze API, zapisze również je. Klucze trafiają wyłącznie do właściwych dostawców map.",
+				"Przeglądarka przechowuje ustawienia, filtry, wybraną mapę, ostatni widok mapy i dane używanych narzędzi. Jeśli podasz własne klucze API, przeglądarka zapisze je i będzie wysyłać wyłącznie do odpowiednich dostawców map.",
 				"Po ręcznej zmianie języka strona zapisuje plik cookie `lang`, ważny przez rok. Cloudflare może ustawić własne pliki cookie niezbędne do ochrony strony.",
-				"Dane usuniesz, czyszcząc dane strony w ustawieniach przeglądarki."
+				"Wszystkie te dane możesz usunąć w ustawieniach przeglądarki, wybierając opcję wyczyszczenia danych tej witryny."
 			]
 		},
 		{
 			"id": "maps",
 			"title": "Dostawcy map",
 			"body": [
-				"Przeglądarka pobiera mapę bezpośrednio od jej dostawcy: Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap lub VersaTiles. Domyślna mapa wczytuje się od razu po otwarciu strony. Gdy nie działa, strona pobiera kolejną. Dane o rzeźbie terenu, np. w widoku 3D, pochodzą z Mapterhorn.",
-				"Dostawca otrzymuje adres IP, informacje o przeglądarce (User-Agent), domenę strony (Referer), czas żądania i adresy pobieranych kafelków, które wskazują oglądany obszar. Jeśli mapa wymaga klucza API, otrzymuje także używany klucz. Każdy dostawca określa zasady przechowywania własnych logów.",
+				"Przeglądarka pobiera mapę bezpośrednio od wybranego dostawcy (Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap lub VersaTiles). Domyślna mapa wczytuje się od razu po otwarciu strony. Jeśli nie uda się jej wczytać, strona próbuje załadować kolejną. Dane o rzeźbie terenu, np. w widoku 3D, pochodzą z Mapterhorn.",
+				"Dostawca otrzymuje adres IP, informacje o przeglądarce (User-Agent), domenę strony (Referer), czas żądania i adresy pobieranych kafelków. Na ich podstawie może ustalić, jaki obszar oglądasz. Jeśli mapa wymaga klucza API, dostawca otrzymuje również ten klucz. Każdy dostawca określa zasady przechowywania własnych logów.",
 				"**CARTO** przetwarza te dane w imieniu administratora na podstawie [umowy powierzenia](https://carto.com/legal/pdpa). Skraca adres IP przed zapisem i przechowuje logi w USA przez 30 dni.",
-				"Podstawą przetwarzania jest prawnie uzasadniony interes administratora w wyświetlaniu mapy (art. 6 ust. 1 lit. f RODO). Zasady dostawców: [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy) i [VersaTiles](https://versatiles.org/privacy/).",
-				"Cloudflare określa na podstawie adresu IP kraj, a w niektórych przypadkach także region. Serwer używa tej informacji tylko do ustalenia, których map ich dostawcy nie udostępniają w tym miejscu."
+				"Podstawą przetwarzania jest prawnie uzasadniony interes administratora w wyświetlaniu mapy (art. 6 ust. 1 lit. f RODO). Więcej informacji znajdziesz w politykach prywatności dostawców ([Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy) i [VersaTiles](https://versatiles.org/privacy/)).",
+				"Na podstawie adresu IP Cloudflare określa Twój kraj, a czasem także region. Serwer wykorzystuje te informacje wyłącznie do sprawdzenia, które mapy są tam niedostępne ze względu na ograniczenia dostawców."
 			]
 		},
 		{
 			"id": "tools",
 			"title": "Wyszukiwarka i narzędzia",
 			"body": [
-				"Gdy szukasz miejsca, przeglądarka wysyła wpisany tekst i przybliżony środek mapy (z dokładnością do 0,1 stopnia) do usługi Photon firmy [komoot](https://www.komoot.com/privacy). Współrzędne i klucze węzłów nie są tam wysyłane.",
-				"Narzędzia terenu i zasięgu wysyłają współrzędne punktów analizy do api.sefinek.net, aby pobrać ich wysokość. Wyniki są przechowywane do 30 dni pod kluczami z zaokrąglonymi współrzędnymi, bez identyfikatora użytkownika.",
-				"Link do widoku, trasy, pomiaru lub analizy może zawierać współrzędne. Odczyta je każdy, komu go udostępnisz, a po otwarciu linku mogą trafić do logów serwera.",
+				"Gdy szukasz miejsca, przeglądarka wysyła zapytanie do usługi Photon firmy [komoot](https://www.komoot.com/privacy). Dołącza do niego współrzędne środka widocznego obszaru mapy zaokrąglone do 0,1 stopnia. Jeśli wyszukiwarka rozpozna wpisany tekst jako współrzędne lub klucz węzła, nie wysyła go do usługi Photon.",
+				"Narzędzia do analizy terenu i zasięgu wysyłają do api.sefinek.net współrzędne wybranych punktów, aby uzyskać ich wysokość nad poziomem morza. Serwer przechowuje wyniki w pamięci podręcznej przez maksymalnie 30 dni. Do zapisu wyników używa kluczy z zaokrąglonymi współrzędnymi, bez identyfikatora użytkownika.",
+				"Link do widoku mapy, trasy, pomiaru lub analizy może zawierać współrzędne. Każdy, komu udostępnisz link, może je odczytać. Po otwarciu linku współrzędne mogą trafić do logów serwera.",
 				"Przed przygotowaniem prośby o usunięcie węzła strona korzysta z Cloudflare Turnstile, aby odróżnić ludzi od botów. Cloudflare przetwarza przy tym adres IP i dane techniczne przeglądarki ([zasady Turnstile](https://www.cloudflare.com/turnstile-privacy-policy/))."
 			]
 		},
@@ -51,16 +51,16 @@
 			"id": "nodes",
 			"title": "Publiczne dane węzłów",
 			"body": [
-				"Mapa korzysta z publicznej listy węzłów z map.meshcore.io. Zawiera ona m.in. nazwę, klucz publiczny, pozycję węzła, ustawienia radiowe i daty aktualizacji. Dane te mogą wskazywać operatora. Każde odświeżenie zastępuje poprzednią listę na serwerze. Przy niektórych węzłach mapa pokazuje też publiczne informacje z profilu operatora w meshcoreprofiles.com.",
-				"Trwałe usunięcie węzła wymaga zmiany u źródła. Strona może przygotować wiadomość do operatora map.meshcore.io, a Ty decydujesz o jej wysłaniu. W sprawie kopii danych na serwerze mapy napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Mapa korzysta z publicznej listy węzłów z map.meshcore.io. Lista zawiera m.in. nazwy węzłów, ich klucze publiczne, współrzędne, ustawienia radiowe i daty aktualizacji. Dane te mogą ujawnić tożsamość operatora. Przy każdym odświeżeniu nowa lista zastępuje poprzednią na serwerze. Przy niektórych węzłach mapa pokazuje też publiczne informacje z profilu operatora w serwisie meshcoreprofiles.com.",
+				"Aby węzeł zniknął z mapy na stałe, trzeba go usunąć z listy źródłowej w serwisie map.meshcore.io. Strona może przygotować wiadomość do operatora map.meshcore.io, a Ty decydujesz o jej wysłaniu. W sprawie kopii danych na serwerze mapy napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Podstawą przetwarzania jest prawnie uzasadniony interes administratora w prezentowaniu zasięgu sieci (art. 6 ust. 1 lit. f RODO)."
 			]
 		},
 		{
 			"id": "server",
-			"title": "Serwer i pozostali odbiorcy",
+			"title": "Logi serwera i pozostali odbiorcy danych",
 			"body": [
-				"Logi serwera zawierają m.in. adres IP, User-Agent, adres żądania, adres strony odsyłającej i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć (art. 6 ust. 1 lit. f RODO). Nowy plik logu powstaje pierwszego dnia każdego miesiąca oraz po osiągnięciu 10 GiB. Serwer przechowuje bieżący plik i maksymalnie 5 archiwów każdego logu.",
+				"Logi serwera zawierają m.in. adres IP, User-Agent, adres żądanego zasobu, adres strony odsyłającej i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć (art. 6 ust. 1 lit. f RODO). Serwer tworzy nowy plik logu pierwszego dnia każdego miesiąca oraz za każdym razem, gdy bieżący plik osiągnie rozmiar 10 GiB. Serwer przechowuje bieżący plik i maksymalnie 5 archiwów każdego logu.",
 				"Liczniki ograniczające liczbę żądań są powiązane z adresem IP i wygasają najpóźniej po 24 godzinach.",
 				"Serwery administratora znajdują się w Polsce, a ruch do nich przechodzi przez Cloudflare. Czcionki strony pochodzą z Google Fonts, więc Google otrzymuje adres IP i informacje o przeglądarce ([zasady Google](https://policies.google.com/privacy)).",
 				"Cloudflare, Google i część dostawców map mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym. Cloudflare stosuje przy tym standardowe klauzule umowne UE zgodnie ze swoją [umową](https://www.cloudflare.com/cloudflare-customer-dpa/). O informacje o zabezpieczeniach możesz poprosić mailowo."
@@ -70,8 +70,8 @@
 			"id": "rights",
 			"title": "Twoje prawa",
 			"body": [
-				"Na warunkach określonych w RODO przysługują Ci prawa dostępu, sprostowania, usunięcia, ograniczenia przetwarzania i przenoszenia danych. Wnioski wysyłaj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca. Szczegóły opisuje [procedura usuwania danych]({{dataDeletionUrl}}).",
-				"**Możesz wnieść sprzeciw** wobec przetwarzania danych opartego na prawnie uzasadnionym interesie administratora z przyczyn związanych z Twoją szczególną sytuacją (art. 21 RODO).",
+				"Na warunkach określonych w RODO przysługuje Ci prawo dostępu do swoich danych oraz prawo do ich przenoszenia. Możesz też żądać sprostowania lub usunięcia danych albo ograniczenia ich przetwarzania. Wnioski wysyłaj na [contact@sefinek.net](mailto:contact@sefinek.net). Odpowiedź otrzymasz w ciągu miesiąca. Sprawdź, [jak złożyć wniosek o usunięcie danych]({{dataDeletionUrl}}).",
+				"Z przyczyn związanych z Twoją szczególną sytuacją **możesz wnieść sprzeciw** wobec przetwarzania danych na podstawie prawnie uzasadnionego interesu administratora (art. 21 RODO).",
 				"Możesz złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych (UODO) lub innego właściwego organu nadzorczego. Strona nie podejmuje zautomatyzowanych decyzji wywołujących skutki prawne ani w podobny sposób istotnie wpływających na Ciebie."
 			]
 		}

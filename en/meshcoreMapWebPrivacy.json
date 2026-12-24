@@ -1,7 +1,7 @@
 {
 	"meta": {
 		"title": "MeshCore Map - website privacy policy | Sefinek",
-		"description": "Privacy policy for map.meshcoreprofiles.com and mapa.meshcorepolska.org: data in your browser, map providers, place search, server logs and your rights."
+		"description": "Privacy policy for map.meshcoreprofiles.com and mapa.meshcorepolska.org: data in your browser, map providers, place searches, server logs, and your rights."
 	},
 	"label": "MeshCore Map · Website",
 	"heading": "Privacy policy",
@@ -10,18 +10,18 @@
 	"sections": [
 		{
 			"id": "controller",
-			"title": "Who is responsible",
+			"title": "Who is responsible for your data",
 			"body": [
 				"The data controller is **Sefinek**. For privacy matters, email [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"This policy covers map.meshcoreprofiles.com, mapa.meshcorepolska.org, and maps from these sites embedded in other services. The mobile app has [its own policy](/projects/meshcore/map/mobile-app/privacy-policy).",
-				"The website does not require an account, display advertising, or use analytics tools to track visitors."
+				"The website does not require an account, show ads, or use analytics tools to track visitors."
 			]
 		},
 		{
 			"id": "local",
 			"title": "Data stored in your browser",
 			"body": [
-				"Your browser stores your settings, filters, selected map, last view, and tool data. If you enter your own API keys, it stores them too. The keys are sent only to the corresponding map providers.",
+				"Your browser stores your settings, filters, selected map, last map view, and data from the tools you use. If you enter your own API keys, it stores them too. The keys are sent only to the corresponding map providers.",
 				"If you change the language manually, the website saves a `lang` cookie that is valid for one year. Cloudflare may set its own cookies needed to protect the website.",
 				"To remove this data, clear the site data in your browser settings."
 			]
@@ -30,21 +30,21 @@
 			"id": "maps",
 			"title": "Map providers",
 			"body": [
-				"Your browser downloads the map directly from its provider: Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, or VersaTiles. The default map loads as soon as you open the website. If it does not work, the website loads the next one. Terrain relief data, for example in the 3D view, comes from Mapterhorn.",
-				"The provider receives your IP address, browser details (User-Agent), the domain of the website (Referer), the time of the request, and the addresses of the downloaded tiles, which indicate the area you are viewing. If the map requires an API key, the provider also receives the key used. Each provider sets its own log retention rules.",
+				"Your browser downloads the map directly from its provider (Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, or VersaTiles). The default map loads as soon as you open the website. If the default map fails to load, the website tries the next one. Mapterhorn provides terrain data for features such as the 3D view.",
+				"The provider receives your IP address, browser details (User-Agent), the website’s domain (Referer), the time of the request, and the URLs of the requested tiles. These URLs reveal which area you are viewing. If the map requires an API key, the provider also receives that key. Each provider sets its own log retention rules.",
 				"**CARTO** processes this data on behalf of the controller under a [data processing agreement](https://carto.com/legal/pdpa). It truncates the IP address before storing it and keeps logs in the USA for 30 days.",
-				"The legal basis is the controller’s legitimate interest in displaying the map (Article 6(1)(f) GDPR). Provider policies: [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), and [VersaTiles](https://versatiles.org/privacy/).",
-				"Cloudflare uses the IP address to determine the country and, in some cases, the region. The server uses this information only to find out which maps their providers do not make available there."
+				"The legal basis is the controller’s legitimate interest in displaying the map (Article 6(1)(f) GDPR). See the providers’ privacy policies ([Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), and [VersaTiles](https://versatiles.org/privacy/)).",
+				"Cloudflare uses your IP address to determine your country and, in some cases, your region. The server uses this information only to check which maps are unavailable there due to provider restrictions."
 			]
 		},
 		{
 			"id": "tools",
 			"title": "Search and tools",
 			"body": [
-				"When you search for a place, your browser sends the text you enter and the approximate center of the map (to 0.1 degree) to the Photon service run by [komoot](https://www.komoot.com/privacy). Coordinates and node keys are not sent there.",
-				"The terrain and coverage tools send the coordinates of the points being analyzed to api.sefinek.net to retrieve their elevations. Results are stored for up to 30 days under keys with rounded coordinates and no user identifier.",
-				"A link to a view, route, measurement, or analysis may contain coordinates. Anyone you share it with can read them, and opening the link may record them in the server logs.",
-				"Before preparing a node removal request, the website uses Cloudflare Turnstile to tell people from bots. Cloudflare processes the IP address and technical browser data for this purpose ([Turnstile policy](https://www.cloudflare.com/turnstile-privacy-policy/))."
+				"When you search for a place, your browser sends your query to Photon, a service run by [komoot](https://www.komoot.com/privacy). It includes the coordinates of the center of your map view, rounded to the nearest tenth of a degree. If the search tool recognizes your input as coordinates or a node key, it does not send that text to Photon.",
+				"The terrain and coverage tools send the coordinates of the selected points to api.sefinek.net to get their elevations. The server caches the results for up to 30 days. Cache keys include rounded coordinates and contain no user identifier.",
+				"A link to a map view, route, measurement, or analysis may contain coordinates. Anyone you share it with can read them. When someone opens the link, the server may log the coordinates.",
+				"Before preparing a node removal request, the website uses Cloudflare Turnstile to distinguish people from bots. Cloudflare processes the IP address and technical browser data for this purpose ([Turnstile policy](https://www.cloudflare.com/turnstile-privacy-policy/))."
 			]
 		},
 		{
@@ -52,16 +52,16 @@
 			"title": "Public node data",
 			"body": [
 				"The map uses the public node list from map.meshcore.io. It includes node names, public keys, coordinates, radio settings, and update dates. These details may identify an operator. Each refresh replaces the previous list on the server. For some nodes, the map also shows public information from the operator’s profile on meshcoreprofiles.com.",
-				"Permanent removal of a node requires a change at the source. The website can prepare a message to the operator of map.meshcore.io, and you decide whether to send it. For requests about the copy on the map server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"For a node to disappear from the map permanently, it must first be removed from the source list at map.meshcore.io. The website can prepare a message to the operator of map.meshcore.io, and you decide whether to send it. For requests about the copy on the map server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"The legal basis is the controller’s legitimate interest in showing network coverage (Article 6(1)(f) GDPR)."
 			]
 		},
 		{
 			"id": "server",
-			"title": "Server and other recipients",
+			"title": "Server logs and other data recipients",
 			"body": [
-				"Server logs include the IP address, User-Agent, request address, referring page address, and response status. They are used to operate the service, diagnose problems, and prevent abuse (Article 6(1)(f) GDPR). A new log file is started on the first day of each month and when a file reaches 10 GiB. The server keeps the current file and up to 5 archives per log.",
-				"Counters that limit the number of requests are linked to the IP address and expire within 24 hours.",
+				"Server logs include your IP address, the User-Agent header, the requested URL, the referring page’s URL, and the response status code. They are used to operate the service, diagnose problems, and prevent abuse (Article 6(1)(f) GDPR). A new log file is started on the first day of each month and when a file reaches 10 GiB. The server keeps the current file and up to 5 archives per log.",
+				"Request counters are linked to your IP address and expire within 24 hours. The server uses them to enforce request limits.",
 				"The controller’s servers are in Poland, and traffic to them passes through Cloudflare. The website uses Google Fonts, so Google receives your IP address and browser details ([Google policy](https://policies.google.com/privacy)).",
 				"Cloudflare, Google, and some map providers may process data outside the European Economic Area. Cloudflare applies EU standard contractual clauses under its [agreement](https://www.cloudflare.com/cloudflare-customer-dpa/). You can email the controller for information about the safeguards."
 			]
@@ -70,9 +70,9 @@
 			"id": "rights",
 			"title": "Your rights",
 			"body": [
-				"Subject to the conditions set out in the GDPR, you have rights of access, rectification, erasure, restriction, and portability. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month. See the [data deletion procedure]({{dataDeletionUrl}}) for details.",
+				"Under the conditions set out in the GDPR, you have the right to access your personal data and request corrections, deletion, or restrictions on processing. You also have the right to data portability. Send requests to [contact@sefinek.net](mailto:contact@sefinek.net). You will receive a response within one month. Learn [how to request data deletion]({{dataDeletionUrl}}).",
 				"**You can object** to processing based on the controller’s legitimate interests on grounds relating to your particular situation (Article 21 GDPR).",
-				"You may complain to the President of the Personal Data Protection Office (UODO) in Poland or another relevant supervisory authority. The website does not make automated decisions that produce legal or similarly significant effects on you."
+				"You may file a complaint with the President of the Personal Data Protection Office (UODO) in Poland or another relevant supervisory authority. The website does not make automated decisions that produce legal or similarly significant effects on you."
 			]
 		}
 	]
