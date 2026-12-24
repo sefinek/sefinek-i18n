@@ -5,6 +5,7 @@
 	},
 	"label": "MeshCore Map · Aplikacja mobilna",
 	"heading": "Polityka prywatności",
+	"shortTitle": "Prywatność w aplikacji",
 	"updated": "Ostatnia aktualizacja: {{date}}",
 	"sections": [
 		{
@@ -38,7 +39,10 @@
 			"title": "Dane pobierane z internetu",
 			"body": [
 				"Zależnie od regionu aplikacja pobiera konfigurację, dane węzłów i ustawienia radiowe z mapa.meshcorepolska.org (Polska) lub map.meshcoreprofiles.com (świat).",
-				"Zależnie od wybranej mapy aplikacja pobiera kafelki i style z OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, MapTiler, CARTO lub Esri. Dostawca otrzymuje adres IP, informacje o kliencie (np. User-Agent) i adresy żądanych zasobów. Jeżeli mapa wymaga klucza API, dostawca otrzymuje używany klucz. Każdy dostawca określa zasady przechowywania własnych logów. Nagłówek Referer może wskazywać domenę regionu. CARTO może otrzymać identyfikator aplikacji i odcisk jej certyfikatu. OpenFreeMap dostarcza też czcionki dla map rastrowych.",
+				"Zależnie od wybranej mapy aplikacja pobiera kafelki i style z OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, VersaTiles, MapTiler, CARTO lub Esri. Dostawca otrzymuje adres IP, informacje o kliencie (np. User-Agent), czas żądania i adresy żądanych zasobów. Jeżeli mapa wymaga klucza API, dostawca otrzymuje używany klucz. Każdy dostawca określa zasady przechowywania własnych logów. Esri i MapTiler otrzymują też nagłówek Referer z domeną regionu. CARTO może otrzymać identyfikator aplikacji i odcisk jej certyfikatu. OpenFreeMap dostarcza też czcionki dla pozostałych map.",
+				"**CARTO** przetwarza te dane w imieniu administratora na podstawie [umowy powierzenia](https://carto.com/legal/pdpa). Skraca adres IP przed zapisem i przechowuje logi w USA przez 30 dni.",
+				"Mapy Esri, MapTiler, CARTO i VersaTiles działają tylko online i aplikacja nie zapisuje ich kafelków na urządzeniu. Podstawą przekazania danych dostawcom map jest prawnie uzasadniony interes administratora w wyświetlaniu wybranej przez Ciebie mapy (art. 6 ust. 1 lit. f RODO).",
+				"Cloudflare określa na podstawie adresu IP kraj, a w niektórych przypadkach także region. Serwer używa tej informacji tylko do ustalenia, których map ich dostawcy nie udostępniają w tym miejscu. Do aplikacji trafiają same nazwy tych map.",
 				"Narzędzia terenu i zasięgu wysyłają współrzędne punktów analizy do api.sefinek.net, aby pobrać ich wysokość. Jeżeli wskażesz własną pozycję, współrzędne mogą ją ujawnić. Współrzędne z treści żądania są maskowane w logu. Wyniki wysokości są przechowywane do 30 dni w pamięci podręcznej pod kluczami zawierającymi zaokrąglone współrzędne, bez identyfikatora użytkownika w kluczu.",
 				"Gdy kopiujesz link do pomiaru lub analizy zasięgu, do schowka trafia adres ze współrzędnymi punktów. Każdy, komu udostępnisz link, może je odczytać. Po otwarciu linku w przeglądarce adres wraz ze współrzędnymi może trafić do logów serwera mapy.",
 				"Logi żądań na serwerach administratora zawierają m.in. adres IP, User-Agent, wzorzec ścieżki żądania i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO). PM2 rozpoczyna nowy plik logu pierwszego dnia każdego miesiąca oraz po osiągnięciu przez plik rozmiaru 10 GiB. Dla każdego logu PM2 przechowuje bieżący plik i maksymalnie 5 archiwów. Gdy liczba archiwów przekroczy ten limit, PM2 usuwa najstarsze z nich."
@@ -66,7 +70,7 @@
 			"id": "recipients",
 			"title": "Odbiorcy, bezpieczeństwo i przetwarzanie za granicą",
 			"body": [
-				"BugSnag obsługuje raporty o błędach, a dostawcy map otrzymują żądania dotyczące kafelków, stylów i czcionek.",
+				"BugSnag obsługuje raporty o błędach, a dostawcy map otrzymują żądania dotyczące kafelków, stylów i czcionek. Zasady dostawców: [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), [VersaTiles](https://versatiles.org/privacy/), [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/) i [CARTO](https://carto.com/privacy). Korzystanie z map opisuje [regulamin MeshCore Map](/pl/projects/meshcore/map/terms-of-service).",
 				"Wszystkie żądania sieciowe aplikacji używają HTTPS.",
 				"BugSnag korzysta z [centrów danych w USA](https://docs.bugsnag.com/security/overview/). Zasady transferów danych poza Europejski Obszar Gospodarczy określa [umowa powierzenia przetwarzania danych SmartBear (DPA)](https://smartbear.com/legal/data-processing-addendum/), która przewiduje standardowe klauzule umowne Komisji Europejskiej dla transferów nieobjętych decyzją stwierdzającą odpowiedni stopień ochrony.",
 				"Ruch do serwerów administratora przechodzi przez Cloudflare. Przetwarzanie poza EOG może się odbywać na warunkach opisanych w [umowie Cloudflare](https://www.cloudflare.com/cloudflare-customer-dpa/), w tym z zastosowaniem standardowych klauzul umownych UE. O informacje o zabezpieczeniach i ich kopię możesz poprosić mailowo."

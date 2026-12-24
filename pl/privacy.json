@@ -8,12 +8,10 @@
 	"heading": "Polityka prywatności",
 	"updated": "Ostatnia aktualizacja: {{date}}",
 	"pending": "Ta sekcja jest w przygotowaniu.",
-	"relatedHeading": "Prywatność",
-	"links": {
-		"website": "Strona sefinek.net",
-		"appData": "Dane z aplikacji",
-		"quietDaysAccount": "Konto Quiet Days"
-	},
+	"shortTitle": "Prywatność na sefinek.net",
+	"general": "Ogólne",
+	"soon": "wkrótce",
+	"otherApps": "Prywatność innych aplikacji",
 	"sections": [
 		{
 			"id": "controller",

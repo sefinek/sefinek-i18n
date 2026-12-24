@@ -1,0 +1,68 @@
+{
+	"meta": {
+		"title": "MeshCore Map - regulamin | Sefinek",
+		"description": "Zasady korzystania ze strony i aplikacji MeshCore Map oraz warunki dostawców map, w tym Esri i MapTiler."
+	},
+	"label": "MeshCore Map",
+	"heading": "Regulamin",
+	"shortTitle": "Regulamin",
+	"updated": "Ostatnia aktualizacja: {{date}}",
+	"sections": [
+		{
+			"id": "service",
+			"title": "Czego dotyczy regulamin",
+			"body": [
+				"Regulamin dotyczy stron mapa.meshcorepolska.org i map.meshcoreprofiles.com, map osadzonych z tych stron oraz aplikacji mobilnej MeshCore Map. Prowadzi je **Sefinek**, kontakt: [contact@sefinek.net](mailto:contact@sefinek.net). Korzystając z nich, akceptujesz regulamin.",
+				"MeshCore Map to bezpłatny, niezależny projekt społeczności, bez reklam. Nie jest oficjalnym produktem MeshCore.",
+				"Kod źródłowy obejmują osobne [licencje](https://github.com/meshcore-profiles/map#licenses). Nie dają one praw do map, stylów ani danych zewnętrznych dostawców."
+			]
+		},
+		{
+			"id": "maps",
+			"title": "Zasady dotyczące map",
+			"body": [
+				"Mapy pochodzą od zewnętrznych dostawców. Korzystając z wybranej mapy, zobowiązujesz się przestrzegać warunków jej dostawcy.",
+				"**Kafelki:** nie wolno pobierać ich masowo ani automatycznie, np. skryptem. Nie wolno też ich wyodrębniać, zapisywać ani udostępniać poza zwykłym działaniem strony i aplikacji.",
+				"**Podpisy i logo dostawców:** nie wolno ich usuwać ani zasłaniać, także na zrzutach ekranu.",
+				"**Klucze i ograniczenia:** nie wolno używać kluczy API strony lub aplikacji gdzie indziej ani omijać limitów i blokad krajów.",
+				"Do użytku offline możesz pobierać obszary tylko za pomocą funkcji dostępnej w aplikacji.",
+				"Mapa służy do przeglądania sieci MeshCore i planowania łączności. Nie używaj jej do nawigacji na żywo ani do sterowania pojazdami i statkami powietrznymi."
+			]
+		},
+		{
+			"id": "providers",
+			"title": "Warunki dostawców",
+			"body": [
+				"**Esri:** obowiązuje Cię [umowa ArcGIS Location Platform](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Map Esri nie wolno używać w krajach i regionach wykluczonych przez tę umowę. Nie przekazuj dalej kopii aplikacji, tylko podaj link do oficjalnego wydania.",
+				"**MapTiler:** obowiązują Cię [warunki MapTiler Cloud](https://www.maptiler.com/terms/cloud/) i [warunki ogólne](https://www.maptiler.com/terms/). Wbudowany klucz służy wyłącznie do użytku niekomercyjnego. Jeśli korzystasz z mapy w pracy lub działalności gospodarczej, wybierz inną mapę albo podaj własny klucz z odpowiednim planem.",
+				"**CARTO:** obowiązuje [regulamin map CARTO](https://carto.com/legal/basemap-terms/). Mapy nie wolno używać z naruszeniem sankcji.",
+				"**Pozostałe mapy:** [OpenFreeMap](https://openfreemap.org/tos/), [OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [CyclOSM i Humanitarian OSM](https://www.openstreetmap.fr/usage/), [OpenTopoMap](https://opentopomap.org/about) i [VersaTiles](https://versatiles.org/terms/)."
+			]
+		},
+		{
+			"id": "keys",
+			"title": "Własne klucze API",
+			"body": [
+				"Możesz podać własny klucz Esri, MapTiler lub CARTO. Używaj tylko klucza, który należy do Ciebie, i zgodnie z umową z dostawcą. Klucz Esri musi pochodzić z ArcGIS Location Platform, a nie z ArcGIS Online.",
+				"Odpowiadasz za limity i koszty związane z własnym kluczem."
+			]
+		},
+		{
+			"id": "data",
+			"title": "Dostępność i dokładność",
+			"body": [
+				"Strona, aplikacja i mapy są udostępniane bez gwarancji ciągłego działania. Dostawca może w każdej chwili ograniczyć lub wyłączyć swoją mapę.",
+				"Położenie węzłów podają ich operatorzy, a zasięg i profil terenu to obliczenia przybliżone. Nie opieraj na nich decyzji, od których zależy bezpieczeństwo ludzi.",
+				"Regulamin nie ogranicza praw, które przysługują Ci na podstawie bezwzględnie obowiązujących przepisów, w tym praw konsumenta."
+			]
+		},
+		{
+			"id": "changes",
+			"title": "Zmiany i prywatność",
+			"body": [
+				"Regulamin może się zmienić, np. gdy zmienią się mapy lub warunki ich dostawców. Na tej stronie znajdziesz aktualną wersję i datę jej wprowadzenia.",
+				"Przetwarzanie danych opisują polityki prywatności [strony](/pl/projects/meshcore/map/privacy-policy) i [aplikacji](/pl/projects/meshcore/map/mobile-app/privacy-policy)."
+			]
+		}
+	]
+}

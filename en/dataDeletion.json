@@ -5,6 +5,7 @@
 	},
 	"label": "Applications",
 	"heading": "Data deletion",
+	"shortTitle": "App data deletion",
 	"updated": "Last updated: {{date}}",
 	"sections": [
 		{

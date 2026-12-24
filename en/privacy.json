@@ -8,12 +8,10 @@
 	"heading": "Privacy policy",
 	"updated": "Last updated: {{date}}",
 	"pending": "This section is being prepared.",
-	"relatedHeading": "Privacy",
-	"links": {
-		"website": "Website sefinek.net",
-		"appData": "App data",
-		"quietDaysAccount": "Quiet Days account"
-	},
+	"shortTitle": "Privacy on sefinek.net",
+	"general": "General",
+	"soon": "coming soon",
+	"otherApps": "Privacy in other apps",
 	"sections": [
 		{
 			"id": "controller",

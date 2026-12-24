@@ -5,6 +5,7 @@
 	},
 	"label": "Aplikacje",
 	"heading": "Usuwanie danych",
+	"shortTitle": "Usuwanie danych z aplikacji",
 	"updated": "Ostatnia aktualizacja: {{date}}",
 	"sections": [
 		{
