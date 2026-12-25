@@ -23,8 +23,8 @@
 			"title": "Map rules",
 			"body": [
 				"The maps come from third-party providers. By using a map, you agree to follow its provider’s terms.",
-				"Do not download **map tiles** in bulk or automatically, for example by running a script. Do not extract, store, or share tiles outside the standard features of the website and app.",
-				"You may download map areas **for offline use** only through the app’s built-in download feature.",
+				"Do not download **map tiles** in bulk or automatically, for example by running your own script. The only exception is downloading map areas **for offline use** through the app’s built-in download feature.",
+				"Do not extract, store, or share tiles outside the standard features of the website and app.",
 				"Do not remove or obscure **provider credits or logos**, including in screenshots.",
 				"Do not use **built-in API keys** outside the MeshCore Map website and app. Do not bypass usage limits or geographic restrictions.",
 				"The map is intended for browsing the MeshCore network and planning radio links. Do not use it for real-time navigation or to control vehicles or aircraft."
@@ -34,7 +34,7 @@
 			"id": "providers",
 			"title": "Provider terms",
 			"body": [
-				"When you use **Esri** maps, you are bound by the [ArcGIS Location Platform agreement](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Esri maps may not be used in the countries and regions excluded by that agreement. Do not distribute copies of the app. You can share a link to the official release.",
+				"When you use **Esri** maps, you are bound by the [ArcGIS Location Platform agreement](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Esri maps may not be used in the countries and regions excluded by that agreement. Do not distribute copies of the official app. You can share a link to the official release.",
 				"When you use **MapTiler** maps, you are bound by the [MapTiler Cloud terms](https://www.maptiler.com/terms/cloud/) and the [general terms](https://www.maptiler.com/terms/). The built-in key is for noncommercial use only. If you use the map at work or for business, choose another map or enter your own key for a plan that allows that use.",
 				"The [basemap terms](https://carto.com/legal/basemap-terms/) apply to **CARTO** maps. Do not use these maps in a way that violates applicable sanctions.",
 				"See the terms for **other maps** ([OpenFreeMap](https://openfreemap.org/tos/), [OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [CyclOSM and Humanitarian OSM](https://www.openstreetmap.fr/usage/), [OpenTopoMap](https://opentopomap.org/about), and [VersaTiles](https://versatiles.org/terms/))."
@@ -61,7 +61,7 @@
 			"id": "changes",
 			"title": "Changes and privacy",
 			"body": [
-				"Changes to the available maps or their providers’ terms may require updates to these terms of service. This page shows the current version and its effective date.",
+				"These terms may change if providers update their map offerings or terms of use. This page shows the current version and when it was last updated.",
 				"The privacy policies of the [website](/projects/meshcore/map/privacy-policy) and the [app](/projects/meshcore/map/mobile-app/privacy-policy) explain how data is processed."
 			]
 		}

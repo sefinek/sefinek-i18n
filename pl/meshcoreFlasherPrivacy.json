@@ -28,7 +28,7 @@
 			"id": "network",
 			"title": "Połączenia z internetem",
 			"body": [
-				"Aplikacja pobiera przez HTTPS katalog, ustawienia radiowe, informacje o wydaniach i pliki firmware z API flasher.meshcorepolska.org albo flasher.meshcoreprofiles.com. Serwer zapisuje w logach technicznych adres IP widoczny dla serwera, czas, metodę i wzorzec ścieżki żądania, nagłówek User-Agent z wersją aplikacji, kod odpowiedzi oraz czas obsługi żądania. Serwer wykorzystuje też adres IP do ograniczania liczby żądań.",
+				"Aplikacja pobiera przez HTTPS katalog, ustawienia radiowe, informacje o wydaniach i pliki firmware z API flasher.meshcorepolska.org albo flasher.meshcoreprofiles.com. Serwer zapisuje w logach technicznych widoczny dla niego adres IP, czas i metodę żądania, adres żądanego zasobu, adres strony odsyłającej (jeśli został przekazany), nagłówek User-Agent z wersją aplikacji, kod odpowiedzi oraz czas obsługi żądania. Serwer wykorzystuje też adres IP do ograniczania liczby żądań.",
 				"Cloudflare pośredniczy w połączeniach z API i przetwarza dane sieciowe przy dostarczaniu i ochronie usługi. Zobacz [politykę prywatności Cloudflare](https://www.cloudflare.com/privacypolicy/). Część obrazów urządzeń aplikacja pobiera bezpośrednio z flasher.meshcore.io, którego operator otrzymuje adres IP, ścieżkę żądania i User-Agent."
 			]
 		},

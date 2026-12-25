@@ -30,7 +30,7 @@
 			"id": "maps",
 			"title": "Map providers",
 			"body": [
-				"Your browser downloads the map directly from its provider (Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, or VersaTiles). The default map loads as soon as you open the website. If the default map fails to load, the website tries the next one. Mapterhorn provides terrain data for features such as the 3D view.",
+				"Your browser downloads the map directly from its provider: Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM and Humanitarian OSM), OpenTopoMap, or VersaTiles. The default map loads as soon as you open the website. If the default map fails to load, the website tries the next one. Mapterhorn provides terrain data for features such as the 3D view.",
 				"The provider receives your IP address, browser details (User-Agent), the website’s domain (Referer), the time of the request, and the URLs of the requested tiles. These URLs reveal which area you are viewing. If the map requires an API key, the provider also receives that key. Each provider sets its own log retention rules.",
 				"**CARTO** processes this data on behalf of the controller under a [data processing agreement](https://carto.com/legal/pdpa). It truncates the IP address before storing it and keeps logs in the USA for 30 days.",
 				"The legal basis is the controller’s legitimate interest in displaying the map (Article 6(1)(f) GDPR). See the providers’ privacy policies ([Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy), and [VersaTiles](https://versatiles.org/privacy/)).",
@@ -52,7 +52,7 @@
 			"title": "Public node data",
 			"body": [
 				"The map uses the public node list from map.meshcore.io. It includes node names, public keys, coordinates, radio settings, and update dates. These details may identify an operator. Each refresh replaces the previous list on the server. For some nodes, the map also shows public information from the operator’s profile on meshcoreprofiles.com.",
-				"For a node to disappear from the map permanently, it must first be removed from the source list at map.meshcore.io. The website can prepare a message to the operator of map.meshcore.io, and you decide whether to send it. For requests about the copy on the map server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"For a node to disappear from the map permanently, it must first be removed from the source list at map.meshcore.io. The website can draft a message to the site operator. You decide whether to send it. For requests about the copy on the map server, email [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"The legal basis is the controller’s legitimate interest in showing network coverage (Article 6(1)(f) GDPR)."
 			]
 		},

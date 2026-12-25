@@ -28,7 +28,7 @@
 			"id": "network",
 			"title": "Internet connections",
 			"body": [
-				"The app uses HTTPS to retrieve the catalog, radio presets, release information, and firmware files from the API at flasher.meshcorepolska.org or flasher.meshcoreprofiles.com. The server logs the IP address visible to it, request time, method, route pattern, User-Agent containing the app version, response status, and response time. The server also uses IP addresses to rate-limit requests.",
+				"The app uses HTTPS to retrieve the catalog, radio presets, release information, and firmware files from the API at flasher.meshcorepolska.org or flasher.meshcoreprofiles.com. The server logs the IP address visible to it, request time, method, requested URL, referring page’s URL (if sent), User-Agent containing the app version, response status, and response time. The server also uses IP addresses to rate-limit requests.",
 				"Cloudflare handles API connections and processes network data to deliver and protect the service. See the [Cloudflare Privacy Policy](https://www.cloudflare.com/privacypolicy/). The app downloads some device images directly from flasher.meshcore.io, whose operator receives the IP address, request path, and User-Agent."
 			]
 		},

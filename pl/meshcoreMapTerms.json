@@ -23,8 +23,8 @@
 			"title": "Zasady dotyczące map",
 			"body": [
 				"Mapy pochodzą od zewnętrznych dostawców. Korzystając z wybranej mapy, zobowiązujesz się przestrzegać warunków jej dostawcy.",
-				"Nie wolno pobierać **kafelków mapy** masowo ani automatycznie, np. za pomocą skryptu. Nie wolno ich też wyodrębniać, zapisywać ani udostępniać poza standardowymi funkcjami strony i aplikacji.",
-				"Aby pobrać fragment mapy **do użytku offline**, korzystaj wyłącznie z wbudowanej funkcji pobierania w aplikacji.",
+				"Nie wolno pobierać **kafelków mapy** masowo ani automatycznie, np. za pomocą własnego skryptu. Wyjątkiem jest pobieranie fragmentów mapy **do użytku offline** za pomocą wbudowanej funkcji aplikacji.",
+				"Nie wolno wyodrębniać, zapisywać ani udostępniać kafelków poza standardowymi funkcjami strony i aplikacji.",
 				"Nie usuwaj ani nie zasłaniaj **podpisów i logo dostawców**, również na zrzutach ekranu.",
 				"Nie używaj **wbudowanych kluczy API** poza stroną i aplikacją MeshCore Map. Nie omijaj limitów ani ograniczeń geograficznych.",
 				"Mapa służy do przeglądania sieci MeshCore i planowania łączności. Nie używaj jej do nawigacji w czasie rzeczywistym ani do sterowania pojazdami lub statkami powietrznymi."
@@ -34,9 +34,9 @@
 			"id": "providers",
 			"title": "Warunki dostawców",
 			"body": [
-				"W przypadku map **Esri** obowiązuje Cię [umowa ArcGIS Location Platform](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Nie używaj tych map w krajach i regionach wyłączonych z zakresu umowy. Nie rozpowszechniaj kopii aplikacji. Możesz udostępnić link do oficjalnego wydania.",
+				"W przypadku map **Esri** obowiązuje Cię [umowa ArcGIS Location Platform](https://www.esri.com/content/dam/esrisites/en-us/media/legal/platform/platform-legal.pdf). Nie używaj tych map w krajach i regionach wyłączonych z zakresu umowy. Nie rozpowszechniaj kopii oficjalnej aplikacji. Możesz udostępnić link do oficjalnego wydania.",
 				"W przypadku map **MapTiler** obowiązują Cię [warunki MapTiler Cloud](https://www.maptiler.com/terms/cloud/) i [warunki ogólne](https://www.maptiler.com/terms/). Wbudowany klucz służy wyłącznie do użytku niekomercyjnego. Jeśli korzystasz z mapy w pracy lub w ramach działalności gospodarczej, wybierz inną mapę albo podaj własny klucz z planem, który na to pozwala.",
-				"Do map **CARTO** ma zastosowanie [regulamin dostawcy](https://carto.com/legal/basemap-terms/). Nie korzystaj z tych map w sposób naruszający obowiązujące sankcje.",
+				"Zasady korzystania z map **CARTO** określa [regulamin dostawcy](https://carto.com/legal/basemap-terms/). Nie używaj tych map w sposób naruszający obowiązujące sankcje.",
 				"Sprawdź też warunki korzystania z **pozostałych map** ([OpenFreeMap](https://openfreemap.org/tos/), [OpenStreetMap](https://operations.osmfoundation.org/policies/tiles/), [CyclOSM i Humanitarian OSM](https://www.openstreetmap.fr/usage/), [OpenTopoMap](https://opentopomap.org/about) i [VersaTiles](https://versatiles.org/terms/))."
 			]
 		},
@@ -61,7 +61,7 @@
 			"id": "changes",
 			"title": "Zmiany i prywatność",
 			"body": [
-				"Zmiany w dostępnych mapach lub warunkach ich dostawców mogą wymagać aktualizacji regulaminu. Na tej stronie znajdziesz aktualną wersję i datę jej wprowadzenia.",
+				"Zmiany w ofercie map lub warunkach korzystania z nich mogą wymagać aktualizacji regulaminu. Na tej stronie znajdziesz obowiązującą wersję regulaminu i datę ostatniej aktualizacji.",
 				"Przetwarzanie danych opisują polityki prywatności [strony](/pl/projects/meshcore/map/privacy-policy) i [aplikacji](/pl/projects/meshcore/map/mobile-app/privacy-policy)."
 			]
 		}

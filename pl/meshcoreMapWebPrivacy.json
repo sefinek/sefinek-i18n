@@ -30,7 +30,7 @@
 			"id": "maps",
 			"title": "Dostawcy map",
 			"body": [
-				"Przeglądarka pobiera mapę bezpośrednio od wybranego dostawcy (Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap lub VersaTiles). Domyślna mapa wczytuje się od razu po otwarciu strony. Jeśli nie uda się jej wczytać, strona próbuje załadować kolejną. Dane o rzeźbie terenu, np. w widoku 3D, pochodzą z Mapterhorn.",
+				"Przeglądarka pobiera mapę bezpośrednio od jej dostawcy: Esri, MapTiler, CARTO, OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap lub VersaTiles. Domyślna mapa wczytuje się od razu po otwarciu strony. Jeśli nie uda się jej wczytać, strona próbuje załadować kolejną. Dane o rzeźbie terenu, np. w widoku 3D, pochodzą z Mapterhorn.",
 				"Dostawca otrzymuje adres IP, informacje o przeglądarce (User-Agent), domenę strony (Referer), czas żądania i adresy pobieranych kafelków. Na ich podstawie może ustalić, jaki obszar oglądasz. Jeśli mapa wymaga klucza API, dostawca otrzymuje również ten klucz. Każdy dostawca określa zasady przechowywania własnych logów.",
 				"**CARTO** przetwarza te dane w imieniu administratora na podstawie [umowy powierzenia](https://carto.com/legal/pdpa). Skraca adres IP przed zapisem i przechowuje logi w USA przez 30 dni.",
 				"Podstawą przetwarzania jest prawnie uzasadniony interes administratora w wyświetlaniu mapy (art. 6 ust. 1 lit. f RODO). Więcej informacji znajdziesz w politykach prywatności dostawców ([Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement), [MapTiler](https://www.maptiler.com/privacy-policy/), [CARTO](https://carto.com/privacy), [OpenFreeMap](https://openfreemap.org/privacy/), [OpenStreetMap Foundation](https://osmfoundation.org/wiki/Privacy_Policy) i [VersaTiles](https://versatiles.org/privacy/)).",
@@ -52,7 +52,7 @@
 			"title": "Publiczne dane węzłów",
 			"body": [
 				"Mapa korzysta z publicznej listy węzłów z map.meshcore.io. Lista zawiera m.in. nazwy węzłów, ich klucze publiczne, współrzędne, ustawienia radiowe i daty aktualizacji. Dane te mogą ujawnić tożsamość operatora. Przy każdym odświeżeniu nowa lista zastępuje poprzednią na serwerze. Przy niektórych węzłach mapa pokazuje też publiczne informacje z profilu operatora w serwisie meshcoreprofiles.com.",
-				"Aby węzeł zniknął z mapy na stałe, trzeba go usunąć z listy źródłowej w serwisie map.meshcore.io. Strona może przygotować wiadomość do operatora map.meshcore.io, a Ty decydujesz o jej wysłaniu. W sprawie kopii danych na serwerze mapy napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
+				"Aby węzeł zniknął z mapy na stałe, trzeba go usunąć z listy źródłowej w serwisie map.meshcore.io. Strona może przygotować wiadomość do operatora tego serwisu. Ty decydujesz, czy ją wysłać. W sprawie kopii danych na serwerze mapy napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
 				"Podstawą przetwarzania jest prawnie uzasadniony interes administratora w prezentowaniu zasięgu sieci (art. 6 ust. 1 lit. f RODO)."
 			]
 		},

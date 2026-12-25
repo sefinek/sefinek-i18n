@@ -28,7 +28,7 @@
 			"id": "logs",
 			"title": "Website operation and security",
 			"body": [
-				"The server receives technical connection data. Request logs may include the IP address, route pattern, request method, response status and time, browser information from the User-Agent header, selected language and referring page address, if your browser sends it. Request logging on sefinek.net does not include form contents or POST request bodies. Application events are logged separately, such as the delivery result described in the generator section. Referring addresses and older log entries may contain tokens from Discord verification and MeshCore settings links.",
+				"The server receives technical connection data. Request logs may include the IP address, requested URL, request method, response status and time, browser information from the User-Agent header, selected language and referring page address, if your browser sends it. Request logging on sefinek.net does not include form contents or POST request bodies. Application events are logged separately, such as the delivery result described in the generator section. Referring addresses and older log entries may contain tokens from Discord verification and MeshCore settings links.",
 				"This data is used to handle connections, diagnose errors and prevent abuse. The legal basis for processing personal data is the controller’s legitimate interest in keeping the website secure and stable (Article 6(1)(f) GDPR). The connection cannot be handled without technical data.",
 				"To limit overload and automated abuse, the website keeps short-lived request counters by IP address. The website's rate-limit window is 40 seconds. Requests may be temporarily rejected when the limit is exceeded."
 			]

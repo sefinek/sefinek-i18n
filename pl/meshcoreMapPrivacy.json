@@ -13,7 +13,7 @@
 			"title": "Kto odpowiada za dane",
 			"body": [
 				"Twórcą tej aplikacji i administratorem danych przetwarzanych w związku z jej działaniem, diagnostyką i obsługą zgłoszeń jest **Sefinek**. W sprawach prywatności napisz na [contact@sefinek.net](mailto:contact@sefinek.net).",
-				"MeshCore Map (`com.sefinek.meshcoremap`) to interaktywna mapa węzłów sieci MeshCore. To niezależny projekt społecznościowy. Nie jest oficjalną aplikacją MeshCore.",
+				"MeshCore Map (`com.sefinek.meshcoremap`) to interaktywna mapa węzłów sieci MeshCore. Powstała jako niezależny projekt społecznościowy i nie jest oficjalną aplikacją MeshCore.",
 				"Aplikacja nie wymaga konta i nie wyświetla reklam. Serwis sefinek.net ma [osobną politykę prywatności]({{websitePrivacyUrl}}).",
 				"Serwery administratora i lokalne kopie zapasowe znajdują się w Polsce. Dostęp administracyjny do serwerów ma wyłącznie administrator danych."
 			]
@@ -39,14 +39,14 @@
 			"title": "Połączenia z serwerami i dostawcami map",
 			"body": [
 				"Zależnie od regionu aplikacja pobiera konfigurację, dane węzłów i ustawienia radiowe z mapa.meshcorepolska.org (Polska) lub map.meshcoreprofiles.com (świat).",
-				"Aplikacja pobiera kafelki i style od dostawcy wybranej mapy (OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, VersaTiles, MapTiler, CARTO lub Esri). OpenFreeMap dostarcza też czcionki dla pozostałych map.",
+				"Aplikacja pobiera kafelki i style od dostawcy wybranej mapy: OpenFreeMap, OpenStreetMap Foundation, OpenStreetMap France (CyclOSM i Humanitarian OSM), OpenTopoMap, VersaTiles, MapTiler, CARTO lub Esri. OpenFreeMap dostarcza też czcionki dla większości pozostałych map.",
 				"Dostawca otrzymuje adres IP, informacje o kliencie (np. User-Agent), czas żądania i adresy żądanych zasobów. Jeśli mapa wymaga klucza API, dostawca otrzymuje również ten klucz. Każdy dostawca określa zasady przechowywania własnych logów. Esri i MapTiler otrzymują też nagłówek Referer z domeną strony dla danego regionu. CARTO może otrzymać identyfikator aplikacji i odcisk certyfikatu użytego do jej podpisania.",
 				"**CARTO** przetwarza te dane w imieniu administratora na podstawie [umowy powierzenia](https://carto.com/legal/pdpa). Skraca adres IP przed zapisem i przechowuje logi w USA przez 30 dni.",
 				"Mapy Esri, MapTiler, CARTO i VersaTiles działają tylko online. Aplikacja nie zapisuje ich kafelków na urządzeniu. Podstawą przekazania danych dostawcom map jest prawnie uzasadniony interes administratora w wyświetlaniu wybranej przez Ciebie mapy (art. 6 ust. 1 lit. f RODO).",
 				"Na podstawie adresu IP Cloudflare określa Twój kraj, a czasem także region. Serwer wykorzystuje te informacje wyłącznie do sprawdzenia, które mapy są tam niedostępne ze względu na ograniczenia dostawców. Aplikacja otrzymuje tylko nazwy tych map.",
 				"Narzędzia do analizy terenu i zasięgu wysyłają do api.sefinek.net współrzędne wybranych punktów, aby uzyskać ich wysokość nad poziomem morza. Jeśli wybierzesz punkt, w którym się znajdujesz, jego współrzędne mogą ujawnić Twoją lokalizację. Serwer maskuje w logach współrzędne przesłane w treści żądania. Wyniki przechowuje w pamięci podręcznej przez maksymalnie 30 dni. Do zapisu wyników używa kluczy z zaokrąglonymi współrzędnymi, bez identyfikatora użytkownika.",
 				"Gdy kopiujesz link do pomiaru lub analizy zasięgu, do schowka trafia adres ze współrzędnymi punktów. Każdy, komu udostępnisz link, może je odczytać. Po otwarciu linku w przeglądarce adres wraz ze współrzędnymi może trafić do logów serwera mapy.",
-				"Logi żądań na serwerach administratora zawierają m.in. adres IP, User-Agent, wzorzec ścieżki żądania i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO). PM2 tworzy nowy plik logu pierwszego dnia każdego miesiąca oraz za każdym razem, gdy bieżący plik osiągnie rozmiar 10 GiB. Dla każdego logu PM2 przechowuje bieżący plik i maksymalnie 5 archiwów. Gdy liczba archiwów przekroczy ten limit, PM2 usuwa najstarsze z nich."
+				"Logi żądań na serwerach administratora zawierają m.in. adres IP, User-Agent, adres żądanego zasobu, adres strony odsyłającej i kod odpowiedzi. Służą do utrzymania usługi, diagnozowania błędów i ograniczania nadużyć. Podstawą przetwarzania jest prawnie uzasadniony interes administratora w zapewnieniu dostępności i bezpieczeństwa usługi (art. 6 ust. 1 lit. f RODO). PM2 tworzy nowy plik logu pierwszego dnia każdego miesiąca oraz za każdym razem, gdy bieżący plik osiągnie rozmiar 10 GiB. Dla każdego logu PM2 przechowuje bieżący plik i maksymalnie 5 archiwów. Gdy liczba archiwów przekroczy ten limit, PM2 usuwa najstarsze z nich."
 			]
 		},
 		{
@@ -64,7 +64,7 @@
 			"body": [
 				"Aplikacja korzysta z **BugSnag (SmartBear)** do diagnozowania awarii i błędów. Raport może zawierać opis błędu i stos wywołań, datę i godzinę wystąpienia błędu wraz ze strefą czasową oraz adres serwera, z którym łączy się aplikacja. Może też zawierać wersję i język aplikacji, numer i identyfikator kompilacji (skrót commita i datę), wersje systemu i środowiska uruchomieniowego oraz informacje o producencie i modelu urządzenia. Serwer BugSnag otrzymuje adres IP przy połączeniu. Aplikacja usuwa z raportu identyfikatory użytkownika i urządzenia oraz historię zdarzeń. Nie wysyła też danych o sesjach.",
 				"W obecnej wersji aplikacji raportowanie błędów działa tylko w kompilacjach produkcyjnych i wymaga Twojej zgody (art. 6 ust. 1 lit. a RODO). Zgodę możesz wycofać w ustawieniach aplikacji. Aplikacja przestanie wtedy tworzyć nowe raporty. Te, które już trafiły do kolejki, mogą jeszcze zostać wysłane. Wycofanie zgody nie wpływa na zgodność z prawem wcześniejszego przetwarzania.",
-				"BugSnag przechowuje raporty przez 7 dni w ramach bezpłatnego planu. W projekcie dostęp do nich ma tylko administrator. Administrator nie tworzy dodatkowych kopii."
+				"W ramach bezpłatnego planu BugSnag przechowuje raporty przez 7 dni. Dostęp do raportów w projekcie ma tylko administrator, który nie tworzy dodatkowych kopii."
 			]
 		},
 		{
